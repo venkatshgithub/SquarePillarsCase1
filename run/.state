@@ -1,0 +1,9 @@
+NEK_SOURCE_ROOT=/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000
+FC=mpifort  -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/driver/frame -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/driver/frame/mntr -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/driver/frame/rprm -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/io/chkpt -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/io/chkpt/chkptms -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/io/io_tools -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/postprocessing/pstat2d -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/postprocessing/pstat3d -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/tools/tstpr -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/tools/baseflow/sfd -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/tools/tstpr/pwit -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/comm -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/cnht -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/math -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/forcing/nseb -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/forcing/spnb -I/home/hpc/iwst/iwst087h/KTH_Framework/Toolbox/utility/grid/map2D
+FFLAGS=
+FCPP=-fpp
+FR8=-r8 -fpconstant
+FF77=
+CC=mpicc
+CFLAGS=
+PPLIST= MPI UNDERSCORE GLOBAL_LONG_LONG TIMER

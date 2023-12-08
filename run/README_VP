@@ -1,0 +1,26 @@
+This case is the square pillars case with the meshfiles put in the meshFiles folder. The meshFiles folder has .geo and .msh files
+
+---> This case is compiled using the KTH_FRAMEWORK Nek5000 which can collect timeSeries, statistiscs and also spectral grid error estimator
+---> The same compilation executable, "nek5000", can be used for restart and also, statistics and also, error estimator; To avoid calculating
+	statistics during the transition, we need to change respective values in the .par file
+	For example:
+	put a higher value, let's say 1E06 in SKSTEP for the simulation to skip taking stats during transient 
+	#
+	[_STAT]             # Runtime paramere section for statistics module
+	AVSTEP               = 20
+	SKSTEP               = 10 
+	IOSTEP               = 10000
+
+---> We might want to not to take grid error estimator during transient as well which we can skip by setting userParam01 to high value
+	#GridError estimator parameters
+	userParam01 = 1       # Start collecting error estimators (Number of time iterations)
+	userParam02 = 2       # initial averaging time for err. ind. (Code time units)
+	userParam03 = 10       # max averaging time for err. ind.     (Code time units)
+	userParam04 = 1.1     # ratio for averaging time for err. ind.
+
+This directory also contains the 'restart1' as the subfolder to create a restart and start collecting statistics. I added the necessary files for a restart in the subsequent 'restart1' folder
+	--> KTH_FRAMEWORK uses a different style for the restart as the standard Nek uses .f00 file for the restart and it's first order. if the restart file writing flag is on in the .par file, the code outputs two sets of restart files, in the order of 1 2 3 and 4 5 6. It overwrites at each interval we set in the .par file. So, it writes first set, 1 2 3 and writes second set, 4 5 6, and overwrites first set 1 2 3. So, at any point of time, you will 6 files total and you need a complete set for the restart.
+			--> You can see the jobscript.sh in the restart1 folder. I always copy the either of the set as the second set, 4 5 6, and in the .par so that you always set it to '2' and you do not need to change it.
+		
+
+
