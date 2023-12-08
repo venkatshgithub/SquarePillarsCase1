@@ -1,0 +1,18 @@
+# Input parameters for time series on YZ planes at different streamwise locations
+ 
+[Fluid Properties]
+nu = 1E-04     #viscosity (what is set in the simulation)
+rho = 1.0     #density (what is used in the simulation)
+
+[roughElement details]
+Lx = 8.0      #Length of the domain
+Ly = 2.0      #height of the domain
+Lz = 3.2      #span of the domain
+wbyk = 8.0    #spacing between roughness elements
+k    = 0.1    #roughness element height
+
+[Interpolating Mesh]
+xpvrt = 1.0 1.2 1.4 1.6 #streamwise locations at which profiles are extracted
+yprt = 64    #number of interpolating points on each profile
+zprt = 228
+

@@ -1,0 +1,56 @@
+#
+# nek parameter file
+#
+[GENERAL] 
+stopAt = numSteps #endTime
+#endTime = 180.0
+numSteps = 0
+
+dt = -2.0e-04
+timeStepper = bdf3
+variableDt = yes
+targetCFL = 3.0
+
+writeControl = timeStep #runTime
+writeInterval = 100 
+
+dealiasing = yes
+filtering = hpfrt
+filterWeight = 10.0
+filterCutoffRatio = 0.9
+
+[PROBLEMTYPE]
+equation = incompNS
+stressFormulation = no
+variableProperties = no
+
+[PRESSURE]
+residualTol = 1e-4
+residualProj = yes
+
+[VELOCITY]
+residualTol = 1e-6
+residualProj = yes
+density = 1.0
+viscosity = -10000
+advection = yes
+
+#
+[_MNTR]              # Runtime parameter section for monitor module
+LOGLEVEL             = 4                      # Logging threshold for toolboxes
+
+WALLTIME             = 23:45                  # Simulation wall time
+#
+[_CHKPT]             # Runtime paramere section for checkpoint module
+READCHKPT            = no                     # Restat from checkpoint
+CHKPFNUMBER          = 2                      # Restart file number
+CHKPINTERVAL         = 10000                    # Checkpiont saving frequency (number of time steps)
+#
+[_PSTAT2D]                # Runtime paramere section for pstat module
+AMR_NREF             = 0                      # Nr. of initial refinemnt (AMR only)
+STS_FFILE            = 1                      # First stat file number
+STS_NFILE            = 32                     # Last stat file number (statfiles have to be 												  # renumbered in case of multiple runs)
+STS_STIME            = 68.00160000001        # Statistics starting time
+STS_NSTEP            = 10000                  # Number of steps between averaging (in sts files)
+
+
