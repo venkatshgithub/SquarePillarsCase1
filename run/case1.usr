@@ -47,10 +47,35 @@
       include 'SIZE'            !
       include 'TSTEP'           ! ISTEP, lastep, time
       include 'INPUT'           ! IF3D, PARAM
-      
+      include 'SOLN'
+
+!     error indicator and averaged slope
+      real eindx(LELT), eindy(LELT), eindz(LELT), time_col
+      common /rerror_indicator/ eindx, eindy, eindz, time_col
+
+      integer iref_step
+      real iref_dt,iref_init  
+
       logical ifsave
 !     start framework
       if (ISTEP.eq.0) call frame_start
+
+!     Spectral error indicator
+      iref_init = int(abs(UPARAM(1)))
+      iref_dt = abs(UPARAM(2))
+
+      if (ISTEP.eq.0) then
+         call eind_reset  ! initial reset
+      else if(ISTEP.gt.iref_init) then
+         ! collect error indicator
+         call eind_collect
+         if(time_col.gt.iref_dt) then
+            if (NIO.eq.0) write(*,*) 'Refinement interval',iref_dt
+            call error_IO
+            UPARAM(2) = min(UPARAM(2)*UPARAM(4),abs(UPARAM(3)))
+            UPARAM(1) = ISTEP
+         endif
+      endif
 
 !     monitor simulation
       call frame_monitor
@@ -485,3 +510,249 @@ c     perturb
       return
       end subroutine
 !======================================================================
+C     Spectral Error estimator
+C                 by Daniele Masarro
+
+      subroutine error_IO
+#define INF_NORM
+!#undef INF_NORM
+      include 'SIZE'
+      include 'PARALLEL'        ! LGLEL
+      include 'INPUT'           ! [XYZ]C, CBC
+!     for testing only
+      include 'TSTEP'           ! ISTEP
+      include 'SOLN'
+!     for 2D mapping
+      include 'MAP2D'
+
+!     argument list
+      integer ref_mark(LELT)
+      integer ref_level(LELT)
+
+!     local variables
+      integer il, jl            ! loop index
+      integer icall
+      save icall
+      data icall /0/
+      
+!     error indicator and averaged slope
+      real eindx(LELT), eindy(LELT), eindz(LELT)
+      common /rerror_indicator/ eindx, eindy, eindz
+
+!     max values
+      real eindmax(LELT)
+!     refinement and derefinement thresholds
+      real EEST_REFT, EEST_DREFT
+
+!     min and max values of error estimator
+      real eest_min, eest_max
+
+!     dummy variable
+      real rtmp, rtmpc
+      save rtmpc
+      data rtmpc /0.0/
+
+!     for position test
+      logical ifref
+
+!     wall refinement mark
+      integer ifieldl, lwall_max
+      logical ifface
+
+!     threshold for given element number
+      integer ninterv, niter
+      parameter (ninterv=500, niter=50)
+      integer work1(ninterv), work2(ninterv)
+      logical errl(LELT)
+      integer el_max, el_dlt
+      real eest_thrsh
+      real el_mrat               ! element ratio
+      parameter (el_mrat=0.9)
+
+
+!     to keep 3D mesh as 2D extruded one
+      integer gs_handle         ! gather-scatter handle
+      integer*8 unodes(LELT)    ! unique local nodes
+
+!     New vectors for the MPI sorting and retrieval of error data
+      integer num_row(lelt)
+
+#if 1
+!     for testing only
+      integer iel,kl
+      real erx(lx1,ly1,lz1,lelt),ery(lx1,ly1,lz1,lelt),
+     $     erz(lx1,ly1,lz1,lelt),erp(lx2,ly2,lz2,lelt)
+#endif
+!     functions
+      real glmax, glmin
+!-----------------------------------------------------------------------
+!    count calls
+      icall = icall +1
+
+      call rzero(eindmax,nelv)
+
+!     VX
+!     stamp the file
+       eest_min = glmin(eindx,NELV)
+       eest_max = glmax(eindx,NELV)
+       if (NID.eq.0) then
+          write(*,*) 'Error indicator: vel VX'
+          write(*,*) 'eest_min = ',eest_min
+          write(*,*) 'eest_max = ',eest_max
+       endif
+
+!     VY
+!     stamp the file
+       eest_min = glmin(eindy,NELV)
+       eest_max = glmax(eindy,NELV)
+       if (NID.eq.0) then
+          write(*,*) 'Error indicator: vel VY'
+          write(*,*) 'eest_min = ',eest_min
+          write(*,*) 'eest_max = ',eest_max
+       endif
+
+!     VZ
+!     stamp the file
+         eest_min = glmin(eindz,NELV)
+         eest_max = glmax(eindz,NELV)
+         if (NID.eq.0) then
+            write(*,*) 'Error indicator: vel VZ'
+            write(*,*) 'eest_min = ',eest_min
+            write(*,*) 'eest_max = ',eest_max
+         endif
+
+!     find max error indicator; different possible schemes
+#ifdef INF_NORM
+       do il = 1,NELV
+          eindmax(il) = max(eindx(il),eindy(il))
+       enddo
+       if(if3d) then
+          do il = 1,NELV
+             eindmax(il) = max(eindmax(il),eindz(il))
+          enddo
+       endif
+#else
+       do il = 1,NELV
+          eindmax(il) = eindx(il)**2+eindy(il))**2
+       enddo
+       if(if3d) then
+          do il = 1,NELV
+             eindmax(il) = eindmax(il)+eindz(il)**2
+          enddo
+       endif
+       do il = 1,NELV
+          eindmax(il) = sqrt(eindmax(il))
+       enddo
+#endif
+
+
+!     place to apply 2D-3D averaging ....
+#if 0
+!     Get MEAN  error in 2D plane
+!     get local and global 3D=>2D mapping
+      call map2d_get
+!     set up communicator
+      do il = 1,NELV
+         unodes(il) = map2d_gmap(map2d_lmap(il))
+      enddo
+      call fgslib_gs_setup(gs_handle,unodes,NELV,nekcomm,mp)
+!     get mean value of error indicator in the uniform direction
+      call fgslib_gs_op(gs_handle,eindmax,1,1,0)
+      call ione(num_row,nelv)
+      call fgslib_gs_op(gs_handle,num_row,2,1,0)
+      do il = 1,NELV
+         eindmax(il) = eindmax(il)/real(num_row(il))
+      enddo
+#endif
+
+#if 1
+!     for visualisation
+      do iel=1,NELV
+         do kl = 1,nz1
+            do jl=1,ny1
+               do il=1,nx1
+                  erx(il,jl,kl,iel) = eindmax(iel)
+                  ery(il,jl,kl,iel) = ref_level(iel)
+                  erz(il,jl,kl,iel) = nid
+               enddo
+            enddo
+         enddo
+         do kl = 1,nz2
+            do jl=1,ny2
+               do il=1,nx2
+                  erp(il,jl,kl,iel) = ref_mark(iel)
+               enddo
+            enddo
+         enddo
+      enddo
+      call outpost2(erx,ery,erz,erp,t,0,'err')
+#endif
+
+!     restet error indicators
+      call eind_reset
+ 
+!     restet error indicators
+      call eind_reset
+
+      return
+      end
+
+!======================================================================
+      subroutine eind_reset
+      implicit none
+      include 'SIZE'
+      include 'INPUT'    ! if3d
+   
+!     error indicator and averaged slope
+      real eindx(LELT), eindy(LELT), eindz(LELT), time_col
+      common /rerror_indicator/ eindx, eindy, eindz, time_col
+
+      time_col = 0.0
+      call rzero(eindx,lelt)
+      call rzero(eindy,lelt)
+      if (if3d) call rzero(eindz,lelt)
+
+      return
+      end
+
+!======================================================================
+
+!     collect error indicator
+      subroutine eind_collect
+      implicit none
+      include 'SIZE'
+      include 'SOLN'   ! V[XYZ]
+      include 'TSTEP'  ! dt
+      include 'INPUT'  ! if3d
+      include 'SPERRID'
+
+!     error indicator and averaged slope
+      real eindx(LELT), eindy(LELT), eindz(LELT), time_col
+      common /rerror_indicator/ eindx, eindy, eindz, time_col
+
+!     max values
+      real eind(LELT), sigma(LELT)
+
+      real tprev
+
+
+      tprev = time_col
+      time_col = time_col + dt
+
+!     get error estimate
+!     VX
+      call speri_get(eind,sigma,VX,NELV)
+      call add3s2(eindx,eindx,eind,tprev/time_col,dt/time_col,lelt)
+
+!     VY
+      call speri_get(eind,sigma,VY,NELV)
+      call add3s2(eindy,eindy,eind,tprev/time_col,dt/time_col,lelt)
+
+!     VZ
+      if(if3d) then
+         call speri_get(eind,sigma,VZ,NELV)
+         call add3s2(eindz,eindz,eind,tprev/time_col,dt/time_col,lelt)
+      endif
+
+      return
+      end
