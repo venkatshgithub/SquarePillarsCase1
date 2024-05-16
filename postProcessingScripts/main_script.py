@@ -34,27 +34,28 @@ DPI = 400
 
 
 # Set the path to the directory at which `int_fld` files are located
-data_path="/home/woody/iwst/iwst087h/cases/simpChann/restart1/simpChannStatsEvaltd/"
-plot_path="/home/woody/iwst/iwst087h/cases/simpChann/restart1/simpChannStatsEvaltd/plots/"
 
-#data_path="/home/woody/iwst/iwst087h/cases/checkrough3DCorr/restart1/postProcWorking/"
-#plot_path="/home/woody/iwst/iwst087h/cases/checkrough3DCorr/restart1/postProcWorking/plots/"
+data_path="/home/woody/iwst/iwst087h/case1AMR/restart1/restart1/restart1/postProc/"
+plot_path="/home/woody/iwst/iwst087h/case1AMR/restart1/restart1/restart1/postProc/plots/"
+
+#data_path="/home/woody/iwst/iwst087h/cases/channDNS/restart1/restart1/restart1/"
+#plot_path="/home/woody/iwst/iwst087h/cases/channDNS/restart1/restart1/restart1/plots/"
 
 if not os.path.exists(plot_path):
     os.makedirs(plot_path)
 
 
-Tsamp = 14	# Enter the number of int_fld files
+Tsamp = 5	# Enter the number of int_fld files
 TsrsNf  = 39
-SpSamp  = 8 # Enter the spatial periodicity number, in the square pillars case, it will be number of pillars
-Nloc=1 #number of individual spatial locations
+SpSamp  = 10 # Enter the spatial periodicity number, in the square pillars case, it will be number of pillars
+Nloc=4 #number of individual spatial locations
 Nsamp = Tsamp*SpSamp # sampling size would be number of int_fld files (time stamp files) and spatial periodicity
 
 
 cfdnc = 0.95 #confidence interval for the UQ
 
 UQEval = True #True for evaluation of uncertainity quantification
-Tsrs = True #True for time series which includes premultiplied energy spectra
+Tsrs = False #True for time series which includes premultiplied energy spectra
 
 inputParams = AF.inputsUQ(data_path,Tsamp,SpSamp,Nloc,Nsamp,cfdnc)
 
@@ -116,7 +117,7 @@ if UQEval:
 		AF.plot2D(plotinpts)
 
 
-SpSamp = 1 	#inorder to save memory, considered only 1 periodic streamwise locations for the simple channel
+SpSamp = 4 	#inorder to save memory, considered only 1 periodic streamwise locations for the simple channel
 			#SpSamp = 4 for square bars case
 
 

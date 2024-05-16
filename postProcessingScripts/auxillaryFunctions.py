@@ -104,7 +104,6 @@ def UQEval(Inparams):
 	dbWallMean = {}
 	dbWallVar = {}
 
-
 	for var in dbProfs.keys():
 		MeanTmp = np.zeros((Inparams.Nloc,np.shape(dbProfs['x'])[1]))
 		VarTmp = np.zeros((Inparams.Nloc,np.shape(dbProfs['x'])[1]))
@@ -113,7 +112,7 @@ def UQEval(Inparams):
 		else:
 			tmpProfs = []
 			for numPrfs in range(Inparams.Nloc):
-				tmpProfs.append(np.zeros((np.shape(dbProfs[var])[0]*int(Inparams.Tsamp/Inparams.Nloc),np.shape(dbProfs[var])[1])))
+				tmpProfs.append(np.zeros((Inparams.Nsamp,np.shape(dbProfs[var])[1])))
 			for tsmp in range(Inparams.Tsamp):
 				for locsmp in range(Inparams.SpSamp):
 					for numPrfs in range(Inparams.Nloc):
@@ -269,7 +268,7 @@ def plot2D(inputParams):
 
 	if inputParams.ylbl==r'$\overline{U}^+$':
 		ulinP = (inputParams.x[inputParams.x<15])
-		ulogP = (1/0.384)*np.log(inputParams.x[np.where((inputParams.x>30)&(inputParams.x<200))])+5.2
+		ulogP = (1/0.41)*np.log(inputParams.x[np.where((inputParams.x>30)&(inputParams.x<200))])+5.2
 		plt.semilogx(ulinP,ulinP,color='red',linestyle='dashdot',linewidth=inputParams.Lwdth-0.8)
 		plt.semilogx(inputParams.x[np.where((inputParams.x>30)&(inputParams.x<200))],ulogP,color='red',linestyle='dashdot',linewidth=inputParams.Lwdth-0.8)
 
