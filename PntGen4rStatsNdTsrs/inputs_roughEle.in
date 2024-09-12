@@ -14,5 +14,5 @@ k    = 0.1    #roughness element height
 [Interpolating Mesh]
 xpvrt = 1.0 1.2 1.4 1.6 #streamwise locations at which profiles are extracted
 yprt = 64    #number of interpolating points on each profile
-zprt = 228
+zprt = 228   #228
 
