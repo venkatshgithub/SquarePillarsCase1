@@ -1,0 +1,68 @@
+#
+# nek parameter file
+#
+[GENERAL] 
+stopAt = endTime #numSteps #endTime
+endTime = 150
+#numSteps = 150
+
+dt = 2.0e-04
+timeStepper = bdf3
+variableDt = yes
+targetCFL = 3.0
+
+writeControl = runTime #timeStep #runTime
+writeInterval = 10.0 
+
+dealiasing = yes
+filtering = hpfrt
+filterWeight = 10.0
+filterCutoffRatio = 0.9
+
+#GridError estimator parameters
+userParam01 = 1000000 # Start collecting error estimators (Number of time iterations)
+userParam02 = 2       # initial averaging time for err. ind. (Code time units)
+userParam03 = 10       # max averaging time for err. ind.     (Code time units)
+userParam04 = 1.1     # ratio for averaging time for err. ind.
+
+[PROBLEMTYPE]
+equation = incompNS
+stressFormulation = no
+variableProperties = no
+
+[PRESSURE]
+residualTol = 1e-4
+residualProj = yes
+
+[VELOCITY]
+residualTol = 1e-6
+residualProj = yes
+density = 1.0
+viscosity = -10000
+advection = yes
+
+#
+[_RPRM]               # Runtime parameter section for rprm module
+PARFWRITE            = no                     # Do we write runtime parameter file
+PARFNAME             = outparfile             # Runtime parameter file name for output (without .par)
+#
+[_MNTR]              # Runtime parameter section for monitor module
+LOGLEVEL             = 4                      # Logging threshold for toolboxes
+WALLTIME             = 23:45                  # Simulation wall time
+#
+[_CHKPT]             # Runtime paramere section for checkpoint module
+READCHKPT            = yes                    # Restat from checkpoint
+CHKPFNUMBER          = 1                      # Restart file number
+CHKPINTERVAL         = 10000                    # Checkpiont saving frequency (number of time steps)
+#
+[_STAT]             # Runtime paramere section for statistics module
+AVSTEP               = 20
+SKSTEP               = 10000000
+IOSTEP               = 10000
+#
+[_TSRS]                 # Runtime paramere section for time series module
+TSTART               = 150.0                    # Sampling starting time
+TINT                 = 0.025                   # Samplind time interval
+SKSTEP               = 2                      # Skipped initial steps
+
+
