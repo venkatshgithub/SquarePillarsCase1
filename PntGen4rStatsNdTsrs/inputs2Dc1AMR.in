@@ -1,0 +1,16 @@
+# Input parameters for post-processing of the statistics of the periodic hill case
+ 
+[Fluid Properties]
+nu = 1E-04     #viscosity (what is set in the simulation)
+rho = 1.0     #density (what is used in the simulation)
+
+[roughElement details]
+Lx = 1.0      #Length of the domain
+Ly = 2.0      #height of the domain
+Lz = 0.03
+k    = 0.1    #roughness element height
+
+[Interpolating Mesh]
+xpvrt = 0 0.45 0.5 0.6 0.9 #streamwise locations at which profiles are extracted
+npvrt = 600    #number of interpolating points on each profile
+npwall = 2160  #number of interpolating points on the lower wall

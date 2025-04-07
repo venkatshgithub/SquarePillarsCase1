@@ -5,7 +5,7 @@
 ####################################################################
 #
 import sys
-sys.path.append('./pp_Python/modules/')
+sys.path.append('./modules/')
 import struct
 import matplotlib.pyplot as plt
 from _interface import dbMaker,read_pp_inputs
@@ -163,5 +163,6 @@ if __name__ == "__main__":
         lpos[0] = ptdst[il]
         set_pnt_pos(data,npoints,lpos)
         npoints = npoints +1
+    set_trace()
     # write points to the file
     write_int_pos(fpath,fname,wdsize,emode,data)

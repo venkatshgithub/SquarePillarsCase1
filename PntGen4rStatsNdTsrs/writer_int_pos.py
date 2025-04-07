@@ -96,7 +96,7 @@ if __name__ == "__main__":
     #emode = '<'
 
     # domain parameters
-    params=read_pp_inputs('./inputs_roughEle.in')
+    params=read_pp_inputs('./inputs3Dc1AMR.in')
     Lx = params['Lx']
     Ly = params['Ly']
     Lz = params['Lz']
