@@ -1,0 +1,13 @@
+__pycache__
+.idea
+*0.f0*
+*.nek5000
+*_checkpoints
+dist
+*.egg-info
+*.hdf5
+*.vts
+*.png
+*.npy
+build/
+docs/
