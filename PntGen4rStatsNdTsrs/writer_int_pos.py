@@ -30,6 +30,34 @@ def set_pnt_pos(data,il,lpos):
     for jl in range(data.ldim):
             data_pos[jl] =  lpos[jl]
 
+def get_TimSrsDistr(xloc,block,npvrt,block_limits,Lx,Ly,k,wbyk):
+    # this functions the whole distribution of y at a given x location
+
+    ptdst = np.linspace(0.0,1.0,npvrt)
+    ymax=Ly  # max vertical line position
+
+    ymin = squareRough(xloc,Lx,Ly,k,wbyk)
+
+    ydistTot = np.zeros_like(ptdst)
+    for jl in range(npvrt):
+        ydistTot[jl] = ymin+0.5*(ymax-ymin)*(1-np.tanh(betay*(1-2*ptdst[jl]))/np.tanh(betay)) #implemented based on the IITK CFD grid stretching
+
+    if block=="lower":
+
+        upIndx = np.abs(ydistTot-block_limits[-1]).argmin()
+        ydist = ydistTot[:upIndx+1]
+
+    elif block=="upper":
+
+        lowIndx = np.abs(ydistTot-block_limits[0]).argmin()
+
+        ydist = ydistTot[lowIndx:]
+    else:
+        ydist=ydistTot
+
+    return ydist
+
+
 def squareRough(x,Lx,Ly,k,wbyk):
 
     wdt = k*wbyk
@@ -96,12 +124,17 @@ if __name__ == "__main__":
     #emode = '<'
 
     # domain parameters
-    params=read_pp_inputs('./inputs3Dc1AMR.in')
+    params=read_pp_inputs('./inputs_roughEleSpectrapaper.in')
     Lx = params['Lx']
     Ly = params['Ly']
     Lz = params['Lz']
     wbyk = params['wbyk']
     k = params['k']
+
+    # case parameters 
+    blockType = "None" # "lower" or "upper" or "None"
+    block_limits = [0,2] # list of lower/upper block limits otherwise [0,2] for total
+
 
     leps = 0.001
     betay = 2.5
@@ -113,9 +146,15 @@ if __name__ == "__main__":
     xpvrt = params['xpvrt']
     npzrt = int(params['zprt'])
  
+    ysize = []
+
+    for il in range(xpvrt.size):
+        yPnts = get_TimSrsDistr(xpvrt[il],blockType,npvrt,block_limits,Lx,Ly,k,wbyk)
+        ysize.append(np.size(yPnts))
+  
     # allocate space
     ldim = 3
-    npoints = int(npvrt*npzrt*xpvrt.size)
+    npoints = int(np.max(ysize)*npzrt*xpvrt.size)
 
     data = pset(ldim,npoints)
     
@@ -124,23 +163,22 @@ if __name__ == "__main__":
     # initialise point positions
     lpos = np.zeros(data.ldim)
 
-    # start counting points
-    npoints = 0
-
     zpnts = np.linspace(0,Lz,npzrt)
 
     # scaled point distribution
     ptdst = np.linspace(0.0,1.0,npvrt)
-    ymax=Ly
-    # max vertical line position
+    ymax=Ly  # max vertical line position
+
+    # start counting points
+    npoints = 0
     for il in range(xpvrt.size):
-        ymin = squareRough(xpvrt[il],Lx,Ly,k,wbyk)
         # x coordinate
         lpos[0] = xpvrt[il]
+        yPnts = get_TimSrsDistr(xpvrt[il],blockType,npvrt,block_limits,Lx,Ly,k,wbyk)
         for kl in range(npzrt):
             lpos[2] = zpnts[kl]
-            for jl in range(npvrt):
-                lpos[1] = ymin+0.5*(ymax-ymin)*(1-np.tanh(betay*(1-2*ptdst[jl]))/np.tanh(betay)) #implemented based on the IITK CFD grid stretching
+            for jl in range(np.size(yPnts)):
+                lpos[1] = yPnts[jl]
                 set_pnt_pos(data,npoints,lpos)
                 npoints = npoints +1
 
