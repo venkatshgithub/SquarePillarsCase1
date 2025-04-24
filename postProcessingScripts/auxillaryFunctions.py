@@ -10,11 +10,14 @@ from scipy import stats
 import pickle
 from scipy.signal import savgol_filter
 from pdb import set_trace
+from scipy.ndimage import gaussian_filter
 import matplotlib as mpl
 from matplotlib.ticker import FuncFormatter, MultipleLocator
 from _interface import dbMaker,read_pp_inputs
 import turbStats
 import plotter
+from matplotlib.ticker import MaxNLocator
+import h5py
 
 mpl.rcParams['mathtext.fontset'] = 'stix'
 mpl.rcParams['font.family'] = 'STIXGeneral'
@@ -58,22 +61,12 @@ def dat_read(fname,LnOmt,numcol,dlim):
 
 class inputsPlot:
 
-    def __init__(self,fname,xvar,yvar,Lim,lneStyle,lneWdth,axScale,xlim,ylim,xlbl,ylbl):
+    def __init__(self,fname,xvar,yvar,Lim,lneStyle,color,lneWdth,axScale,xlim,ylim,xlbl,ylbl):
     	self.Fname=fname
     	self.x = xvar
     	self.y = yvar
     	self.Lstyle = lneStyle
-
-    	if lneStyle[-1]=='r':
-    		self.color = 'r'
-    	elif lneStyle[-1]=='g':
-    		self.color = 'g'
-    	elif lneStyle[-1]=='b':
-    		self.color= 'b'
-    	elif lneStyle[-1]=='m':
-    		self.color='m'
-    	else:
-    		self.color = 'k'
+    	self.color = color
     	self.Lwdth = lneWdth
     	self.axScale = axScale
     	self.xlim = xlim
@@ -97,10 +90,69 @@ class inputsPlotContour:
 		self.xlbl=xlbl 
 		self.ylbl=ylbl
 		self.clbl=cbarlbl
-		self.cbtype=cbarType
+		if "--" in cbarType:
+			self.lnStyle = 'dashed'
+			self.cbtype = cbarType[-1]
+		elif "-" in cbarType:
+			self.lnStyle = 'solid'
+			self.cbtype = cbarType[-1]
+		else:
+			print('just works only for solid and dashed at the moment')
+			self.cbtype=cbarType[-1]
+			self.lnStyle='solid'
 		self.axScale = axScale
 
-def periodicSegmntns(data,lenPerd,Nrep,Offset):
+class inputsPlotContourQuiv:
+
+	def __init__(self,fname,xvar,yvar,cntvar,u,v,clrRnge,axScale,xlim,ylim,xlbl,ylbl,cbarlbl,cbarType):
+		self.Fname=fname
+		self.x=xvar
+		self.y=yvar
+		self.cvar=cntvar
+		self.crnge=clrRnge
+		self.xlim=xlim
+		self.ylim=ylim
+		self.xlbl=xlbl 
+		self.ylbl=ylbl
+		self.clbl=cbarlbl
+		self.cbtype=cbarType
+		self.axScale = axScale
+		self.u = u
+		self.v = v
+
+class HDF5Data:
+	#HDF5Data(file3['xyz']).get_data() will get data of 'xyz' key
+    def __init__(self, dataset):
+        # Store the data as an attribute
+        self.data = dataset[:]
+        self.shape = dataset.shape
+        self.attrs = dataset.attrs  # Optional: store attributes if needed
+
+    def get_data(self):
+        return self.data
+
+    def get_shape(self):
+        return self.shape
+
+    def get_attributes(self):
+        return self.attrs
+
+def hdf5ToDic(coords,data,varbs):
+
+	varDic = {}
+
+	varDic['x'] = (HDF5Data(coords['xyz']).get_data())[:,0]
+	varDic['y'] = (HDF5Data(coords['xyz']).get_data())[:,1]
+	varDic['z'] = (HDF5Data(coords['xyz']).get_data())[:,2]
+
+	for var in varbs:
+		varDic[var] = (HDF5Data(data[var]).get_data())[:]
+
+	varDic['nu'] = 0.0001
+
+	return varDic
+
+def periodicSegmntns(data,lenPerd,Nrep):
 
 	dataPerd = {}
 	for var in data.keys():
@@ -123,7 +175,7 @@ def periodicSegmntns(data,lenPerd,Nrep,Offset):
 	dataPerd['y'] = data['y'][:lenIndcs]
 	return dataPerd
 
-def averaging(data):
+def averaging(data,Offset):
 	dataOut = {}
 	for var in data.keys():
 		dataVar =[]
@@ -131,14 +183,46 @@ def averaging(data):
 			continue
 		else:
 			for Nperd in range(np.shape(data[var])[0]):
-				dataVar.append(savgol_filter(data[var][Nperd],5,2))
+				#dataVar.append(savgol_filter(data[var][Nperd],5,3))
+				dataVar.append(data[var][Nperd])
+		#dataOut[var] = savgol_filter(np.mean(dataVar,axis=0),5,3)
 		dataOut[var] = np.mean(dataVar,axis=0)
-	dataOut['x'] = data['x'][0]
-	dataOut['y'] = data['y'][0]
+
+	dataOut['x'] = data['x']
+	dataOut['y'] = data['y']
 	dataOut['nu']=data['nu']
+
+	for var in data.keys():
+
+		if var=='x' or var=='nu':
+			continue
+		else:
+			if Offset<0:
+				tmp = np.zeros(np.size(dataOut['x']))
+				indxOffst = np.argmin(np.abs(dataOut['x']+Offset))
+				tmp[indxOffst:] = dataOut[var][:-indxOffst]
+				tmp[:indxOffst] = dataOut[var][-indxOffst:]
+				dataOut[var] = tmp
+			elif Offset>0:
+				tmp = np.zeros(np.size(dataOut['x']))
+				indxOffst = np.argmin(np.abs(dataOut['x']-Offset))
+				tmp[-indxOffst:] = dataOut[var][:indxOffst]
+				tmp[:indxOffst] = dataOut[var][-indxOffst:]
+				dataOut[var] = tmp				
+			else:
+				continue
+
 
 	return dataOut
 
+def plotCmp(desrVal,refVal):
+
+	if np.shape(desrVal)!= np.shape(refVal):
+		raise Exception(f"The provided arrays are not equal in size")
+	else:
+		perc = 100*np.abs((desrVal-refVal)/refVal)
+
+	return perc
 
 def UQEval(Inparams):
 	tfac = stats.t.ppf(1-(1-Inparams.cfdnc)*0.5, Inparams.Nsamp)
@@ -247,6 +331,7 @@ def timNekMerger(inptArgL,inptArgU):	#takes two input arguments assigned to lowe
 		x_L, y_L, z_L, ux_L, uy_L, uz_L, P_L, omgX_L, omgY_L, omgZ_L = ([[] for _ in range(dataLow.ntsnap)] for i in range(10))
 		x_U, y_U, z_U, ux_U, uy_U, uz_U, P_U, omgX_U, omgY_U, omgZ_U = ([[] for _ in range(dataUp.ntsnap)] for i in range(10))
 
+
 		for snap in range(dataLow.ntsnap):
 			for nPnt in range(dataLow.npoints):
 				data_pos=getattr(dataLow.pset[nPnt],'pos')
@@ -287,6 +372,7 @@ def timNekMerger(inptArgL,inptArgU):	#takes two input arguments assigned to lowe
 
 		x2DL, y2DL, z2DL, ux2DL, uy2DL, uz2DL, P2DL, omgX2DL, omgY2DL, omgZ2DL =  ([[] for _ in range(dataLow.ntsnap)] for i in range(10))
 		x2DU, y2DU, z2DU, ux2DU, uy2DU, uz2DU, P2DU, omgX2DU, omgY2DU, omgZ2DU =  ([[] for _ in range(dataUp.ntsnap)] for i in range(10))
+
 
 		for snap in range(dataLow.ntsnap):
 
@@ -383,49 +469,62 @@ def timNekMerger(inptArgL,inptArgU):	#takes two input arguments assigned to lowe
 								
 					z3DU[snap,:,yloc,xloc] = z3DU[snap,np.argsort(z3DU[snap][:,yloc,xloc]),yloc,xloc]
 
-		upAdjstdIndx = np.abs(y3DU[10,10,:,1] -y3DL[10,10,-1,1]).argmin()
-
-		totLen = inptArgL.nypnt+inptArgU.nypnt-upAdjstdIndx
+		#limIndxL = np.max([np.abs(0.4-y3DL[10,10,-1,0]).argmin(),np.abs(0.4-y3DL[10,10,-1,1]).argmin(),np.abs(0.4-y3DL[10,10,-1,2]).argmin(),np.abs(0.4-y3DL[10,10,-1,3]).argmin()])
+		#limIndxU = np.max([np.abs(0.4-y3DU[10,10,-1,0]).argmin(),np.abs(0.4-y3DU[10,10,-1,1]).argmin(),np.abs(0.4-y3DU[10,10,-1,2]).argmin(),np.abs(0.4-y3DU[10,10,-1,3]).argmin()])
+		limIndx = np.max([np.abs(y3DU[10,10,0,0]-y3DL[10,10,:,0]).argmin(),np.abs(y3DU[10,10,0,1]-y3DL[10,10,:,1]).argmin(),np.abs(y3DU[10,10,0,2]-y3DL[10,10,:,2]).argmin(),np.abs(y3DU[10,10,0,3]-y3DL[10,10,:,3]).argmin()])
+		#totLen = inptArgL.nypnt+inptArgU.nypnt-limIndx
+		totLen = limIndx+inptArgU.nypnt
 
 		x3D = np.zeros((dataLow.ntsnap,inptArgL.nzpnt,totLen,inptArgL.nxpnt),order='F')
 		y3D, z3D, ux3D, uy3D, uz3D, P3D, omgX3D, omgY3D, omgZ3D = (np.zeros_like(x3D) for i in range(9))
 
-	
-		for snap in range(dataLow.ntsnap):
-			for xloc in range(inptArgL.nxpnt):
-				x3D[snap,:,:inptArgL.nypnt,xloc] = x3DL[snap,:,:,xloc]
-				x3D[snap,:,inptArgL.nypnt:,xloc] = x3DU[snap,:,upAdjstdIndx:,xloc]
 
-				y3D[snap,:,:inptArgL.nypnt,xloc] = y3DL[snap,:,:,xloc]
-				y3D[snap,:,inptArgL.nypnt:,xloc] = y3DU[snap,:,upAdjstdIndx:,xloc]
+		for xloc in range(inptArgL.nxpnt):
+			limIndx = 1+np.abs(y3DL[10,10,:,xloc]-y3DU[10,10,0,xloc]).argmin()
+			for snap in range(dataLow.ntsnap):
+#				x3D[snap,:,:limIndx,xloc] = x3DL[snap,:,:limIndx,xloc]
+				x3D[snap,:,:limIndx,xloc] = x3DL[snap,:,:limIndx,xloc]
+				x3D[snap,:,limIndx-1:,xloc] = x3DU[snap,:,:,xloc]
 
-				z3D[snap,:,:inptArgL.nypnt,xloc] = z3DL[snap,:,:,xloc]
-				z3D[snap,:,inptArgL.nypnt:,xloc] = z3DU[snap,:,upAdjstdIndx:,xloc]
+#				y3D[snap,:,:inptArgL.nypnt,xloc] = y3DL[snap,:,:,xloc]
+				y3D[snap,:,:limIndx,xloc] = y3DL[snap,:,:limIndx,xloc]				
+				y3D[snap,:,limIndx-1:,xloc] = y3DU[snap,:,:,xloc]
 
+#				z3D[snap,:,:inptArgL.nypnt,xloc] = z3DL[snap,:,:,xloc]
+				z3D[snap,:,:limIndx,xloc] = z3DL[snap,:,:limIndx,xloc]				
+				z3D[snap,:,limIndx-1:,xloc] = z3DU[snap,:,:,xloc]
 
-				ux3D[snap,:,:inptArgL.nypnt,xloc] = ux3DL[snap,:,:,xloc]
-				ux3D[snap,:,inptArgL.nypnt:,xloc] = ux3DU[snap,:,upAdjstdIndx:,xloc]
-
-
-				uy3D[snap,:,:inptArgL.nypnt,xloc] = uy3DL[snap,:,:,xloc]
-				uy3D[snap,:,inptArgL.nypnt:,xloc] = uy3DU[snap,:,upAdjstdIndx:,xloc]
-
-
-				uz3D[snap,:,:inptArgL.nypnt,xloc] = uz3DL[snap,:,:,xloc]
-				uz3D[snap,:,inptArgL.nypnt:,xloc] = uz3DU[snap,:,upAdjstdIndx:,xloc]
+#				ux3D[snap,:,:inptArgL.nypnt,xloc] = ux3DL[snap,:,:,xloc]
+				ux3D[snap,:,:limIndx,xloc] = ux3DL[snap,:,:limIndx,xloc]
+				ux3D[snap,:,limIndx-1:,xloc] = ux3DU[snap,:,:,xloc]
 
 
-				P3D[snap,:,:inptArgL.nypnt,xloc] = P3DL[snap,:,:,xloc]
-				P3D[snap,:,inptArgL.nypnt:,xloc] = P3DU[snap,:,upAdjstdIndx:,xloc]
+#				uy3D[snap,:,:inptArgL.nypnt,xloc] = uy3DL[snap,:,:,xloc]
+				uy3D[snap,:,:limIndx,xloc] = uy3DL[snap,:,:limIndx,xloc]				
+				uy3D[snap,:,limIndx-1:,xloc] = uy3DU[snap,:,:,xloc]
 
-				omgX3D[snap,:,:inptArgL.nypnt,xloc] = omgX3DL[snap,:,:,xloc]
-				omgX3D[snap,:,inptArgL.nypnt:,xloc] = omgX3DU[snap,:,upAdjstdIndx:,xloc]
 
-				omgY3D[snap,:,:inptArgL.nypnt,xloc] = omgY3DL[snap,:,:,xloc]
-				omgY3D[snap,:,inptArgL.nypnt:,xloc] = omgY3DU[snap,:,upAdjstdIndx:,xloc]
+#				uz3D[snap,:,:inptArgL.nypnt,xloc] = uz3DL[snap,:,:,xloc]
+				uz3D[snap,:,:limIndx,xloc] = uz3DL[snap,:,:limIndx,xloc]				
+				uz3D[snap,:,limIndx-1:,xloc] = uz3DU[snap,:,:,xloc]
 
-				omgZ3D[snap,:,:inptArgL.nypnt,xloc] = omgZ3DL[snap,:,:,xloc]
-				omgZ3D[snap,:,inptArgL.nypnt:,xloc] = omgZ3DU[snap,:,upAdjstdIndx:,xloc]				
+
+#				P3D[snap,:,:inptArgL.nypnt,xloc] = P3DL[snap,:,:,xloc]
+				P3D[snap,:,:limIndx,xloc] = P3DL[snap,:,:limIndx,xloc]
+				P3D[snap,:,limIndx-1:,xloc] = P3DU[snap,:,:,xloc]
+
+#				omgX3D[snap,:,:limIndx,xloc] = omgX3DL[snap,:,:,xloc]
+				omgX3D[snap,:,:limIndx,xloc] = omgX3DL[snap,:,:limIndx,xloc]				
+				omgX3D[snap,:,limIndx-1:,xloc] = omgX3DU[snap,:,:,xloc]
+
+#				omgY3D[snap,:,:limIndx,xloc] = omgY3DL[snap,:,:,xloc]
+				omgY3D[snap,:,:limIndx,xloc] = omgY3DL[snap,:,:limIndx,xloc]
+				omgY3D[snap,:,limIndx-1:,xloc] = omgY3DU[snap,:,:,xloc]
+
+#				omgZ3D[snap,:,:limIndx,xloc] = omgZ3DL[snap,:,:,xloc]
+				omgZ3D[snap,:,:limIndx,xloc] = omgZ3DL[snap,:,:limIndx,xloc]				
+				omgZ3D[snap,:,limIndx-1:,xloc] = omgZ3DU[snap,:,:,xloc]				
+
 
 		data3D = {'x3D':x3D,'y3D':y3D,'z3D':z3D,'ux3D':ux3D,'uy3D':uy3D,'uz3D':uz3D,'omgX3D':omgX3D,'omgY3D':omgY3D,'omgZ3D':omgZ3D,'P3D':P3D}
 
@@ -548,10 +647,70 @@ def twoPntCorr2D(arr1,arr2,coordPln,refLoc):
 	return Ruu
 
 
+def mult2Dcontour_maker(inputParams):
 
+	figDimen = np.array([12,9])
+	DPI = 500
+	textFontSize = 32
+	gcaFontSize = 28
+	fig = plt.figure(0,figsize=(figDimen[0],figDimen[1]))
+	ax = plt.axes()
+	plt.setp(ax.get_xticklabels(),fontsize=textFontSize)
+	plt.setp(ax.get_yticklabels(),fontsize=textFontSize)
+	ax.set_xlabel(inputParams[0].xlbl,fontsize=gcaFontSize)
+	ax.set_ylabel(inputParams[0].ylbl,fontsize=gcaFontSize)
 
+	for cs in range(np.size(inputParams)):
+		cnt=plt.contour(inputParams[cs].x,inputParams[cs].y,gaussian_filter(inputParams[cs].cvar,sigma=0.6),levels=inputParams[cs].crnge,colors=inputParams[cs].cbtype,linestyles=inputParams[cs].lnStyle,linewidths=2.5)	
+	if inputParams[0].axScale=='xlog':
+		plt.xscale('log')
+	elif inputParams[0].axScale=='ylog':
+		plt.yscale('log')
+	elif inputParams[0].axScale=='loglog':
+		plt.xscale('log')
+		plt.yscale('log')
+	#plt.clabel(cnt, inline= 1, fontsize=gcaFontSize, fmt='%1.2f')
+	plt.xlim(inputParams[0].xlim)
+	plt.ylim(inputParams[0].ylim)	
+	plt.tight_layout()
+
+	plt.savefig(inputParams[0].Fname,bbox_inches='tight',dpi=DPI)
+	print("Saving file name : " + inputParams[0].Fname)
+	plt.close()
 
 def frame2Dcontour_maker(inputParams):
+
+	figDimen = np.array([12,9])
+	DPI = 500
+	textFontSize = 32
+	gcaFontSize = 28
+	fig = plt.figure(0,figsize=(figDimen[0],figDimen[1]))
+	ax = plt.axes()
+	plt.setp(ax.get_xticklabels(),fontsize=textFontSize)
+	plt.setp(ax.get_yticklabels(),fontsize=textFontSize)
+	ax.set_xlabel(inputParams.xlbl,fontsize=gcaFontSize)
+	ax.set_ylabel(inputParams.ylbl,fontsize=gcaFontSize)
+	cnt=plt.contourf(inputParams.x,inputParams.y,inputParams.cvar,inputParams.crnge,cmap=inputParams.cbtype,extend='both')	
+	if inputParams.axScale=='xlog':
+		plt.xscale('log')
+	elif inputParams.axScale=='ylog':
+		plt.yscale('log')
+	elif inputParams.axScale=='loglog':
+		plt.xscale('log')
+		plt.yscale('log')
+	plt.xlim(inputParams.xlim)
+	plt.ylim(inputParams.ylim)
+	cb = plt.colorbar(format="%2.2f",orientation='horizontal')
+	cb.ax.tick_params(labelsize=gcaFontSize)
+	cb.ax.set_xlabel(inputParams.clbl,fontsize=gcaFontSize-10)
+	for cb in cnt.collections:
+		cb.set_edgecolor("face")
+	plt.tight_layout()
+	plt.savefig(inputParams.Fname,bbox_inches='tight',dpi=DPI)
+	print("Saving file name : " + inputParams.Fname)
+	plt.close()
+
+def frame2DcontourQuiv_maker(inputParams):
 
 	figDimen = np.array([12,9])
 	DPI = 500
@@ -575,11 +734,11 @@ def frame2Dcontour_maker(inputParams):
 	cb.ax.set_xlabel(inputParams.clbl,fontsize=gcaFontSize-10)
 	for cb in cnt.collections:
 		cb.set_edgecolor("face")
+	plt.quiver([inputParams.x,inputParams.y],inputParams.u,inputParams.v,pivot='mid',width=0.1)
 	plt.tight_layout()
 	plt.savefig(inputParams.Fname,bbox_inches='tight',dpi=DPI)
 	print("Saving file name : " + inputParams.Fname)
 	plt.close()
-
 
 
 def plot2D(inputParams):
@@ -593,6 +752,8 @@ def plot2D(inputParams):
 	ax = plt.axes()
 	Names  = {'FileName':inputParams.Fname}
 
+	plt.ylim(ymin=(inputParams.ylim)[0],ymax=(inputParams.ylim)[1])
+	plt.xlim(xmin=(inputParams.xlim)[0],xmax=(inputParams.xlim)[1])
 	if inputParams.axScale=='xlog':
 		plt.plot(inputParams.x,inputParams.y,inputParams.Lstyle,ms=5,markevery=10,linewidth=inputParams.Lwdth)
 		if inputParams.varAx=='x':
@@ -632,8 +793,6 @@ def plot2D(inputParams):
 	plt.grid(True,which='both',linewidth=1)
 	plt.setp(ax.get_xticklabels(),fontsize=gcaFontSize)	
 	plt.setp(ax.get_yticklabels(),fontsize=gcaFontSize)
-	plt.ylim(ymin=(inputParams.ylim)[0],ymax=(inputParams.ylim)[1])
-	plt.xlim(xmin=(inputParams.xlim)[0],xmax=(inputParams.xlim)[1])
 	ax.set_xlabel(inputParams.xlbl,fontsize=textFontSize)
 	ax.set_ylabel(inputParams.ylbl,fontsize=textFontSize)
 	plt.tight_layout()
@@ -656,7 +815,7 @@ def plot2DMult(inputParams):
 
 	if inputParams[0].axScale=='xlog':
 		for cs in range(np.size(inputParams)):
-			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,ms=8,markevery=10,linewidth=inputParams[cs].Lwdth)
+			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,color=inputParams[cs].color,ms=8,markevery=1,linewidth=inputParams[cs].Lwdth)
 			if inputParams[cs].varAx=='x':
 				plt.fill_betweenx(inputParams[cs].y,inputParams[cs].lowLim,inputParams[cs].upLim,color=inputParams[cs].color,alpha=0.4)
 			elif inputParams[cs].varAx=='y':
@@ -664,7 +823,7 @@ def plot2DMult(inputParams):
 		plt.xscale('log')	
 	elif inputParams[0].axScale=='ylog':
 		for cs in range(np.size(inputParams)):
-			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,ms=8,markevery=10,linewidth=inputParams[cs].Lwdth)
+			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,color=inputParams[cs].color,ms=8,markevery=1,linewidth=inputParams[cs].Lwdth)
 			if inputParams[cs].varAx=='x':
 				plt.fill_betweenx(inputParams[cs].y,inputParams[cs].lowLim,inputParams[cs].upLim,color=inputParams[cs].color,alpha=0.4)
 			elif inputParams[cs].varAx=='y':
@@ -672,7 +831,7 @@ def plot2DMult(inputParams):
 		plt.yscale('log')		
 	elif inputParams[0].axScale=='loglog':
 		for cs in range(np.size(inputParams)):
-			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,ms=8,markevery=10,linewidth=inputParams[cs].Lwdth)
+			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,color=inputParams[cs].color,ms=8,markevery=1,linewidth=inputParams[cs].Lwdth)
 			if inputParams[cs].varAx=='x':
 				plt.fill_betweenx(inputParams[cs].y,inputParams[cs].lowLim,inputParams[cs].upLim,color=inputParams[cs].color,alpha=0.4)
 			elif inputParams[cs].varAx=='y':
@@ -681,7 +840,7 @@ def plot2DMult(inputParams):
 		plt.xscale('log')
 	else:
 		for cs in range(np.size(inputParams)):
-			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,ms=8,markevery=10,linewidth=inputParams[cs].Lwdth)	
+			plt.plot(inputParams[cs].x,inputParams[cs].y,inputParams[cs].Lstyle,color=inputParams[cs].color,ms=8,markevery=1,linewidth=inputParams[cs].Lwdth)	
 			if inputParams[cs].varAx=='x':
 				plt.fill_betweenx(inputParams[cs].y,inputParams[cs].lowLim,inputParams[cs].upLim,color=inputParams[cs].color,alpha=0.4)
 			elif inputParams[cs].varAx=='y':
@@ -695,11 +854,13 @@ def plot2DMult(inputParams):
 		plt.semilogx(ulinP,ulinP,color='red',linestyle='dashdot',linewidth=inputParams[0].Lwdth-0.8)
 		plt.semilogx(inputParams[0].x[np.where((inputParams[0].x>30)&(inputParams[0].x<200))],ulogP,color='red',linestyle='dashdot',linewidth=inputParams[0].Lwdth-0.8)
 
+
+
+	plt.ylim(ymin=(inputParams[0].ylim)[0],ymax=(inputParams[0].ylim)[1])
+	plt.xlim(xmin=(inputParams[0].xlim)[0],xmax=(inputParams[0].xlim)[1])
 	plt.grid(True,which='both',linewidth=1)
 	plt.setp(ax.get_xticklabels(),fontsize=gcaFontSize)	
 	plt.setp(ax.get_yticklabels(),fontsize=gcaFontSize)
-	plt.ylim(ymin=(inputParams[0].ylim)[0],ymax=(inputParams[0].ylim)[1])
-	plt.xlim(xmin=(inputParams[0].xlim)[0],xmax=(inputParams[0].xlim)[1])
 	ax.set_xlabel(inputParams[0].xlbl,fontsize=textFontSize)
 	ax.set_ylabel(inputParams[0].ylbl,fontsize=textFontSize)
 	plt.tight_layout()
@@ -719,18 +880,17 @@ def plot2DbarsMult(inputParams):
 	colors = ['r','g','b']
 	Names  = {'FileName':inputParams[0].Fname}
 
-	width = 0.25
-
+	width = 1./(np.size(inputParams))
 
 	for cs in range(np.size(inputParams)):
-		plt.bar(inputParams[cs].x+width*cs, inputParams[cs].y, color = inputParams[cs].color,width = inputParams[cs].Lwdth) 
+		plt.bar(inputParams[cs].x+width*cs, inputParams[cs].y, color = inputParams[cs].color,width = width) 
 
 	plt.grid(True,which='both',linewidth=1)
 	plt.setp(ax.get_xticklabels(),fontsize=gcaFontSize)	
 	plt.setp(ax.get_yticklabels(),fontsize=gcaFontSize)
 	ax.set_xlabel(inputParams[0].xlbl,fontsize=textFontSize)
 	ax.set_ylabel(inputParams[0].ylbl,fontsize=textFontSize)
-	plt.xticks(np.arange(1,20,1)+inputParams[cs].Lwdth,np.round(np.arange(0.1,2,0.1),1))
+	plt.xticks(np.arange(1,20,1)+width*0.5*np.size(inputParams),np.round(np.arange(0.1,2,0.1),1))
 	plt.ylim(ymin=(inputParams[0].ylim)[0],ymax=(inputParams[0].ylim)[1])
 	plt.xlim(xmin=(inputParams[0].xlim)[0],xmax=(inputParams[0].xlim)[1])
 	plt.tight_layout()
@@ -739,8 +899,160 @@ def plot2DbarsMult(inputParams):
 	plt.close()
 
 
+def create_subplots(rows, cols, subplot_data, save_path=None):
+	"""
+	Creates a grid of subplots and populates each subplot based on the input data.
+	
+	Parameters:
+	rows (int): The number of rows of subplots.
+	cols (int): The number of columns of subplots.
+	subplot_data (list): A list of dictionaries, each containing data and settings for a subplot.
+						Each dictionary should contain the keys: 'title', 'x', 'y', 'xlabel', 'ylabel'.
+	save_path (str): The path to save the figure. If None, the figure will not be saved.
+	"""
+	# Create a figure and axes arra
+	fig, axes = plt.subplots(rows, cols, figsize=(cols*6, rows*5))
+	DPI = 500
+	textFontSize = 20
+	gcaFontSize = 18
+	colors = ['r','g','b']
+
+	# Flatten axes array for easier indexing
+	axes = axes.flatten()
+    
+	# Iterate over each subplot and its corresponding data
+	for i, ax in enumerate(axes):
+		if i < len(subplot_data):
+			data = subplot_data[i]
+
+			# Plot the data
+			for cs in range(len(data)):
+				ax.plot(data[cs].x,data[cs].y,data[cs].Lstyle,color=data[cs].color,ms=4,markevery=1,linewidth=data[cs].Lwdth-0.5)	
+				if data[cs].varAx=='x':
+					ax.fill_betweenx(data[cs].y,data[cs].lowLim,data[cs].upLim,color=data[cs].color,alpha=0.4)
+				elif data[cs].varAx=='y':
+					ax.fill_between(data[cs].x,data[cs].lowLim,data[cs].upLim,color=data[cs].color,alpha=0.4)
+				if data[cs].axScale=='loglog':
+					ax.set_yscale('log')
+					ax.set_xscale('log')
+				elif data[cs].axScale=='xlog':
+					ax.set_xscale('log')
+				elif data[cs].axScale=='ylog':
+					ax.set_yscale('log')
 
 
+			ax.grid(True,which='both',linewidth=1)
+			plt.setp(ax.get_xticklabels(),fontsize=gcaFontSize)	
+			plt.setp(ax.get_yticklabels(),fontsize=gcaFontSize)
+
+
+
+			#ax.set_ylim(ymin=(inputParams[0].ylim)[0],ymax=(inputParams[0].ylim)[1])
+			#ax.set_xlim(xmin=(inputParams[0].xlim)[0],xmax=(inputParams[0].xlim)[1])
+			ax.set_ylim(data[0].ylim)
+			ax.set_xlim(data[0].xlim)
+			ax.set_xlabel(data[0].xlbl,fontsize=textFontSize)
+      
+
+			'''
+			# Automatically adjust the x-tick labels
+			ax.xaxis.set_major_locator(MaxNLocator(integer=True))  # Ensures integer ticks if applicable
+			ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda val, pos: '{:.2f}'.format(val)))  # Format ticks as integers
+			
+			# Automatically adjust the y-tick labels
+			ax.yaxis.set_major_locator(MaxNLocator(integer=True))  # Ensures integer ticks on y-axis
+			ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda val, pos: '{:.2f}'.format(val)))  # Format y-ticks as integers
+			'''
+			# Add subplot caption (e.g., "(a)", "(b)", ...)
+			if data[0].xlbl == r'$\overline{U}/U_{b}$':
+				offset = int(0)
+			elif data[0].xlbl == r'$-\overline{uv}/U_{b}^2$':
+				offset = int(4)
+			elif data[0].xlbl == r'$\mathrm{TKE}/U_{b}^2$':
+				offset = int(8)
+			else:
+				offset = int(0)
+			offset = int(4)
+			caption = f"({chr(97 + offset+ i)})"  # Generate captions like (a), (b), (c), ...
+			#ax.annotate(caption, xy=(-0.1, 1.05), xycoords='axes fraction', fontsize=20, color='black')
+			ax.annotate(caption, xy=(0.5, -0.25), xycoords='axes fraction', fontsize=22, color='black', ha='center')
+		if i==0:
+			ax.set_ylabel(data[0].ylbl,fontsize=textFontSize)  
+
+	# Adjust layout to avoid overlap
+	plt.tight_layout()
+	plt.savefig(save_path,dpi=DPI)
+	plt.close()
+	print("Saving file name :" + save_path)
+
+
+def createContrSub(rows, cols, subplot_data, save_path=None):
+	"""
+	Creates a grid of subplots and populates each subplot based on the input data.
+	
+	Parameters:
+	rows (int): The number of rows of subplots.
+	cols (int): The number of columns of subplots.
+	subplot_data (list): A list of dictionaries, each containing data and settings for a subplot.
+						Each dictionary should contain the keys: 'title', 'x', 'y', 'xlabel', 'ylabel'.
+	save_path (str): The path to save the figure. If None, the figure will not be saved.
+	"""
+	# Create a figure and axes arra
+	fig, axes = plt.subplots(rows, cols, figsize=(cols*6, rows*5))
+	DPI = 500
+	textFontSize = 20
+	gcaFontSize = 18
+	colors = ['r','g','b']
+
+	# Flatten axes array for easier indexing
+	axes = axes.flatten()
+    
+	# Iterate over each subplot and its corresponding data
+	for i, ax in enumerate(axes):
+		if i < len(subplot_data):
+			data = subplot_data[i]
+
+			for cs in range(np.size(data)):
+				cnt=ax.contour(data[cs].x,data[cs].y,gaussian_filter(data[cs].cvar,sigma=1),levels=data[cs].crnge,colors=data[cs].cbtype,linestyles=data[cs].lnStyle,linewidths=2.5)	
+			
+				if data[cs].axScale=='xlog':
+					ax.set_xscale('log')
+				elif data[cs].axScale=='ylog':
+					ax.set_yscale('log')
+				elif data[cs].axScale=='loglog':
+					ax.set_xscale('log')
+					ax.set_yscale('log')
+
+	
+			ax.grid(True,which='both',linewidth=1)
+			plt.setp(ax.get_xticklabels(),fontsize=gcaFontSize)	
+			plt.setp(ax.get_yticklabels(),fontsize=gcaFontSize)
+
+			ax.set_ylim(data[0].ylim)
+			ax.set_xlim(data[0].xlim)
+			ax.set_xlabel(data[0].xlbl,fontsize=textFontSize)
+
+			'''
+			# Automatically adjust the x-tick labels
+			ax.xaxis.set_major_locator(MaxNLocator(integer=True))  # Ensures integer ticks if applicable
+			ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda val, pos: '{:.2f}'.format(val)))  # Format ticks as integers
+			
+			# Automatically adjust the y-tick labels
+			ax.yaxis.set_major_locator(MaxNLocator(integer=True))  # Ensures integer ticks on y-axis
+			ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda val, pos: '{:.2f}'.format(val)))  # Format y-ticks as integers
+			'''
+			offset = int(8)
+			caption = f"({chr(97 + offset+ i)})"  # Generate captions like (a), (b), (c), ...
+			#ax.annotate(caption, xy=(-0.1, 1.05), xycoords='axes fraction', fontsize=20, color='black')
+			ax.annotate(caption, xy=(0.5, -0.25), xycoords='axes fraction', fontsize=22, color='black', ha='center')
+		if i==0:
+			ax.set_ylabel(data[0].ylbl,fontsize=textFontSize)  
+		
+	# Adjust layout to avoid overlap
+	plt.tight_layout()
+	plt.savefig(save_path,dpi=DPI)
+	plt.close()
+	print("Saving file name :" + save_path)
 
 '''
 def plot2DSuperImpsd(inputParams):
