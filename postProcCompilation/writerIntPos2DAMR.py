@@ -127,7 +127,7 @@ if __name__ == "__main__":
 
     # allocate space
     ldim = 2
-    npoints = npvrt*nlvrt + npwall
+    npoints = npvrt*nlvrt+npwall
     data = pset(ldim,npoints)
     print('Allocated {0} points'.format(npoints))
 
@@ -153,11 +153,13 @@ if __name__ == "__main__":
 
     # set of points along top wall
     #lpos[1] = 2.0
+    
     ptdst = np.linspace(0+leps,Lx-leps,npwall)
     for il in range(npwall):
         lpos[1] = squareRough(ptdst[il],Lx,Ly,k) 
         lpos[0] = ptdst[il]
         set_pnt_pos(data,npoints,lpos)
         npoints = npoints +1
+    
     # write points to the file
     write_int_pos(fpath,fname,wdsize,emode,data)
