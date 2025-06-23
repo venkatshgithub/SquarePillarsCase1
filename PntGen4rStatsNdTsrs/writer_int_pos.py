@@ -132,8 +132,8 @@ if __name__ == "__main__":
     k = params['k']
 
     # case parameters 
-    blockType = "None" # "lower" or "upper" or "None"
-    block_limits = [0,2] # list of lower/upper block limits otherwise [0,2] for total
+    blockType = "lower" # "lower" or "upper" or "None"
+    block_limits = [0,0.56] # list of lower/upper block limits otherwise [0,2] for total
 
 
     leps = 0.001
