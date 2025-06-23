@@ -77,6 +77,17 @@
          endif
       endif
 
+!--------------------------this is for lambda2, I am commenting out for the moment if you need lambda2, uncomment this
+
+!      IFTO = .true.
+!      call lambda2(T)
+!      call dssum(T,NX1,NY1,NZ1)
+!      ntot = nx1*ny1*nz1*nelv
+!      call col2 (T,VMULT,ntot)
+!---------------------------------------------------------------------------------------------
+
+
+
 !     monitor simulation
       call frame_monitor
 
