@@ -1,0 +1,3 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/cgns2nek'
+/usr/bin/gfortran -O2 -DMAXNEL=550000 -std=legacy -cpp -mcmodel=medium -o /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/cgns2nek module_global.o write_re2_file.o read_cgns.o cgns2nek.o byte.o -L ./cgns/lib -lcgns 
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/cgns2nek'

@@ -1,0 +1,2443 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup'
+hypre-2.15.1/AUTOTEST/
+hypre-2.15.1/AUTOTEST/README.txt
+hypre-2.15.1/AUTOTEST/basic.sh
+hypre-2.15.1/AUTOTEST/check-double.filters
+hypre-2.15.1/AUTOTEST/check-double.sh
+hypre-2.15.1/AUTOTEST/check-glob-symb.filters
+hypre-2.15.1/AUTOTEST/check-glob-symb.sh
+hypre-2.15.1/AUTOTEST/check-int.filters
+hypre-2.15.1/AUTOTEST/check-int.sh
+hypre-2.15.1/AUTOTEST/check-mpi.filters
+hypre-2.15.1/AUTOTEST/check-mpi.sh
+hypre-2.15.1/AUTOTEST/cleantest.sh
+hypre-2.15.1/AUTOTEST/cmake.bat
+hypre-2.15.1/AUTOTEST/cmake.sh
+hypre-2.15.1/AUTOTEST/configure.filters
+hypre-2.15.1/AUTOTEST/configure.sh
+hypre-2.15.1/AUTOTEST/docs.sh
+hypre-2.15.1/AUTOTEST/examples.sh
+hypre-2.15.1/AUTOTEST/klocwork.filters
+hypre-2.15.1/AUTOTEST/klocwork.sh
+hypre-2.15.1/AUTOTEST/link.filters
+hypre-2.15.1/AUTOTEST/link.sh
+hypre-2.15.1/AUTOTEST/machine-mac.sh
+hypre-2.15.1/AUTOTEST/machine-ray.sh
+hypre-2.15.1/AUTOTEST/machine-rzcereal3.sh
+hypre-2.15.1/AUTOTEST/machine-rztopaz.sh
+hypre-2.15.1/AUTOTEST/machine-syrah.sh
+hypre-2.15.1/AUTOTEST/machine-tux-compilers.sh
+hypre-2.15.1/AUTOTEST/machine-tux-exlibs.sh
+hypre-2.15.1/AUTOTEST/machine-tux.sh
+hypre-2.15.1/AUTOTEST/machine-vs-pro.bat
+hypre-2.15.1/AUTOTEST/machine-vulcan.sh
+hypre-2.15.1/AUTOTEST/make.filters
+hypre-2.15.1/AUTOTEST/make.sh
+hypre-2.15.1/AUTOTEST/renametest.sh
+hypre-2.15.1/AUTOTEST/run.sh
+hypre-2.15.1/AUTOTEST/test.sh
+hypre-2.15.1/CHANGELOG
+hypre-2.15.1/COPYING.LESSER
+hypre-2.15.1/COPYRIGHT
+hypre-2.15.1/INSTALL
+hypre-2.15.1/README
+hypre-2.15.1/src/
+hypre-2.15.1/src/CMakeLists.txt
+hypre-2.15.1/src/FEI_mv/
+hypre-2.15.1/src/FEI_mv/CMakeLists.txt
+hypre-2.15.1/src/FEI_mv/Makefile
+hypre-2.15.1/src/FEI_mv/fei-base/
+hypre-2.15.1/src/FEI_mv/fei-base/cfei.h
+hypre-2.15.1/src/FEI_mv/fei-base/fei_Data.hpp
+hypre-2.15.1/src/FEI_mv/fei-base/fei_LinSysCore_struct.h
+hypre-2.15.1/src/FEI_mv/fei-base/fei_LinearSystemCore.hpp
+hypre-2.15.1/src/FEI_mv/fei-base/fei_Lookup.hpp
+hypre-2.15.1/src/FEI_mv/fei-base/fei_bool.h
+hypre-2.15.1/src/FEI_mv/fei-base/fei_defs.h
+hypre-2.15.1/src/FEI_mv/fei-base/fei_mpi.h
+hypre-2.15.1/src/FEI_mv/fei-base/fei_version.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/
+hypre-2.15.1/src/FEI_mv/fei-hypre/CHANGELOG
+hypre-2.15.1/src/FEI_mv/fei-hypre/CMakeLists.txt
+hypre-2.15.1/src/FEI_mv/fei-hypre/FEI_HYPRE_Impl.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/FEI_HYPRE_Impl.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/FEI_HYPRE_include.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_Builder.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_FEI.doc
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_FEI.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_FEI_includes.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSC_aux.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_Dsuperlu.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_Dsuperlu.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_UZAWA.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_UZAWA.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_Uzawa_c.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_blkprec.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_blkprec.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_block.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_ddict.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_ddict.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_ddilut.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_ddilut.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_ml.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_mli.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_mli.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_mlmaxwell.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_poly.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_poly.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_schur.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_schur.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_schwarz.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LSI_schwarz.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LinSysCore.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_LinSysCore.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_MHMatrix.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_MLMatrix.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_MLMaxwell.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_SlideReduction.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_SlideReduction.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_fei_matrix.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_fei_mesh.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_fei_mv.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_fei_vector.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_TFQmr.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_TFQmr.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_bicgs.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_bicgs.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_bicgstabl.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_bicgstabl.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_fgmres.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_fgmres.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_lsicg.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_lsicg.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_maxwell.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_superlu.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_superlu.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_symqmr.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/HYPRE_parcsr_symqmr.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI.doc
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Fei.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Fei.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Impl.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Impl.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_LSCore.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_LSCore.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Matrix.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Matrix.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Solver.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/LLNL_FEI_Solver.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/Makefile
+hypre-2.15.1/src/FEI_mv/fei-hypre/SymQMR.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/TFQmr.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/_hypre_FEI.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/bicgs.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/bicgstabl.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/cfei-hypre.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/cfei_hypre.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/cfei_hypre.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/driver.C
+hypre-2.15.1/src/FEI_mv/fei-hypre/driver.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/fei_mv.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/fgmres.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_cfei.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_cfei.h
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_lsi_amge.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_lsi_ddamg.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_lsi_misc.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_schur_reduce.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/hypre_slide_reduce.cxx
+hypre-2.15.1/src/FEI_mv/fei-hypre/lsicg.c
+hypre-2.15.1/src/FEI_mv/fei-hypre/ml_maxwell.cxx
+hypre-2.15.1/src/FEI_mv/femli/
+hypre-2.15.1/src/FEI_mv/femli/CMakeLists.txt
+hypre-2.15.1/src/FEI_mv/femli/Makefile
+hypre-2.15.1/src/FEI_mv/femli/Usage_amgs
+hypre-2.15.1/src/FEI_mv/femli/Usage_solver
+hypre-2.15.1/src/FEI_mv/femli/cmli.cxx
+hypre-2.15.1/src/FEI_mv/femli/cmli.h
+hypre-2.15.1/src/FEI_mv/femli/driver_fedata.cxx
+hypre-2.15.1/src/FEI_mv/femli/driver_matrix.cxx
+hypre-2.15.1/src/FEI_mv/femli/driver_util.c
+hypre-2.15.1/src/FEI_mv/femli/genTecPlot.c
+hypre-2.15.1/src/FEI_mv/femli/mli.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli.h
+hypre-2.15.1/src/FEI_mv/femli/mli_amgsa_calib.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_amgsa_coarsen1.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_amgsa_dd_fedata.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_amgsa_dd_sfei.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_amgsa_elem.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_defs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_febase.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_febase.h
+hypre-2.15.1/src/FEI_mv/femli/mli_fedata.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_fedata.h
+hypre-2.15.1/src/FEI_mv/femli/mli_fedata_utils.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_fedata_utils.h
+hypre-2.15.1/src/FEI_mv/femli/mli_festruct.h
+hypre-2.15.1/src/FEI_mv/femli/mli_mapper.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_mapper.h
+hypre-2.15.1/src/FEI_mv/femli/mli_matrix.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_matrix.h
+hypre-2.15.1/src/FEI_mv/femli/mli_matrix_misc.h
+hypre-2.15.1/src/FEI_mv/femli/mli_matrix_mult.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_matrix_utils.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_method.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_method.h
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgcr.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgcr.h
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgrs.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgrs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgsa.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_method_amgsa.h
+hypre-2.15.1/src/FEI_mv/femli/mli_olapdd.c
+hypre-2.15.1/src/FEI_mv/femli/mli_oneLevel.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_oneLevel.h
+hypre-2.15.1/src/FEI_mv/femli/mli_sfei.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_sfei.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_amg.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_amg.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_arpacksuperlu.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_arpacksuperlu.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_bjacobi.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_bjacobi.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_bsgs.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_bsgs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_cg.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_cg.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_chebyshev.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_chebyshev.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_gmres.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_gmres.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_gs.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_gs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_hschwarz.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_hschwarz.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_hsgs.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_hsgs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_jacobi.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_jacobi.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_kaczmarz.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_kaczmarz.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_mli.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_mli.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_mls.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_mls.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_parasails.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_parasails.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_seqsuperlu.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_seqsuperlu.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_sgs.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_sgs.h
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_superlu.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_solver_superlu.h
+hypre-2.15.1/src/FEI_mv/femli/mli_utils.c
+hypre-2.15.1/src/FEI_mv/femli/mli_utils.h
+hypre-2.15.1/src/FEI_mv/femli/mli_utils_fortran.f
+hypre-2.15.1/src/FEI_mv/femli/mli_vector.cxx
+hypre-2.15.1/src/FEI_mv/femli/mli_vector.h
+hypre-2.15.1/src/FEI_mv/femli/test/
+hypre-2.15.1/src/FEI_mv/femli/test/Makefile
+hypre-2.15.1/src/FEI_mv/femli/test/driver.c
+hypre-2.15.1/src/FEI_mv/femli/test/make.csh
+hypre-2.15.1/src/FEI_mv/ml/
+hypre-2.15.1/src/FEI_mv/ml/src/
+hypre-2.15.1/src/FEI_mv/ml/src/Include/
+hypre-2.15.1/src/FEI_mv/ml/src/Include/jostle.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_1level.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_DD_prec.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_FilterType.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_Ifpack_ML.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_MultiLevelOperator.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_MultiLevelPreconditioner.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_RowMatrix.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_METIS.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_ParMETIS.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_VBMETIS.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_Zoltan.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_genP.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_info.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_min_energy.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_reitzinger.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_agg_user.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_aggregate.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_amesos.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_amesos_wrap.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_amg.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_amg_genP.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_anasazi.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_aztec_lapack.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_aztec_utils.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_bdrypts.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_bicgstabl.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_cg.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_check.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_comm.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_comminfoagx.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_comminfoop.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_common.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_config.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_csolve.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_defs.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_eigf2c.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_elementagx.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_epetra.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_epetra_operator.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_epetra_preconditioner.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_epetra_utils.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_ggb.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_ggraph.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_gmres.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_grid.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_gridagx.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_gridfunc.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_ifpack.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_ifpack_wrap.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_include.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_intlist.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_krylov.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_lapack.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_mapper.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_mat_formats.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_memory.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_mls.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_op_utils.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_operator.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_operator_blockmat.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_operatoragx.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_pde.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_qr_fix.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_rap.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_rbm.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_read_utils.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_seg_precond.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_self.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_self_wrap.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_setup.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_smoother.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_solver.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_struct.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_superlu.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_superlu_lapack.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_twogrid_analysis.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_utils.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_vampir.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_vec.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_viz_opendx.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_viz_stats.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_viz_vtk.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_viz_xyz.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_xxt.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/ml_xyt.h
+hypre-2.15.1/src/FEI_mv/ml/src/Include/mli_solver.h
+hypre-2.15.1/src/HYPRE.h
+hypre-2.15.1/src/HYPREf.h
+hypre-2.15.1/src/IJ_mv/
+hypre-2.15.1/src/IJ_mv/F90_HYPRE_IJMatrix.c
+hypre-2.15.1/src/IJ_mv/F90_HYPRE_IJVector.c
+hypre-2.15.1/src/IJ_mv/F90_IJMatrix.c
+hypre-2.15.1/src/IJ_mv/HYPRE_IJMatrix.c
+hypre-2.15.1/src/IJ_mv/HYPRE_IJVector.c
+hypre-2.15.1/src/IJ_mv/HYPRE_IJ_mv.h
+hypre-2.15.1/src/IJ_mv/IJMatrix.c
+hypre-2.15.1/src/IJ_mv/IJMatrix_isis.c
+hypre-2.15.1/src/IJ_mv/IJMatrix_parcsr.c
+hypre-2.15.1/src/IJ_mv/IJMatrix_petsc.c
+hypre-2.15.1/src/IJ_mv/IJVector.c
+hypre-2.15.1/src/IJ_mv/IJVector_parcsr.c
+hypre-2.15.1/src/IJ_mv/IJ_assumed_part.c
+hypre-2.15.1/src/IJ_mv/IJ_matrix.h
+hypre-2.15.1/src/IJ_mv/IJ_vector.h
+hypre-2.15.1/src/IJ_mv/Makefile
+hypre-2.15.1/src/IJ_mv/_hypre_IJ_mv.h
+hypre-2.15.1/src/IJ_mv/aux_par_vector.c
+hypre-2.15.1/src/IJ_mv/aux_par_vector.h
+hypre-2.15.1/src/IJ_mv/aux_parcsr_matrix.c
+hypre-2.15.1/src/IJ_mv/aux_parcsr_matrix.h
+hypre-2.15.1/src/IJ_mv/headers
+hypre-2.15.1/src/Makefile
+hypre-2.15.1/src/blas/
+hypre-2.15.1/src/blas/Makefile
+hypre-2.15.1/src/blas/README
+hypre-2.15.1/src/blas/_hypre_blas.h
+hypre-2.15.1/src/blas/dasum.c
+hypre-2.15.1/src/blas/daxpy.c
+hypre-2.15.1/src/blas/dcopy.c
+hypre-2.15.1/src/blas/ddot.c
+hypre-2.15.1/src/blas/dgemm.c
+hypre-2.15.1/src/blas/dgemv.c
+hypre-2.15.1/src/blas/dger.c
+hypre-2.15.1/src/blas/dnrm2.c
+hypre-2.15.1/src/blas/drot.c
+hypre-2.15.1/src/blas/dscal.c
+hypre-2.15.1/src/blas/dswap.c
+hypre-2.15.1/src/blas/dsymm.c
+hypre-2.15.1/src/blas/dsymv.c
+hypre-2.15.1/src/blas/dsyr2.c
+hypre-2.15.1/src/blas/dsyr2k.c
+hypre-2.15.1/src/blas/dsyrk.c
+hypre-2.15.1/src/blas/dtrmm.c
+hypre-2.15.1/src/blas/dtrmv.c
+hypre-2.15.1/src/blas/dtrsm.c
+hypre-2.15.1/src/blas/dtrsv.c
+hypre-2.15.1/src/blas/f2c.c
+hypre-2.15.1/src/blas/f2c.h
+hypre-2.15.1/src/blas/hypre_blas.h
+hypre-2.15.1/src/blas/idamax.c
+hypre-2.15.1/src/blas/lsame.c
+hypre-2.15.1/src/blas/xerbla.c
+hypre-2.15.1/src/cmbuild/
+hypre-2.15.1/src/cmbuild/README.txt
+hypre-2.15.1/src/config/
+hypre-2.15.1/src/config/HYPRE_config.h.cmake.in
+hypre-2.15.1/src/config/HYPRE_config.h.in
+hypre-2.15.1/src/config/Makefile.config.in
+hypre-2.15.1/src/config/Makefile.config.saved
+hypre-2.15.1/src/config/bootstrap
+hypre-2.15.1/src/config/compile
+hypre-2.15.1/src/config/config.guess
+hypre-2.15.1/src/config/config.sub
+hypre-2.15.1/src/config/configure.in
+hypre-2.15.1/src/config/depcomp
+hypre-2.15.1/src/config/hypre_blas_macros.m4
+hypre-2.15.1/src/config/hypre_lapack_macros.m4
+hypre-2.15.1/src/config/hypre_macros_misc.m4
+hypre-2.15.1/src/config/install-sh
+hypre-2.15.1/src/config/missing
+hypre-2.15.1/src/config/mkinstalldirs
+hypre-2.15.1/src/config/windows.sh
+hypre-2.15.1/src/configure
+hypre-2.15.1/src/distributed_ls/
+hypre-2.15.1/src/distributed_ls/Euclid/
+hypre-2.15.1/src/distributed_ls/Euclid/Euclid_apply.c
+hypre-2.15.1/src/distributed_ls/Euclid/Euclid_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Euclid_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/ExternalRows_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/ExternalRows_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Factor_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Factor_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Hash_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Hash_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Hash_i_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Hash_i_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Makefile
+hypre-2.15.1/src/distributed_ls/Euclid/MatGenFD.c
+hypre-2.15.1/src/distributed_ls/Euclid/MatGenFD.h
+hypre-2.15.1/src/distributed_ls/Euclid/Mat_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Mat_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Mem_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Mem_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Numbering_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Numbering_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Parser_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Parser_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/README.hypre
+hypre-2.15.1/src/distributed_ls/Euclid/SortedList_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/SortedList_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/SortedSet_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/SortedSet_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/SubdomainGraph_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/SubdomainGraph_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/TimeLog_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/TimeLog_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Timer_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Timer_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/Vec_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/Vec_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/_hypre_Euclid.h
+hypre-2.15.1/src/distributed_ls/Euclid/blas_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/blas_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/driver.c
+hypre-2.15.1/src/distributed_ls/Euclid/euclid_common.h
+hypre-2.15.1/src/distributed_ls/Euclid/euclid_config.h
+hypre-2.15.1/src/distributed_ls/Euclid/getRow_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/getRow_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/globalObjects.c
+hypre-2.15.1/src/distributed_ls/Euclid/guards_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/headers
+hypre-2.15.1/src/distributed_ls/Euclid/ilu_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/ilu_mpi_bj.c
+hypre-2.15.1/src/distributed_ls/Euclid/ilu_mpi_pilu.c
+hypre-2.15.1/src/distributed_ls/Euclid/ilu_seq.c
+hypre-2.15.1/src/distributed_ls/Euclid/io_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/io_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/krylov_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/krylov_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/macros_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/mat_dh_private.c
+hypre-2.15.1/src/distributed_ls/Euclid/mat_dh_private.h
+hypre-2.15.1/src/distributed_ls/Euclid/shellSort_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/shellSort_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/sig_dh.c
+hypre-2.15.1/src/distributed_ls/Euclid/sig_dh.h
+hypre-2.15.1/src/distributed_ls/Euclid/test/
+hypre-2.15.1/src/distributed_ls/Euclid/test/euclid.sh
+hypre-2.15.1/src/distributed_ls/Euclid/test/input/
+hypre-2.15.1/src/distributed_ls/Euclid/test/input/level.2
+hypre-2.15.1/src/distributed_ls/Euclid/test/input/level.3
+hypre-2.15.1/src/distributed_ls/Makefile
+hypre-2.15.1/src/distributed_ls/ParaSails/
+hypre-2.15.1/src/distributed_ls/ParaSails/.psrc
+hypre-2.15.1/src/distributed_ls/ParaSails/Common.h
+hypre-2.15.1/src/distributed_ls/ParaSails/ConjGrad.c
+hypre-2.15.1/src/distributed_ls/ParaSails/ConjGrad.h
+hypre-2.15.1/src/distributed_ls/ParaSails/DiagScale.c
+hypre-2.15.1/src/distributed_ls/ParaSails/DiagScale.h
+hypre-2.15.1/src/distributed_ls/ParaSails/FGmres.c
+hypre-2.15.1/src/distributed_ls/ParaSails/Hash.c
+hypre-2.15.1/src/distributed_ls/ParaSails/Hash.h
+hypre-2.15.1/src/distributed_ls/ParaSails/LoadBal.c
+hypre-2.15.1/src/distributed_ls/ParaSails/LoadBal.h
+hypre-2.15.1/src/distributed_ls/ParaSails/Makefile
+hypre-2.15.1/src/distributed_ls/ParaSails/Matrix.c
+hypre-2.15.1/src/distributed_ls/ParaSails/Matrix.h
+hypre-2.15.1/src/distributed_ls/ParaSails/Mem.c
+hypre-2.15.1/src/distributed_ls/ParaSails/Mem.h
+hypre-2.15.1/src/distributed_ls/ParaSails/Numbering.c
+hypre-2.15.1/src/distributed_ls/ParaSails/Numbering.h
+hypre-2.15.1/src/distributed_ls/ParaSails/OrderStat.c
+hypre-2.15.1/src/distributed_ls/ParaSails/OrderStat.h
+hypre-2.15.1/src/distributed_ls/ParaSails/ParaSails.c
+hypre-2.15.1/src/distributed_ls/ParaSails/ParaSails.h
+hypre-2.15.1/src/distributed_ls/ParaSails/PrunedRows.c
+hypre-2.15.1/src/distributed_ls/ParaSails/PrunedRows.h
+hypre-2.15.1/src/distributed_ls/ParaSails/RowPatt.c
+hypre-2.15.1/src/distributed_ls/ParaSails/RowPatt.h
+hypre-2.15.1/src/distributed_ls/ParaSails/StoredRows.c
+hypre-2.15.1/src/distributed_ls/ParaSails/StoredRows.h
+hypre-2.15.1/src/distributed_ls/ParaSails/convert.c
+hypre-2.15.1/src/distributed_ls/ParaSails/driver.c
+hypre-2.15.1/src/distributed_ls/ParaSails/hypre_ParaSails.c
+hypre-2.15.1/src/distributed_ls/ParaSails/hypre_ParaSails.h
+hypre-2.15.1/src/distributed_ls/ParaSails/lapdriver.c
+hypre-2.15.1/src/distributed_ls/ParaSails/permute.c
+hypre-2.15.1/src/distributed_ls/pilut/
+hypre-2.15.1/src/distributed_ls/pilut/DistributedMatrixPilutSolver.h
+hypre-2.15.1/src/distributed_ls/pilut/HYPRE_DistributedMatrixPilutSolver.c
+hypre-2.15.1/src/distributed_ls/pilut/HYPRE_DistributedMatrixPilutSolver_protos.h
+hypre-2.15.1/src/distributed_ls/pilut/HYPRE_DistributedMatrixPilutSolver_types.h
+hypre-2.15.1/src/distributed_ls/pilut/Makefile
+hypre-2.15.1/src/distributed_ls/pilut/comm.c
+hypre-2.15.1/src/distributed_ls/pilut/const.h
+hypre-2.15.1/src/distributed_ls/pilut/debug.c
+hypre-2.15.1/src/distributed_ls/pilut/distributed_qsort.c
+hypre-2.15.1/src/distributed_ls/pilut/distributed_qsort_si.c
+hypre-2.15.1/src/distributed_ls/pilut/ilu.h
+hypre-2.15.1/src/distributed_ls/pilut/ilut.c
+hypre-2.15.1/src/distributed_ls/pilut/internal_protos.h
+hypre-2.15.1/src/distributed_ls/pilut/macros.h
+hypre-2.15.1/src/distributed_ls/pilut/parilut.c
+hypre-2.15.1/src/distributed_ls/pilut/parutil.c
+hypre-2.15.1/src/distributed_ls/pilut/pblas1.c
+hypre-2.15.1/src/distributed_ls/pilut/serilut.c
+hypre-2.15.1/src/distributed_ls/pilut/struct.h
+hypre-2.15.1/src/distributed_ls/pilut/trifactor.c
+hypre-2.15.1/src/distributed_ls/pilut/util.c
+hypre-2.15.1/src/distributed_matrix/
+hypre-2.15.1/src/distributed_matrix/HYPRE_distributed_matrix.c
+hypre-2.15.1/src/distributed_matrix/HYPRE_distributed_matrix_mv.h
+hypre-2.15.1/src/distributed_matrix/HYPRE_distributed_matrix_protos.h
+hypre-2.15.1/src/distributed_matrix/HYPRE_distributed_matrix_types.h
+hypre-2.15.1/src/distributed_matrix/Makefile
+hypre-2.15.1/src/distributed_matrix/distributed_matrix.c
+hypre-2.15.1/src/distributed_matrix/distributed_matrix.h
+hypre-2.15.1/src/distributed_matrix/distributed_matrix_ISIS.c
+hypre-2.15.1/src/distributed_matrix/distributed_matrix_ISIS.cc
+hypre-2.15.1/src/distributed_matrix/distributed_matrix_PETSc.c
+hypre-2.15.1/src/distributed_matrix/distributed_matrix_parcsr.c
+hypre-2.15.1/src/distributed_matrix/internal_protos.h
+hypre-2.15.1/src/docs/
+hypre-2.15.1/src/docs/Makefile
+hypre-2.15.1/src/docs/copyright.txt
+hypre-2.15.1/src/docs/docxx.sty
+hypre-2.15.1/src/docs/figObjectModel.pdf
+hypre-2.15.1/src/docs/figSStructExample1a.pdf
+hypre-2.15.1/src/docs/figSStructExample1b.pdf
+hypre-2.15.1/src/docs/figSStructExample1c.pdf
+hypre-2.15.1/src/docs/figSStructExample2a.pdf
+hypre-2.15.1/src/docs/figSStructExample2b.pdf
+hypre-2.15.1/src/docs/figSStructExample3a.pdf
+hypre-2.15.1/src/docs/figSStructExample3b.pdf
+hypre-2.15.1/src/docs/figSStructExample3c.pdf
+hypre-2.15.1/src/docs/figSStructGraph1.pdf
+hypre-2.15.1/src/docs/figSStructGraph2.pdf
+hypre-2.15.1/src/docs/figSStructGraph3.pdf
+hypre-2.15.1/src/docs/figSStructGraph4.pdf
+hypre-2.15.1/src/docs/figSStructGraph5.pdf
+hypre-2.15.1/src/docs/figSStructGrid1.pdf
+hypre-2.15.1/src/docs/figSStructGrid2.pdf
+hypre-2.15.1/src/docs/figSStructGrid3.pdf
+hypre-2.15.1/src/docs/figSStructGrid4.pdf
+hypre-2.15.1/src/docs/figSStructGrid5.pdf
+hypre-2.15.1/src/docs/figSStructGrid6.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM1.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM2.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM3.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM4.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM5.pdf
+hypre-2.15.1/src/docs/figSStructGridFEM6.pdf
+hypre-2.15.1/src/docs/figSStructGridVars.pdf
+hypre-2.15.1/src/docs/figSStructStenc0.pdf
+hypre-2.15.1/src/docs/figSStructStenc1.pdf
+hypre-2.15.1/src/docs/figStructExample1.pdf
+hypre-2.15.1/src/docs/figStructGrid1.pdf
+hypre-2.15.1/src/docs/figStructGrid2.pdf
+hypre-2.15.1/src/docs/figStructGrid3.pdf
+hypre-2.15.1/src/docs/figStructGrid4.pdf
+hypre-2.15.1/src/docs/figStructGridBoxes.pdf
+hypre-2.15.1/src/docs/figStructStenc0.pdf
+hypre-2.15.1/src/docs/figStructStenc1.pdf
+hypre-2.15.1/src/docs/figStructStenc2.pdf
+hypre-2.15.1/src/docs/figStructStenc3.pdf
+hypre-2.15.1/src/docs/figStructStenc4.pdf
+hypre-2.15.1/src/docs/figStructStenc5.pdf
+hypre-2.15.1/src/docs/figStructStenc6.pdf
+hypre-2.15.1/src/docs/figStructStenc7.pdf
+hypre-2.15.1/src/docs/fig_concep_iface.pdf
+hypre-2.15.1/src/docs/hypre.bib
+hypre-2.15.1/src/docs/hypre.perl
+hypre-2.15.1/src/docs/hypre.sty
+hypre-2.15.1/src/docs/hypre_wiw.gif
+hypre-2.15.1/src/docs/hypre_wiw.html
+hypre-2.15.1/src/docs/hypre_wiw.pdf
+hypre-2.15.1/src/docs/ref_manual.dxx
+hypre-2.15.1/src/docs/square-hole.pdf
+hypre-2.15.1/src/docs/usr_fei.tex
+hypre-2.15.1/src/docs/usr_fei_solvers.tex
+hypre-2.15.1/src/docs/usr_ij.tex
+hypre-2.15.1/src/docs/usr_intro.tex
+hypre-2.15.1/src/docs/usr_manual.tex
+hypre-2.15.1/src/docs/usr_misc.tex
+hypre-2.15.1/src/docs/usr_solvers.tex
+hypre-2.15.1/src/docs/usr_sstruct.tex
+hypre-2.15.1/src/docs/usr_starting.tex
+hypre-2.15.1/src/docs/usr_struct.tex
+hypre-2.15.1/src/examples/
+hypre-2.15.1/src/examples/Makefile
+hypre-2.15.1/src/examples/docs/
+hypre-2.15.1/src/examples/docs/2d-bi.htm
+hypre-2.15.1/src/examples/docs/2d-con-reac-diff.htm
+hypre-2.15.1/src/examples/docs/2d-laplace-eig.htm
+hypre-2.15.1/src/examples/docs/2d-laplace.htm
+hypre-2.15.1/src/examples/docs/3d-maxwell.htm
+hypre-2.15.1/src/examples/docs/5pt.htm
+hypre-2.15.1/src/examples/docs/9pt.htm
+hypre-2.15.1/src/examples/docs/Makefile
+hypre-2.15.1/src/examples/docs/README
+hypre-2.15.1/src/examples/docs/amg.htm
+hypre-2.15.1/src/examples/docs/build_doc.sh
+hypre-2.15.1/src/examples/docs/c++.htm
+hypre-2.15.1/src/examples/docs/c.htm
+hypre-2.15.1/src/examples/docs/code2html.perl
+hypre-2.15.1/src/examples/docs/ex1.htm
+hypre-2.15.1/src/examples/docs/ex10.htm
+hypre-2.15.1/src/examples/docs/ex11.htm
+hypre-2.15.1/src/examples/docs/ex12.htm
+hypre-2.15.1/src/examples/docs/ex12f.htm
+hypre-2.15.1/src/examples/docs/ex13.htm
+hypre-2.15.1/src/examples/docs/ex14.htm
+hypre-2.15.1/src/examples/docs/ex15.htm
+hypre-2.15.1/src/examples/docs/ex15big.htm
+hypre-2.15.1/src/examples/docs/ex16.htm
+hypre-2.15.1/src/examples/docs/ex2.htm
+hypre-2.15.1/src/examples/docs/ex3.htm
+hypre-2.15.1/src/examples/docs/ex4.htm
+hypre-2.15.1/src/examples/docs/ex5.htm
+hypre-2.15.1/src/examples/docs/ex5big.htm
+hypre-2.15.1/src/examples/docs/ex5f.htm
+hypre-2.15.1/src/examples/docs/ex6.htm
+hypre-2.15.1/src/examples/docs/ex7.htm
+hypre-2.15.1/src/examples/docs/ex8.htm
+hypre-2.15.1/src/examples/docs/ex9.htm
+hypre-2.15.1/src/examples/docs/fe.htm
+hypre-2.15.1/src/examples/docs/fei.htm
+hypre-2.15.1/src/examples/docs/flexgmres-amg.htm
+hypre-2.15.1/src/examples/docs/fortran.htm
+hypre-2.15.1/src/examples/docs/gmres-amg.htm
+hypre-2.15.1/src/examples/docs/gmres-euclid.htm
+hypre-2.15.1/src/examples/docs/gmres-parasails.htm
+hypre-2.15.1/src/examples/docs/gmres-pfmg.htm
+hypre-2.15.1/src/examples/docs/gmres-smg.htm
+hypre-2.15.1/src/examples/docs/gmres-syspfmg.htm
+hypre-2.15.1/src/examples/docs/hypre_wiw.gif
+hypre-2.15.1/src/examples/docs/ij.htm
+hypre-2.15.1/src/examples/docs/index.htm
+hypre-2.15.1/src/examples/docs/lobpcg-amg.htm
+hypre-2.15.1/src/examples/docs/pcg-amg.htm
+hypre-2.15.1/src/examples/docs/pcg-ams.htm
+hypre-2.15.1/src/examples/docs/pcg-euclid.htm
+hypre-2.15.1/src/examples/docs/pcg-parasails.htm
+hypre-2.15.1/src/examples/docs/pcg-pfmg.htm
+hypre-2.15.1/src/examples/docs/pcg-smg.htm
+hypre-2.15.1/src/examples/docs/pcg-split-smg.htm
+hypre-2.15.1/src/examples/docs/pcg.htm
+hypre-2.15.1/src/examples/docs/pfmg.htm
+hypre-2.15.1/src/examples/docs/replace-ssi.perl
+hypre-2.15.1/src/examples/docs/smg.htm
+hypre-2.15.1/src/examples/docs/sstruct.htm
+hypre-2.15.1/src/examples/docs/struct.htm
+hypre-2.15.1/src/examples/docs/syspfmg.htm
+hypre-2.15.1/src/examples/ex1.c
+hypre-2.15.1/src/examples/ex10.cxx
+hypre-2.15.1/src/examples/ex11.c
+hypre-2.15.1/src/examples/ex12.c
+hypre-2.15.1/src/examples/ex12f.f
+hypre-2.15.1/src/examples/ex13.c
+hypre-2.15.1/src/examples/ex14.c
+hypre-2.15.1/src/examples/ex15.c
+hypre-2.15.1/src/examples/ex15big.c
+hypre-2.15.1/src/examples/ex16.c
+hypre-2.15.1/src/examples/ex17.c
+hypre-2.15.1/src/examples/ex18.c
+hypre-2.15.1/src/examples/ex18comp.c
+hypre-2.15.1/src/examples/ex2.c
+hypre-2.15.1/src/examples/ex3.c
+hypre-2.15.1/src/examples/ex4.c
+hypre-2.15.1/src/examples/ex5.c
+hypre-2.15.1/src/examples/ex5big.c
+hypre-2.15.1/src/examples/ex5f.f
+hypre-2.15.1/src/examples/ex6.c
+hypre-2.15.1/src/examples/ex7.c
+hypre-2.15.1/src/examples/ex8.c
+hypre-2.15.1/src/examples/ex9.c
+hypre-2.15.1/src/examples/vis.c
+hypre-2.15.1/src/examples/vis/
+hypre-2.15.1/src/examples/vis/Makefile
+hypre-2.15.1/src/examples/vis/README
+hypre-2.15.1/src/examples/vis/glvis-ex1.sh
+hypre-2.15.1/src/examples/vis/glvis-ex10.sh
+hypre-2.15.1/src/examples/vis/glvis-ex11.sh
+hypre-2.15.1/src/examples/vis/glvis-ex12.sh
+hypre-2.15.1/src/examples/vis/glvis-ex13.sh
+hypre-2.15.1/src/examples/vis/glvis-ex14.sh
+hypre-2.15.1/src/examples/vis/glvis-ex15.sh
+hypre-2.15.1/src/examples/vis/glvis-ex16.sh
+hypre-2.15.1/src/examples/vis/glvis-ex2.sh
+hypre-2.15.1/src/examples/vis/glvis-ex3.sh
+hypre-2.15.1/src/examples/vis/glvis-ex4.sh
+hypre-2.15.1/src/examples/vis/glvis-ex5.sh
+hypre-2.15.1/src/examples/vis/glvis-ex6.sh
+hypre-2.15.1/src/examples/vis/glvis-ex7.sh
+hypre-2.15.1/src/examples/vis/glvis-ex8.sh
+hypre-2.15.1/src/examples/vis/glvis-ex9.sh
+hypre-2.15.1/src/krylov/
+hypre-2.15.1/src/krylov/HYPRE_MatvecFunctions.h
+hypre-2.15.1/src/krylov/HYPRE_bicgstab.c
+hypre-2.15.1/src/krylov/HYPRE_cgnr.c
+hypre-2.15.1/src/krylov/HYPRE_cogmres.c
+hypre-2.15.1/src/krylov/HYPRE_flexgmres.c
+hypre-2.15.1/src/krylov/HYPRE_gmres.c
+hypre-2.15.1/src/krylov/HYPRE_krylov.h
+hypre-2.15.1/src/krylov/HYPRE_lgmres.c
+hypre-2.15.1/src/krylov/HYPRE_lobpcg.c
+hypre-2.15.1/src/krylov/HYPRE_lobpcg.h
+hypre-2.15.1/src/krylov/HYPRE_pcg.c
+hypre-2.15.1/src/krylov/Makefile
+hypre-2.15.1/src/krylov/bicgstab.c
+hypre-2.15.1/src/krylov/bicgstab.h
+hypre-2.15.1/src/krylov/cgnr.c
+hypre-2.15.1/src/krylov/cgnr.h
+hypre-2.15.1/src/krylov/cogmres.c
+hypre-2.15.1/src/krylov/cogmres.h
+hypre-2.15.1/src/krylov/flexgmres.c
+hypre-2.15.1/src/krylov/flexgmres.h
+hypre-2.15.1/src/krylov/gmres.c
+hypre-2.15.1/src/krylov/gmres.h
+hypre-2.15.1/src/krylov/headers
+hypre-2.15.1/src/krylov/krylov.h
+hypre-2.15.1/src/krylov/lgmres.c
+hypre-2.15.1/src/krylov/lgmres.h
+hypre-2.15.1/src/krylov/lobpcg.c
+hypre-2.15.1/src/krylov/lobpcg.h
+hypre-2.15.1/src/krylov/pcg.c
+hypre-2.15.1/src/krylov/pcg.h
+hypre-2.15.1/src/lapack/
+hypre-2.15.1/src/lapack/Makefile
+hypre-2.15.1/src/lapack/README
+hypre-2.15.1/src/lapack/_hypre_lapack.h
+hypre-2.15.1/src/lapack/dbdsqr.c
+hypre-2.15.1/src/lapack/dgebd2.c
+hypre-2.15.1/src/lapack/dgebrd.c
+hypre-2.15.1/src/lapack/dgelq2.c
+hypre-2.15.1/src/lapack/dgelqf.c
+hypre-2.15.1/src/lapack/dgels.c
+hypre-2.15.1/src/lapack/dgeqr2.c
+hypre-2.15.1/src/lapack/dgeqrf.c
+hypre-2.15.1/src/lapack/dgesvd.c
+hypre-2.15.1/src/lapack/dgetf2.c
+hypre-2.15.1/src/lapack/dgetrf.c
+hypre-2.15.1/src/lapack/dgetri.c
+hypre-2.15.1/src/lapack/dgetrs.c
+hypre-2.15.1/src/lapack/dlabad.c
+hypre-2.15.1/src/lapack/dlabrd.c
+hypre-2.15.1/src/lapack/dlacpy.c
+hypre-2.15.1/src/lapack/dlae2.c
+hypre-2.15.1/src/lapack/dlaev2.c
+hypre-2.15.1/src/lapack/dlamch.c
+hypre-2.15.1/src/lapack/dlange.c
+hypre-2.15.1/src/lapack/dlanst.c
+hypre-2.15.1/src/lapack/dlansy.c
+hypre-2.15.1/src/lapack/dlapy2.c
+hypre-2.15.1/src/lapack/dlarf.c
+hypre-2.15.1/src/lapack/dlarfb.c
+hypre-2.15.1/src/lapack/dlarfg.c
+hypre-2.15.1/src/lapack/dlarft.c
+hypre-2.15.1/src/lapack/dlartg.c
+hypre-2.15.1/src/lapack/dlas2.c
+hypre-2.15.1/src/lapack/dlascl.c
+hypre-2.15.1/src/lapack/dlaset.c
+hypre-2.15.1/src/lapack/dlasq1.c
+hypre-2.15.1/src/lapack/dlasq2.c
+hypre-2.15.1/src/lapack/dlasq3.c
+hypre-2.15.1/src/lapack/dlasq4.c
+hypre-2.15.1/src/lapack/dlasq5.c
+hypre-2.15.1/src/lapack/dlasq6.c
+hypre-2.15.1/src/lapack/dlasr.c
+hypre-2.15.1/src/lapack/dlasrt.c
+hypre-2.15.1/src/lapack/dlassq.c
+hypre-2.15.1/src/lapack/dlasv2.c
+hypre-2.15.1/src/lapack/dlaswp.c
+hypre-2.15.1/src/lapack/dlatrd.c
+hypre-2.15.1/src/lapack/dorg2l.c
+hypre-2.15.1/src/lapack/dorg2r.c
+hypre-2.15.1/src/lapack/dorgbr.c
+hypre-2.15.1/src/lapack/dorgl2.c
+hypre-2.15.1/src/lapack/dorglq.c
+hypre-2.15.1/src/lapack/dorgql.c
+hypre-2.15.1/src/lapack/dorgqr.c
+hypre-2.15.1/src/lapack/dorgtr.c
+hypre-2.15.1/src/lapack/dorm2r.c
+hypre-2.15.1/src/lapack/dormbr.c
+hypre-2.15.1/src/lapack/dorml2.c
+hypre-2.15.1/src/lapack/dormlq.c
+hypre-2.15.1/src/lapack/dormqr.c
+hypre-2.15.1/src/lapack/dpotf2.c
+hypre-2.15.1/src/lapack/dpotrf.c
+hypre-2.15.1/src/lapack/dpotrs.c
+hypre-2.15.1/src/lapack/dsteqr.c
+hypre-2.15.1/src/lapack/dsterf.c
+hypre-2.15.1/src/lapack/dsyev.c
+hypre-2.15.1/src/lapack/dsygs2.c
+hypre-2.15.1/src/lapack/dsygst.c
+hypre-2.15.1/src/lapack/dsygv.c
+hypre-2.15.1/src/lapack/dsytd2.c
+hypre-2.15.1/src/lapack/dsytrd.c
+hypre-2.15.1/src/lapack/dtrti2.c
+hypre-2.15.1/src/lapack/dtrtri.c
+hypre-2.15.1/src/lapack/f2c.h
+hypre-2.15.1/src/lapack/hypre_lapack.h
+hypre-2.15.1/src/lapack/ieeeck.c
+hypre-2.15.1/src/lapack/ilaenv.c
+hypre-2.15.1/src/lapack/lsame.c
+hypre-2.15.1/src/lapack/xerbla.c
+hypre-2.15.1/src/lib/
+hypre-2.15.1/src/lib/Makefile
+hypre-2.15.1/src/matrix_matrix/
+hypre-2.15.1/src/matrix_matrix/HYPRE_BuildIJMatrixFromDistributedMatrix.c
+hypre-2.15.1/src/matrix_matrix/HYPRE_ConvertPETScMatrixToDistributedMatrix.c
+hypre-2.15.1/src/matrix_matrix/HYPRE_ConvertParCSRMatrixToDistributedMatrix.c
+hypre-2.15.1/src/matrix_matrix/HYPRE_matrix_matrix_protos.h
+hypre-2.15.1/src/matrix_matrix/Makefile
+hypre-2.15.1/src/matrix_matrix/internal_protos.h
+hypre-2.15.1/src/multivector/
+hypre-2.15.1/src/multivector/.psrc
+hypre-2.15.1/src/multivector/Makefile
+hypre-2.15.1/src/multivector/backup.c
+hypre-2.15.1/src/multivector/csr_matmultivec.c
+hypre-2.15.1/src/multivector/csr_matmultivec.h
+hypre-2.15.1/src/multivector/interpreter.h
+hypre-2.15.1/src/multivector/multivector.c
+hypre-2.15.1/src/multivector/multivector.h
+hypre-2.15.1/src/multivector/par_csr_matmultivec.c
+hypre-2.15.1/src/multivector/par_csr_matmultivec.h
+hypre-2.15.1/src/multivector/par_csr_pmvcomm.c
+hypre-2.15.1/src/multivector/par_csr_pmvcomm.h
+hypre-2.15.1/src/multivector/par_multivector.c
+hypre-2.15.1/src/multivector/par_multivector.h
+hypre-2.15.1/src/multivector/seq_multivector.c
+hypre-2.15.1/src/multivector/seq_multivector.h
+hypre-2.15.1/src/multivector/temp_multivector.c
+hypre-2.15.1/src/multivector/temp_multivector.h
+hypre-2.15.1/src/nopoe
+hypre-2.15.1/src/parcsr_block_mv/
+hypre-2.15.1/src/parcsr_block_mv/Makefile
+hypre-2.15.1/src/parcsr_block_mv/_hypre_parcsr_block_mv.h
+hypre-2.15.1/src/parcsr_block_mv/csr_block_matop.c
+hypre-2.15.1/src/parcsr_block_mv/csr_block_matrix.c
+hypre-2.15.1/src/parcsr_block_mv/csr_block_matrix.h
+hypre-2.15.1/src/parcsr_block_mv/csr_block_matvec.c
+hypre-2.15.1/src/parcsr_block_mv/driver_matvec.c
+hypre-2.15.1/src/parcsr_block_mv/par_block_nodal_systems.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_comm.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_interp.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_matrix.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_matrix.h
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_matvec.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_rap.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_rap_communication.c
+hypre-2.15.1/src/parcsr_block_mv/par_csr_block_relax.c
+hypre-2.15.1/src/parcsr_ls/
+hypre-2.15.1/src/parcsr_ls/Common.h
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_ams.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_Euclid.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_ParaSails.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_amg.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_bicgstab.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_block.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_cgnr.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_cogmres.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_flexgmres.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_gmres.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_hybrid.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_int.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_lgmres.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_pcg.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_pilut.c
+hypre-2.15.1/src/parcsr_ls/F90_HYPRE_parcsr_schwarz.c
+hypre-2.15.1/src/parcsr_ls/F90_hypre_laplace.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_ads.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_ame.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_ams.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_Euclid.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_ParaSails.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_amg.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_bicgstab.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_block.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_cgnr.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_cogmres.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_flexgmres.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_gmres.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_hybrid.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_int.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_lgmres.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_ls.h
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_mgr.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_ml.cpp
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_pcg.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_pilut.c
+hypre-2.15.1/src/parcsr_ls/HYPRE_parcsr_schwarz.c
+hypre-2.15.1/src/parcsr_ls/Makefile
+hypre-2.15.1/src/parcsr_ls/_hypre_parcsr_ls.h
+hypre-2.15.1/src/parcsr_ls/ads.c
+hypre-2.15.1/src/parcsr_ls/ads.h
+hypre-2.15.1/src/parcsr_ls/ame.c
+hypre-2.15.1/src/parcsr_ls/ame.h
+hypre-2.15.1/src/parcsr_ls/amg_hybrid.c
+hypre-2.15.1/src/parcsr_ls/ams.c
+hypre-2.15.1/src/parcsr_ls/ams.h
+hypre-2.15.1/src/parcsr_ls/aux_interp.c
+hypre-2.15.1/src/parcsr_ls/aux_interp.h
+hypre-2.15.1/src/parcsr_ls/block_tridiag.c
+hypre-2.15.1/src/parcsr_ls/block_tridiag.h
+hypre-2.15.1/src/parcsr_ls/csr_block_matrix.h
+hypre-2.15.1/src/parcsr_ls/driver.c
+hypre-2.15.1/src/parcsr_ls/gen_redcs_mat.c
+hypre-2.15.1/src/parcsr_ls/headers
+hypre-2.15.1/src/parcsr_ls/par_add_cycle.c
+hypre-2.15.1/src/parcsr_ls/par_amg.c
+hypre-2.15.1/src/parcsr_ls/par_amg.h
+hypre-2.15.1/src/parcsr_ls/par_amg_setup.c
+hypre-2.15.1/src/parcsr_ls/par_amg_solve.c
+hypre-2.15.1/src/parcsr_ls/par_amg_solveT.c
+hypre-2.15.1/src/parcsr_ls/par_cg_relax_wt.c
+hypre-2.15.1/src/parcsr_ls/par_cgc_coarsen.c
+hypre-2.15.1/src/parcsr_ls/par_cheby.c
+hypre-2.15.1/src/parcsr_ls/par_coarse_parms.c
+hypre-2.15.1/src/parcsr_ls/par_coarsen.c
+hypre-2.15.1/src/parcsr_ls/par_coordinates.c
+hypre-2.15.1/src/parcsr_ls/par_cr.c
+hypre-2.15.1/src/parcsr_ls/par_csr_block_matrix.h
+hypre-2.15.1/src/parcsr_ls/par_cycle.c
+hypre-2.15.1/src/parcsr_ls/par_difconv.c
+hypre-2.15.1/src/parcsr_ls/par_gsmg.c
+hypre-2.15.1/src/parcsr_ls/par_indepset.c
+hypre-2.15.1/src/parcsr_ls/par_interp.c
+hypre-2.15.1/src/parcsr_ls/par_jacobi_interp.c
+hypre-2.15.1/src/parcsr_ls/par_laplace.c
+hypre-2.15.1/src/parcsr_ls/par_laplace_27pt.c
+hypre-2.15.1/src/parcsr_ls/par_laplace_9pt.c
+hypre-2.15.1/src/parcsr_ls/par_lr_interp.c
+hypre-2.15.1/src/parcsr_ls/par_lr_restr.c
+hypre-2.15.1/src/parcsr_ls/par_mgr.c
+hypre-2.15.1/src/parcsr_ls/par_mgr.h
+hypre-2.15.1/src/parcsr_ls/par_mgr_setup.c
+hypre-2.15.1/src/parcsr_ls/par_mgr_solve.c
+hypre-2.15.1/src/parcsr_ls/par_multi_interp.c
+hypre-2.15.1/src/parcsr_ls/par_nodal_systems.c
+hypre-2.15.1/src/parcsr_ls/par_nongalerkin.c
+hypre-2.15.1/src/parcsr_ls/par_rap.c
+hypre-2.15.1/src/parcsr_ls/par_rap_communication.c
+hypre-2.15.1/src/parcsr_ls/par_relax.c
+hypre-2.15.1/src/parcsr_ls/par_relax_interface.c
+hypre-2.15.1/src/parcsr_ls/par_relax_more.c
+hypre-2.15.1/src/parcsr_ls/par_restr.c
+hypre-2.15.1/src/parcsr_ls/par_rotate_7pt.c
+hypre-2.15.1/src/parcsr_ls/par_scaled_matnorm.c
+hypre-2.15.1/src/parcsr_ls/par_schwarz.c
+hypre-2.15.1/src/parcsr_ls/par_stats.c
+hypre-2.15.1/src/parcsr_ls/par_strength.c
+hypre-2.15.1/src/parcsr_ls/par_sv_interp.c
+hypre-2.15.1/src/parcsr_ls/par_sv_interp_ln.c
+hypre-2.15.1/src/parcsr_ls/par_sv_interp_lsfit.c
+hypre-2.15.1/src/parcsr_ls/par_vardifconv.c
+hypre-2.15.1/src/parcsr_ls/par_vardifconv_rs.c
+hypre-2.15.1/src/parcsr_ls/partial.c
+hypre-2.15.1/src/parcsr_ls/pcg_par.c
+hypre-2.15.1/src/parcsr_ls/schwarz.c
+hypre-2.15.1/src/parcsr_ls/schwarz.h
+hypre-2.15.1/src/parcsr_ls/superlu.c
+hypre-2.15.1/src/parcsr_mv/
+hypre-2.15.1/src/parcsr_mv/F90_HYPRE_parcsr_matrix.c
+hypre-2.15.1/src/parcsr_mv/F90_HYPRE_parcsr_vector.c
+hypre-2.15.1/src/parcsr_mv/F90_par_vector.c
+hypre-2.15.1/src/parcsr_mv/F90_parcsr_matrix.c
+hypre-2.15.1/src/parcsr_mv/HYPRE_parcsr_matrix.c
+hypre-2.15.1/src/parcsr_mv/HYPRE_parcsr_mv.h
+hypre-2.15.1/src/parcsr_mv/HYPRE_parcsr_vector.c
+hypre-2.15.1/src/parcsr_mv/Makefile
+hypre-2.15.1/src/parcsr_mv/_hypre_parcsr_mv.h
+hypre-2.15.1/src/parcsr_mv/communicationT.c
+hypre-2.15.1/src/parcsr_mv/driver.c
+hypre-2.15.1/src/parcsr_mv/driver_aat.c
+hypre-2.15.1/src/parcsr_mv/driver_boolaat.c
+hypre-2.15.1/src/parcsr_mv/driver_boolmatmul.c
+hypre-2.15.1/src/parcsr_mv/driver_mat_multivec.c
+hypre-2.15.1/src/parcsr_mv/driver_matmul.c
+hypre-2.15.1/src/parcsr_mv/driver_matvec.c
+hypre-2.15.1/src/parcsr_mv/driver_multivec.c
+hypre-2.15.1/src/parcsr_mv/headers
+hypre-2.15.1/src/parcsr_mv/new_commpkg.c
+hypre-2.15.1/src/parcsr_mv/new_commpkg.h
+hypre-2.15.1/src/parcsr_mv/numbers.c
+hypre-2.15.1/src/parcsr_mv/numbers.h
+hypre-2.15.1/src/parcsr_mv/par_chord_matrix.h
+hypre-2.15.1/src/parcsr_mv/par_csr_aat.c
+hypre-2.15.1/src/parcsr_mv/par_csr_assumed_part.c
+hypre-2.15.1/src/parcsr_mv/par_csr_assumed_part.h
+hypre-2.15.1/src/parcsr_mv/par_csr_bool_matop.c
+hypre-2.15.1/src/parcsr_mv/par_csr_bool_matrix.c
+hypre-2.15.1/src/parcsr_mv/par_csr_communication.c
+hypre-2.15.1/src/parcsr_mv/par_csr_communication.h
+hypre-2.15.1/src/parcsr_mv/par_csr_matop.c
+hypre-2.15.1/src/parcsr_mv/par_csr_matop_marked.c
+hypre-2.15.1/src/parcsr_mv/par_csr_matrix.c
+hypre-2.15.1/src/parcsr_mv/par_csr_matrix.h
+hypre-2.15.1/src/parcsr_mv/par_csr_matvec.c
+hypre-2.15.1/src/parcsr_mv/par_make_system.c
+hypre-2.15.1/src/parcsr_mv/par_make_system.h
+hypre-2.15.1/src/parcsr_mv/par_vector.c
+hypre-2.15.1/src/parcsr_mv/par_vector.h
+hypre-2.15.1/src/parcsr_mv/parchord_to_parcsr.c
+hypre-2.15.1/src/seq_mv/
+hypre-2.15.1/src/seq_mv/HYPRE_csr_matrix.c
+hypre-2.15.1/src/seq_mv/HYPRE_mapped_matrix.c
+hypre-2.15.1/src/seq_mv/HYPRE_multiblock_matrix.c
+hypre-2.15.1/src/seq_mv/HYPRE_seq_mv.h
+hypre-2.15.1/src/seq_mv/HYPRE_vector.c
+hypre-2.15.1/src/seq_mv/MakeIRIX
+hypre-2.15.1/src/seq_mv/Makefile
+hypre-2.15.1/src/seq_mv/Makefile.empty
+hypre-2.15.1/src/seq_mv/Makefile.nvcc
+hypre-2.15.1/src/seq_mv/csr_matop.c
+hypre-2.15.1/src/seq_mv/csr_matrix.c
+hypre-2.15.1/src/seq_mv/csr_matrix.h
+hypre-2.15.1/src/seq_mv/csr_matvec.c
+hypre-2.15.1/src/seq_mv/csr_matvec_oomp.c
+hypre-2.15.1/src/seq_mv/genpart.c
+hypre-2.15.1/src/seq_mv/gpukernels.c
+hypre-2.15.1/src/seq_mv/gpukernels.h
+hypre-2.15.1/src/seq_mv/headers
+hypre-2.15.1/src/seq_mv/mapped_matrix.c
+hypre-2.15.1/src/seq_mv/mapped_matrix.h
+hypre-2.15.1/src/seq_mv/multiblock_matrix.c
+hypre-2.15.1/src/seq_mv/multiblock_matrix.h
+hypre-2.15.1/src/seq_mv/seq_mv.h
+hypre-2.15.1/src/seq_mv/vector.c
+hypre-2.15.1/src/seq_mv/vector.h
+hypre-2.15.1/src/sstruct_ls/
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_InterFAC.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_bicgstab.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_flexgmres.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_gmres.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_int.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_lgmres.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_maxwell.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_pcg.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_split.c
+hypre-2.15.1/src/sstruct_ls/F90_HYPRE_sstruct_sys_pfmg.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_InterFAC.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_bicgstab.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_flexgmres.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_gmres.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_int.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_lgmres.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_ls.h
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_maxwell.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_pcg.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_split.c
+hypre-2.15.1/src/sstruct_ls/HYPRE_sstruct_sys_pfmg.c
+hypre-2.15.1/src/sstruct_ls/Makefile
+hypre-2.15.1/src/sstruct_ls/_hypre_sstruct_ls.h
+hypre-2.15.1/src/sstruct_ls/eliminate_rowscols.c
+hypre-2.15.1/src/sstruct_ls/eliminate_rowscols.h
+hypre-2.15.1/src/sstruct_ls/fac.c
+hypre-2.15.1/src/sstruct_ls/fac.h
+hypre-2.15.1/src/sstruct_ls/fac_CFInterfaceExtents.c
+hypre-2.15.1/src/sstruct_ls/fac_amr_fcoarsen.c
+hypre-2.15.1/src/sstruct_ls/fac_amr_rap.c
+hypre-2.15.1/src/sstruct_ls/fac_amr_zero_data.c
+hypre-2.15.1/src/sstruct_ls/fac_cf_coarsen.c
+hypre-2.15.1/src/sstruct_ls/fac_cfstencil_box.c
+hypre-2.15.1/src/sstruct_ls/fac_interp2.c
+hypre-2.15.1/src/sstruct_ls/fac_relax.c
+hypre-2.15.1/src/sstruct_ls/fac_restrict2.c
+hypre-2.15.1/src/sstruct_ls/fac_setup2.c
+hypre-2.15.1/src/sstruct_ls/fac_solve3.c
+hypre-2.15.1/src/sstruct_ls/fac_zero_cdata.c
+hypre-2.15.1/src/sstruct_ls/fac_zero_stencilcoef.c
+hypre-2.15.1/src/sstruct_ls/gselim.h
+hypre-2.15.1/src/sstruct_ls/headers
+hypre-2.15.1/src/sstruct_ls/hypre_MaxwellSolve.c
+hypre-2.15.1/src/sstruct_ls/hypre_MaxwellSolve2.c
+hypre-2.15.1/src/sstruct_ls/hypre_bsearch.c
+hypre-2.15.1/src/sstruct_ls/krylov.c
+hypre-2.15.1/src/sstruct_ls/krylov_sstruct.c
+hypre-2.15.1/src/sstruct_ls/maxwell_PNedelec.c
+hypre-2.15.1/src/sstruct_ls/maxwell_PNedelec_bdy.c
+hypre-2.15.1/src/sstruct_ls/maxwell_PTopology.h
+hypre-2.15.1/src/sstruct_ls/maxwell_TV.c
+hypre-2.15.1/src/sstruct_ls/maxwell_TV.h
+hypre-2.15.1/src/sstruct_ls/maxwell_TV_setup.c
+hypre-2.15.1/src/sstruct_ls/maxwell_grad.c
+hypre-2.15.1/src/sstruct_ls/maxwell_physbdy.c
+hypre-2.15.1/src/sstruct_ls/maxwell_semi_interp.c
+hypre-2.15.1/src/sstruct_ls/maxwell_zeroBC.c
+hypre-2.15.1/src/sstruct_ls/nd1_amge_interpolation.c
+hypre-2.15.1/src/sstruct_ls/nd1_amge_interpolation.h
+hypre-2.15.1/src/sstruct_ls/node_relax.c
+hypre-2.15.1/src/sstruct_ls/sstruct_amr_intercommunication.c
+hypre-2.15.1/src/sstruct_ls/sstruct_owninfo.c
+hypre-2.15.1/src/sstruct_ls/sstruct_owninfo.h
+hypre-2.15.1/src/sstruct_ls/sstruct_recvinfo.c
+hypre-2.15.1/src/sstruct_ls/sstruct_recvinfo.h
+hypre-2.15.1/src/sstruct_ls/sstruct_sendinfo.c
+hypre-2.15.1/src/sstruct_ls/sstruct_sendinfo.h
+hypre-2.15.1/src/sstruct_ls/sstruct_sharedDOFComm.c
+hypre-2.15.1/src/sstruct_ls/sstruct_sharedDOFComm.h
+hypre-2.15.1/src/sstruct_ls/sys_pfmg.c
+hypre-2.15.1/src/sstruct_ls/sys_pfmg.h
+hypre-2.15.1/src/sstruct_ls/sys_pfmg_relax.c
+hypre-2.15.1/src/sstruct_ls/sys_pfmg_setup.c
+hypre-2.15.1/src/sstruct_ls/sys_pfmg_setup_interp.c
+hypre-2.15.1/src/sstruct_ls/sys_pfmg_setup_rap.c
+hypre-2.15.1/src/sstruct_ls/sys_pfmg_solve.c
+hypre-2.15.1/src/sstruct_ls/sys_semi_interp.c
+hypre-2.15.1/src/sstruct_ls/sys_semi_restrict.c
+hypre-2.15.1/src/sstruct_mv/
+hypre-2.15.1/src/sstruct_mv/F90_HYPRE_sstruct_graph.c
+hypre-2.15.1/src/sstruct_mv/F90_HYPRE_sstruct_grid.c
+hypre-2.15.1/src/sstruct_mv/F90_HYPRE_sstruct_matrix.c
+hypre-2.15.1/src/sstruct_mv/F90_HYPRE_sstruct_stencil.c
+hypre-2.15.1/src/sstruct_mv/F90_HYPRE_sstruct_vector.c
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_graph.c
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_grid.c
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_matrix.c
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_mv.h
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_stencil.c
+hypre-2.15.1/src/sstruct_mv/HYPRE_sstruct_vector.c
+hypre-2.15.1/src/sstruct_mv/Makefile
+hypre-2.15.1/src/sstruct_mv/_hypre_sstruct_mv.h
+hypre-2.15.1/src/sstruct_mv/headers
+hypre-2.15.1/src/sstruct_mv/protos.h
+hypre-2.15.1/src/sstruct_mv/sstruct_axpy.c
+hypre-2.15.1/src/sstruct_mv/sstruct_copy.c
+hypre-2.15.1/src/sstruct_mv/sstruct_graph.c
+hypre-2.15.1/src/sstruct_mv/sstruct_graph.h
+hypre-2.15.1/src/sstruct_mv/sstruct_grid.c
+hypre-2.15.1/src/sstruct_mv/sstruct_grid.h
+hypre-2.15.1/src/sstruct_mv/sstruct_innerprod.c
+hypre-2.15.1/src/sstruct_mv/sstruct_matrix.c
+hypre-2.15.1/src/sstruct_mv/sstruct_matrix.h
+hypre-2.15.1/src/sstruct_mv/sstruct_matvec.c
+hypre-2.15.1/src/sstruct_mv/sstruct_scale.c
+hypre-2.15.1/src/sstruct_mv/sstruct_stencil.c
+hypre-2.15.1/src/sstruct_mv/sstruct_stencil.h
+hypre-2.15.1/src/sstruct_mv/sstruct_vector.c
+hypre-2.15.1/src/sstruct_mv/sstruct_vector.h
+hypre-2.15.1/src/struct_ls/
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_bicgstab.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_cycred.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_flexgmres.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_gmres.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_hybrid.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_int.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_jacobi.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_lgmres.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_pcg.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_pfmg.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_smg.c
+hypre-2.15.1/src/struct_ls/F90_HYPRE_struct_sparse_msg.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_bicgstab.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_cycred.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_flexgmres.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_gmres.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_hybrid.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_int.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_jacobi.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_lgmres.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_ls.h
+hypre-2.15.1/src/struct_ls/HYPRE_struct_pcg.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_pfmg.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_smg.c
+hypre-2.15.1/src/struct_ls/HYPRE_struct_sparse_msg.c
+hypre-2.15.1/src/struct_ls/Makefile
+hypre-2.15.1/src/struct_ls/_hypre_struct_ls.h
+hypre-2.15.1/src/struct_ls/coarsen.c
+hypre-2.15.1/src/struct_ls/cyclic_reduction.c
+hypre-2.15.1/src/struct_ls/general.c
+hypre-2.15.1/src/struct_ls/headers
+hypre-2.15.1/src/struct_ls/hybrid.c
+hypre-2.15.1/src/struct_ls/jacobi.c
+hypre-2.15.1/src/struct_ls/pcg_struct.c
+hypre-2.15.1/src/struct_ls/pfmg.c
+hypre-2.15.1/src/struct_ls/pfmg.h
+hypre-2.15.1/src/struct_ls/pfmg2_setup_rap.c
+hypre-2.15.1/src/struct_ls/pfmg3_setup_rap.c
+hypre-2.15.1/src/struct_ls/pfmg_relax.c
+hypre-2.15.1/src/struct_ls/pfmg_setup.c
+hypre-2.15.1/src/struct_ls/pfmg_setup_interp.c
+hypre-2.15.1/src/struct_ls/pfmg_setup_rap.c
+hypre-2.15.1/src/struct_ls/pfmg_setup_rap5.c
+hypre-2.15.1/src/struct_ls/pfmg_setup_rap7.c
+hypre-2.15.1/src/struct_ls/pfmg_solve.c
+hypre-2.15.1/src/struct_ls/point_relax.c
+hypre-2.15.1/src/struct_ls/red_black_constantcoef_gs.c
+hypre-2.15.1/src/struct_ls/red_black_gs.c
+hypre-2.15.1/src/struct_ls/red_black_gs.h
+hypre-2.15.1/src/struct_ls/semi.c
+hypre-2.15.1/src/struct_ls/semi_interp.c
+hypre-2.15.1/src/struct_ls/semi_restrict.c
+hypre-2.15.1/src/struct_ls/semi_setup_rap.c
+hypre-2.15.1/src/struct_ls/smg.c
+hypre-2.15.1/src/struct_ls/smg.h
+hypre-2.15.1/src/struct_ls/smg2_setup_rap.c
+hypre-2.15.1/src/struct_ls/smg3_setup_rap.c
+hypre-2.15.1/src/struct_ls/smg_axpy.c
+hypre-2.15.1/src/struct_ls/smg_relax.c
+hypre-2.15.1/src/struct_ls/smg_residual.c
+hypre-2.15.1/src/struct_ls/smg_residual_unrolled.c
+hypre-2.15.1/src/struct_ls/smg_setup.c
+hypre-2.15.1/src/struct_ls/smg_setup_interp.c
+hypre-2.15.1/src/struct_ls/smg_setup_rap.c
+hypre-2.15.1/src/struct_ls/smg_setup_restrict.c
+hypre-2.15.1/src/struct_ls/smg_solve.c
+hypre-2.15.1/src/struct_ls/sparse_msg.c
+hypre-2.15.1/src/struct_ls/sparse_msg.h
+hypre-2.15.1/src/struct_ls/sparse_msg2_setup_rap.c
+hypre-2.15.1/src/struct_ls/sparse_msg3_setup_rap.c
+hypre-2.15.1/src/struct_ls/sparse_msg_filter.c
+hypre-2.15.1/src/struct_ls/sparse_msg_interp.c
+hypre-2.15.1/src/struct_ls/sparse_msg_restrict.c
+hypre-2.15.1/src/struct_ls/sparse_msg_setup.c
+hypre-2.15.1/src/struct_ls/sparse_msg_setup_rap.c
+hypre-2.15.1/src/struct_ls/sparse_msg_solve.c
+hypre-2.15.1/src/struct_mv/
+hypre-2.15.1/src/struct_mv/F90_HYPRE_struct_grid.c
+hypre-2.15.1/src/struct_mv/F90_HYPRE_struct_matrix.c
+hypre-2.15.1/src/struct_mv/F90_HYPRE_struct_stencil.c
+hypre-2.15.1/src/struct_mv/F90_HYPRE_struct_vector.c
+hypre-2.15.1/src/struct_mv/HYPRE_struct_grid.c
+hypre-2.15.1/src/struct_mv/HYPRE_struct_matrix.c
+hypre-2.15.1/src/struct_mv/HYPRE_struct_mv.h
+hypre-2.15.1/src/struct_mv/HYPRE_struct_stencil.c
+hypre-2.15.1/src/struct_mv/HYPRE_struct_vector.c
+hypre-2.15.1/src/struct_mv/Makefile
+hypre-2.15.1/src/struct_mv/_hypre_struct_mv.h
+hypre-2.15.1/src/struct_mv/assumed_part.c
+hypre-2.15.1/src/struct_mv/assumed_part.h
+hypre-2.15.1/src/struct_mv/box.c
+hypre-2.15.1/src/struct_mv/box.h
+hypre-2.15.1/src/struct_mv/box_algebra.c
+hypre-2.15.1/src/struct_mv/box_boundary.c
+hypre-2.15.1/src/struct_mv/box_manager.c
+hypre-2.15.1/src/struct_mv/box_manager.h
+hypre-2.15.1/src/struct_mv/boxloop.h
+hypre-2.15.1/src/struct_mv/boxloop_cuda.h
+hypre-2.15.1/src/struct_mv/boxloop_kokkos.h
+hypre-2.15.1/src/struct_mv/boxloop_omp45.h
+hypre-2.15.1/src/struct_mv/boxloop_raja.h
+hypre-2.15.1/src/struct_mv/communication_info.c
+hypre-2.15.1/src/struct_mv/computation.c
+hypre-2.15.1/src/struct_mv/computation.h
+hypre-2.15.1/src/struct_mv/headers
+hypre-2.15.1/src/struct_mv/project.c
+hypre-2.15.1/src/struct_mv/protos.h
+hypre-2.15.1/src/struct_mv/struct_axpy.c
+hypre-2.15.1/src/struct_mv/struct_communication.c
+hypre-2.15.1/src/struct_mv/struct_communication.h
+hypre-2.15.1/src/struct_mv/struct_copy.c
+hypre-2.15.1/src/struct_mv/struct_grid.c
+hypre-2.15.1/src/struct_mv/struct_grid.h
+hypre-2.15.1/src/struct_mv/struct_innerprod.c
+hypre-2.15.1/src/struct_mv/struct_io.c
+hypre-2.15.1/src/struct_mv/struct_matrix.c
+hypre-2.15.1/src/struct_mv/struct_matrix.h
+hypre-2.15.1/src/struct_mv/struct_matrix_mask.c
+hypre-2.15.1/src/struct_mv/struct_matvec.c
+hypre-2.15.1/src/struct_mv/struct_scale.c
+hypre-2.15.1/src/struct_mv/struct_stencil.c
+hypre-2.15.1/src/struct_mv/struct_stencil.h
+hypre-2.15.1/src/struct_mv/struct_vector.c
+hypre-2.15.1/src/struct_mv/struct_vector.h
+hypre-2.15.1/src/tarch
+hypre-2.15.1/src/test/
+hypre-2.15.1/src/test/CMakeLists.txt
+hypre-2.15.1/src/test/Makefile
+hypre-2.15.1/src/test/TEST_ams/
+hypre-2.15.1/src/test/TEST_ams/.psrc
+hypre-2.15.1/src/test/TEST_ams/mfem.A.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.A.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.A.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.A.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.Aalpha.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.Aalpha.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.Aalpha.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.Aalpha.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.Abeta.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.Abeta.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.Abeta.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.Abeta.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.G.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.G.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.G.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.G.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.Gx.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.Gx.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.Gx.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.Gx.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.Gy.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.Gy.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.Gy.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.Gy.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.Gz.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.Gz.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.Gz.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.Gz.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.M.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.M.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.M.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.M.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.b.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.b.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.b.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.b.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.inodes.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.inodes.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.inodes.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.inodes.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.x.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.x.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.x.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.x.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.x0.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.x0.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.x0.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.x0.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.y.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.y.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.y.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.y.00003
+hypre-2.15.1/src/test/TEST_ams/mfem.z.00000
+hypre-2.15.1/src/test/TEST_ams/mfem.z.00001
+hypre-2.15.1/src/test/TEST_ams/mfem.z.00002
+hypre-2.15.1/src/test/TEST_ams/mfem.z.00003
+hypre-2.15.1/src/test/TEST_ams/solvers.jobs
+hypre-2.15.1/src/test/TEST_ams/solvers.saved
+hypre-2.15.1/src/test/TEST_ams/solvers.sh
+hypre-2.15.1/src/test/TEST_examples/
+hypre-2.15.1/src/test/TEST_examples/bigint.jobs
+hypre-2.15.1/src/test/TEST_examples/bigint.saved
+hypre-2.15.1/src/test/TEST_examples/bigint.sh
+hypre-2.15.1/src/test/TEST_examples/complex.jobs
+hypre-2.15.1/src/test/TEST_examples/complex.sh
+hypre-2.15.1/src/test/TEST_examples/default.jobs
+hypre-2.15.1/src/test/TEST_examples/default.saved
+hypre-2.15.1/src/test/TEST_examples/default.sh
+hypre-2.15.1/src/test/TEST_examples/ex1.base
+hypre-2.15.1/src/test/TEST_examples/ex10.base
+hypre-2.15.1/src/test/TEST_examples/ex11.base
+hypre-2.15.1/src/test/TEST_examples/ex12.base
+hypre-2.15.1/src/test/TEST_examples/ex12f.base
+hypre-2.15.1/src/test/TEST_examples/ex13.base
+hypre-2.15.1/src/test/TEST_examples/ex14.base
+hypre-2.15.1/src/test/TEST_examples/ex15.base
+hypre-2.15.1/src/test/TEST_examples/ex15big.base
+hypre-2.15.1/src/test/TEST_examples/ex17.base
+hypre-2.15.1/src/test/TEST_examples/ex18.base
+hypre-2.15.1/src/test/TEST_examples/ex18comp.base
+hypre-2.15.1/src/test/TEST_examples/ex2.base
+hypre-2.15.1/src/test/TEST_examples/ex3.base
+hypre-2.15.1/src/test/TEST_examples/ex4.base
+hypre-2.15.1/src/test/TEST_examples/ex5.base
+hypre-2.15.1/src/test/TEST_examples/ex5b.base
+hypre-2.15.1/src/test/TEST_examples/ex5b77.base
+hypre-2.15.1/src/test/TEST_examples/ex5big.base
+hypre-2.15.1/src/test/TEST_examples/ex5f.base
+hypre-2.15.1/src/test/TEST_examples/ex6.base
+hypre-2.15.1/src/test/TEST_examples/ex7.base
+hypre-2.15.1/src/test/TEST_examples/ex8.base
+hypre-2.15.1/src/test/TEST_examples/ex9.base
+hypre-2.15.1/src/test/TEST_examples/fortran_examples.jobs
+hypre-2.15.1/src/test/TEST_examples/fortran_examples.sh
+hypre-2.15.1/src/test/TEST_examples/maxdim.jobs
+hypre-2.15.1/src/test/TEST_examples/maxdim.sh
+hypre-2.15.1/src/test/TEST_fac/
+hypre-2.15.1/src/test/TEST_fac/.psrc
+hypre-2.15.1/src/test/TEST_fac/3lev.in
+hypre-2.15.1/src/test/TEST_fac/3lev_multibox.in
+hypre-2.15.1/src/test/TEST_fac/4lev.in
+hypre-2.15.1/src/test/TEST_fac/5lev.in
+hypre-2.15.1/src/test/TEST_fac/6lev.in
+hypre-2.15.1/src/test/TEST_fac/7lev.in
+hypre-2.15.1/src/test/TEST_fac/sstruct_fac.jobs
+hypre-2.15.1/src/test/TEST_fac/sstruct_fac.saved
+hypre-2.15.1/src/test/TEST_fac/sstruct_fac.sh
+hypre-2.15.1/src/test/TEST_fei/
+hypre-2.15.1/src/test/TEST_fei/.psrc
+hypre-2.15.1/src/test/TEST_fei/BC.0
+hypre-2.15.1/src/test/TEST_fei/BC.1
+hypre-2.15.1/src/test/TEST_fei/BC.2
+hypre-2.15.1/src/test/TEST_fei/BC.3
+hypre-2.15.1/src/test/TEST_fei/RHS.0
+hypre-2.15.1/src/test/TEST_fei/RHS.1
+hypre-2.15.1/src/test/TEST_fei/RHS.2
+hypre-2.15.1/src/test/TEST_fei/RHS.3
+hypre-2.15.1/src/test/TEST_fei/SFEI.0
+hypre-2.15.1/src/test/TEST_fei/SFEI.1
+hypre-2.15.1/src/test/TEST_fei/SFEI.2
+hypre-2.15.1/src/test/TEST_fei/SFEI.3
+hypre-2.15.1/src/test/TEST_fei/solvers.jobs
+hypre-2.15.1/src/test/TEST_fei/solvers.saved
+hypre-2.15.1/src/test/TEST_fei/solvers.sh
+hypre-2.15.1/src/test/TEST_ij/
+hypre-2.15.1/src/test/TEST_ij/.psrc
+hypre-2.15.1/src/test/TEST_ij/A.00000
+hypre-2.15.1/src/test/TEST_ij/A.00001
+hypre-2.15.1/src/test/TEST_ij/A_tstoffd.00000
+hypre-2.15.1/src/test/TEST_ij/A_tstoffd.00001
+hypre-2.15.1/src/test/TEST_ij/A_tstoffd.00002
+hypre-2.15.1/src/test/TEST_ij/A_tstoffd.00003
+hypre-2.15.1/src/test/TEST_ij/agg_interp.jobs
+hypre-2.15.1/src/test/TEST_ij/agg_interp.saved
+hypre-2.15.1/src/test/TEST_ij/agg_interp.sh
+hypre-2.15.1/src/test/TEST_ij/b_tstoffd.00000
+hypre-2.15.1/src/test/TEST_ij/b_tstoffd.00001
+hypre-2.15.1/src/test/TEST_ij/b_tstoffd.00002
+hypre-2.15.1/src/test/TEST_ij/b_tstoffd.00003
+hypre-2.15.1/src/test/TEST_ij/coarsening.jobs
+hypre-2.15.1/src/test/TEST_ij/coarsening.saved
+hypre-2.15.1/src/test/TEST_ij/coarsening.sh
+hypre-2.15.1/src/test/TEST_ij/default.jobs
+hypre-2.15.1/src/test/TEST_ij/default.saved
+hypre-2.15.1/src/test/TEST_ij/default.sh
+hypre-2.15.1/src/test/TEST_ij/elast.jobs
+hypre-2.15.1/src/test/TEST_ij/elast.saved
+hypre-2.15.1/src/test/TEST_ij/elast.sh
+hypre-2.15.1/src/test/TEST_ij/interp.jobs
+hypre-2.15.1/src/test/TEST_ij/interp.saved
+hypre-2.15.1/src/test/TEST_ij/interp.sh
+hypre-2.15.1/src/test/TEST_ij/matrix.jobs
+hypre-2.15.1/src/test/TEST_ij/matrix.saved
+hypre-2.15.1/src/test/TEST_ij/matrix.sh
+hypre-2.15.1/src/test/TEST_ij/rbm.0.00000
+hypre-2.15.1/src/test/TEST_ij/rbm.0.00001
+hypre-2.15.1/src/test/TEST_ij/rbm.1.00000
+hypre-2.15.1/src/test/TEST_ij/rbm.1.00001
+hypre-2.15.1/src/test/TEST_ij/rbm.2.00000
+hypre-2.15.1/src/test/TEST_ij/rbm.2.00001
+hypre-2.15.1/src/test/TEST_ij/schw.00000
+hypre-2.15.1/src/test/TEST_ij/schw.00001
+hypre-2.15.1/src/test/TEST_ij/schw.00002
+hypre-2.15.1/src/test/TEST_ij/smoother.jobs
+hypre-2.15.1/src/test/TEST_ij/smoother.saved
+hypre-2.15.1/src/test/TEST_ij/smoother.sh
+hypre-2.15.1/src/test/TEST_ij/solvers.jobs
+hypre-2.15.1/src/test/TEST_ij/solvers.saved
+hypre-2.15.1/src/test/TEST_ij/solvers.sh
+hypre-2.15.1/src/test/TEST_ij/test.A.00000
+hypre-2.15.1/src/test/TEST_ij/test.A.00001
+hypre-2.15.1/src/test/TEST_ij/test.A.00002
+hypre-2.15.1/src/test/TEST_ij/test.b.00000
+hypre-2.15.1/src/test/TEST_ij/test.b.00001
+hypre-2.15.1/src/test/TEST_ij/test.b.00002
+hypre-2.15.1/src/test/TEST_lobpcg/
+hypre-2.15.1/src/test/TEST_lobpcg/ijdefault.jobs
+hypre-2.15.1/src/test/TEST_lobpcg/ijdefault.saved
+hypre-2.15.1/src/test/TEST_lobpcg/ijdefault.sh
+hypre-2.15.1/src/test/TEST_lobpcg/ijoptions.jobs
+hypre-2.15.1/src/test/TEST_lobpcg/ijoptions.saved
+hypre-2.15.1/src/test/TEST_lobpcg/ijoptions.sh
+hypre-2.15.1/src/test/TEST_lobpcg/sstruct.in.default
+hypre-2.15.1/src/test/TEST_lobpcg/sstruct.jobs
+hypre-2.15.1/src/test/TEST_lobpcg/sstruct.saved
+hypre-2.15.1/src/test/TEST_lobpcg/sstruct.sh
+hypre-2.15.1/src/test/TEST_lobpcg/struct.jobs
+hypre-2.15.1/src/test/TEST_lobpcg/struct.saved
+hypre-2.15.1/src/test/TEST_lobpcg/struct.sh
+hypre-2.15.1/src/test/TEST_longdouble/
+hypre-2.15.1/src/test/TEST_longdouble/solvers_ij.jobs
+hypre-2.15.1/src/test/TEST_longdouble/solvers_ij.saved
+hypre-2.15.1/src/test/TEST_longdouble/solvers_ij.sh
+hypre-2.15.1/src/test/TEST_longdouble/solvers_struct.jobs
+hypre-2.15.1/src/test/TEST_longdouble/solvers_struct.saved
+hypre-2.15.1/src/test/TEST_longdouble/solvers_struct.sh
+hypre-2.15.1/src/test/TEST_single/
+hypre-2.15.1/src/test/TEST_single/solvers_ij.jobs
+hypre-2.15.1/src/test/TEST_single/solvers_ij.saved
+hypre-2.15.1/src/test/TEST_single/solvers_ij.sh
+hypre-2.15.1/src/test/TEST_single/solvers_struct.jobs
+hypre-2.15.1/src/test/TEST_single/solvers_struct.saved
+hypre-2.15.1/src/test/TEST_single/solvers_struct.sh
+hypre-2.15.1/src/test/TEST_sstruct/
+hypre-2.15.1/src/test/TEST_sstruct/.psrc
+hypre-2.15.1/src/test/TEST_sstruct/addtovalues.jobs
+hypre-2.15.1/src/test/TEST_sstruct/addtovalues.saved
+hypre-2.15.1/src/test/TEST_sstruct/addtovalues.sh
+hypre-2.15.1/src/test/TEST_sstruct/amr2d.jobs
+hypre-2.15.1/src/test/TEST_sstruct/amr2d.saved
+hypre-2.15.1/src/test/TEST_sstruct/amr2d.sh
+hypre-2.15.1/src/test/TEST_sstruct/cube.jobs
+hypre-2.15.1/src/test/TEST_sstruct/cube.saved
+hypre-2.15.1/src/test/TEST_sstruct/cube.sh
+hypre-2.15.1/src/test/TEST_sstruct/cycred.jobs
+hypre-2.15.1/src/test/TEST_sstruct/cycred.saved
+hypre-2.15.1/src/test/TEST_sstruct/cycred.sh
+hypre-2.15.1/src/test/TEST_sstruct/default2d.jobs
+hypre-2.15.1/src/test/TEST_sstruct/default2d.saved
+hypre-2.15.1/src/test/TEST_sstruct/default2d.sh
+hypre-2.15.1/src/test/TEST_sstruct/default3d.jobs
+hypre-2.15.1/src/test/TEST_sstruct/default3d.saved
+hypre-2.15.1/src/test/TEST_sstruct/default3d.sh
+hypre-2.15.1/src/test/TEST_sstruct/emptyProc.jobs
+hypre-2.15.1/src/test/TEST_sstruct/emptyProc.saved
+hypre-2.15.1/src/test/TEST_sstruct/emptyProc.sh
+hypre-2.15.1/src/test/TEST_sstruct/maxwell.jobs
+hypre-2.15.1/src/test/TEST_sstruct/maxwell.saved
+hypre-2.15.1/src/test/TEST_sstruct/maxwell.sh
+hypre-2.15.1/src/test/TEST_sstruct/miller.jobs
+hypre-2.15.1/src/test/TEST_sstruct/miller.saved
+hypre-2.15.1/src/test/TEST_sstruct/miller.sh
+hypre-2.15.1/src/test/TEST_sstruct/neighborpart.jobs
+hypre-2.15.1/src/test/TEST_sstruct/neighborpart.saved
+hypre-2.15.1/src/test/TEST_sstruct/neighborpart.sh
+hypre-2.15.1/src/test/TEST_sstruct/neumann.jobs
+hypre-2.15.1/src/test/TEST_sstruct/neumann.saved
+hypre-2.15.1/src/test/TEST_sstruct/neumann.sh
+hypre-2.15.1/src/test/TEST_sstruct/periodic.jobs
+hypre-2.15.1/src/test/TEST_sstruct/periodic.saved
+hypre-2.15.1/src/test/TEST_sstruct/periodic.sh
+hypre-2.15.1/src/test/TEST_sstruct/sharedpart.jobs
+hypre-2.15.1/src/test/TEST_sstruct/sharedpart.saved
+hypre-2.15.1/src/test/TEST_sstruct/sharedpart.sh
+hypre-2.15.1/src/test/TEST_sstruct/solvers.jobs
+hypre-2.15.1/src/test/TEST_sstruct/solvers.saved
+hypre-2.15.1/src/test/TEST_sstruct/solvers.sh
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.19aniso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.19iso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.7aniso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.7iso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.addtoval_cellcentre
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.addtoval_edges
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.amr.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.amr.2Db
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.amr.2Dc
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.amr.2De
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.amr.graphadd
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.bcube
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.bcube-fem
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.block
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cube
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cube21
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-1Dx
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-2Dx
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-2Dy
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-3Dx
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-3Dy
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.cycred-3Dz
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.default
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.default_2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.dirichlet
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.emptyProc1
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.emptyProc2
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.emptyProc3
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.enhanced3D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_2D_coord
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_2Ds
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_2Dss
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_3D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all2_3D_coord
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all3_3D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_all3_3D_coord
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_node1_2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_node2_2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_node2_2D_coord
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.fe_rhombus5
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.laps
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.laps.periodic
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.marinak
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.maxwell3d_unscaled
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.miller_2blk
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.miller_2blk1
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.miller_2stk
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.miller_3blk
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.miller_diag
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.neumann
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.neumann-yz
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.noaddtoval_cellcentre
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.noaddtoval_edges
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.p19aniso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.p19iso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.p7aniso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.p7iso
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.pcube
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.add
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.bigA
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.bigB
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.cellA
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.cellB
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.nodeA
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.periodic.nodeB
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.reduced3D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.reduced3D-4
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.struct
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm0
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm0.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm1
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm1.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm2
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm2.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm3
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.symm3.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct.in.wide.2D
+hypre-2.15.1/src/test/TEST_sstruct/sstruct_struct.jobs
+hypre-2.15.1/src/test/TEST_sstruct/sstruct_struct.saved
+hypre-2.15.1/src/test/TEST_sstruct/sstruct_struct.sh
+hypre-2.15.1/src/test/TEST_sstruct/symm.jobs
+hypre-2.15.1/src/test/TEST_sstruct/symm.saved
+hypre-2.15.1/src/test/TEST_sstruct/symm.sh
+hypre-2.15.1/src/test/TEST_sstruct/wide.jobs
+hypre-2.15.1/src/test/TEST_sstruct/wide.saved
+hypre-2.15.1/src/test/TEST_sstruct/wide.sh
+hypre-2.15.1/src/test/TEST_sstruct/zcube.jobs
+hypre-2.15.1/src/test/TEST_sstruct/zcube.saved
+hypre-2.15.1/src/test/TEST_sstruct/zcube.sh
+hypre-2.15.1/src/test/TEST_sstruct/zsstruct.in.bcube
+hypre-2.15.1/src/test/TEST_sstruct/zsstruct.in.cube
+hypre-2.15.1/src/test/TEST_struct/
+hypre-2.15.1/src/test/TEST_struct/.psrc
+hypre-2.15.1/src/test/TEST_struct/cgpfmg3d.jobs
+hypre-2.15.1/src/test/TEST_struct/cgpfmg3d.saved
+hypre-2.15.1/src/test/TEST_struct/cgpfmg3d.sh
+hypre-2.15.1/src/test/TEST_struct/emptyproc.jobs
+hypre-2.15.1/src/test/TEST_struct/emptyproc.saved
+hypre-2.15.1/src/test/TEST_struct/emptyproc.sh
+hypre-2.15.1/src/test/TEST_struct/hybrid.jobs
+hypre-2.15.1/src/test/TEST_struct/hybrid.saved
+hypre-2.15.1/src/test/TEST_struct/hybrid.sh
+hypre-2.15.1/src/test/TEST_struct/hybridswitch.jobs
+hypre-2.15.1/src/test/TEST_struct/hybridswitch.saved
+hypre-2.15.1/src/test/TEST_struct/hybridswitch.sh
+hypre-2.15.1/src/test/TEST_struct/migrate.jobs
+hypre-2.15.1/src/test/TEST_struct/migrate.saved
+hypre-2.15.1/src/test/TEST_struct/migrate.sh
+hypre-2.15.1/src/test/TEST_struct/parflow.jobs
+hypre-2.15.1/src/test/TEST_struct/parflow.saved
+hypre-2.15.1/src/test/TEST_struct/parflow.sh
+hypre-2.15.1/src/test/TEST_struct/periodic.jobs
+hypre-2.15.1/src/test/TEST_struct/periodic.saved
+hypre-2.15.1/src/test/TEST_struct/periodic.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgbase1d.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgbase1d.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgbase1d.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgbase2d.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgbase2d.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgbase2d.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgbase3d.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgbase3d.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgbase3d.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgconstcoeffmp.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgconstcoeffmp.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgconstcoeffmp.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgorient.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgorient.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgorient.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgtest1d.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgtest1d.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgtest1d.sh
+hypre-2.15.1/src/test/TEST_struct/pfmgvcycle.jobs
+hypre-2.15.1/src/test/TEST_struct/pfmgvcycle.saved
+hypre-2.15.1/src/test/TEST_struct/pfmgvcycle.sh
+hypre-2.15.1/src/test/TEST_struct/psmgbase3d.jobs
+hypre-2.15.1/src/test/TEST_struct/psmgbase3d.saved
+hypre-2.15.1/src/test/TEST_struct/psmgbase3d.sh
+hypre-2.15.1/src/test/TEST_struct/psmgtest3d.jobs
+hypre-2.15.1/src/test/TEST_struct/psmgtest3d.saved
+hypre-2.15.1/src/test/TEST_struct/psmgtest3d.sh
+hypre-2.15.1/src/test/TEST_struct/smgbase1d.jobs
+hypre-2.15.1/src/test/TEST_struct/smgbase1d.saved
+hypre-2.15.1/src/test/TEST_struct/smgbase1d.sh
+hypre-2.15.1/src/test/TEST_struct/smgbase2d.jobs
+hypre-2.15.1/src/test/TEST_struct/smgbase2d.saved
+hypre-2.15.1/src/test/TEST_struct/smgbase2d.sh
+hypre-2.15.1/src/test/TEST_struct/smgbase3d.jobs
+hypre-2.15.1/src/test/TEST_struct/smgbase3d.saved
+hypre-2.15.1/src/test/TEST_struct/smgbase3d.sh
+hypre-2.15.1/src/test/TEST_struct/smgtest1d.jobs
+hypre-2.15.1/src/test/TEST_struct/smgtest1d.saved
+hypre-2.15.1/src/test/TEST_struct/smgtest1d.sh
+hypre-2.15.1/src/test/TEST_struct/smgvcycle.jobs
+hypre-2.15.1/src/test/TEST_struct/smgvcycle.saved
+hypre-2.15.1/src/test/TEST_struct/smgvcycle.sh
+hypre-2.15.1/src/test/TEST_struct/solvers.jobs
+hypre-2.15.1/src/test/TEST_struct/solvers.saved
+hypre-2.15.1/src/test/TEST_struct/solvers.sh
+hypre-2.15.1/src/test/TEST_struct/vcpfmgRedBlackGS.jobs
+hypre-2.15.1/src/test/TEST_struct/vcpfmgRedBlackGS.saved
+hypre-2.15.1/src/test/TEST_struct/vcpfmgRedBlackGS.sh
+hypre-2.15.1/src/test/TEST_struct/vdpfmgRedBlackGS.jobs
+hypre-2.15.1/src/test/TEST_struct/vdpfmgRedBlackGS.saved
+hypre-2.15.1/src/test/TEST_struct/vdpfmgRedBlackGS.sh
+hypre-2.15.1/src/test/TEST_superlu/
+hypre-2.15.1/src/test/TEST_superlu/sludist.jobs
+hypre-2.15.1/src/test/TEST_superlu/sludist.saved
+hypre-2.15.1/src/test/TEST_superlu/sludist.sh
+hypre-2.15.1/src/test/TEST_timing/
+hypre-2.15.1/src/test/TEST_timing/efficiency.jobs
+hypre-2.15.1/src/test/TEST_timing/efficiency.sh
+hypre-2.15.1/src/test/ams_driver.c
+hypre-2.15.1/src/test/checktest.sh
+hypre-2.15.1/src/test/cleantest.sh
+hypre-2.15.1/src/test/cmbuild/
+hypre-2.15.1/src/test/cmbuild/README.txt
+hypre-2.15.1/src/test/driver_commpkg.c
+hypre-2.15.1/src/test/ex1_for.c
+hypre-2.15.1/src/test/ex3_for.c
+hypre-2.15.1/src/test/ex5_for.c
+hypre-2.15.1/src/test/ex6_for.c
+hypre-2.15.1/src/test/ex7_for.c
+hypre-2.15.1/src/test/f77_ij.f
+hypre-2.15.1/src/test/f77_ij_mv.f
+hypre-2.15.1/src/test/f77_struct.f
+hypre-2.15.1/src/test/fei.cxx
+hypre-2.15.1/src/test/fei_lscore.c
+hypre-2.15.1/src/test/fij_mv.f
+hypre-2.15.1/src/test/for_maxwell.c
+hypre-2.15.1/src/test/fparcsr_ls.f
+hypre-2.15.1/src/test/fparcsr_mv.f
+hypre-2.15.1/src/test/fsstruct_ls.f
+hypre-2.15.1/src/test/fsstruct_mv.f
+hypre-2.15.1/src/test/fstruct_ls.f
+hypre-2.15.1/src/test/fstruct_mv.f
+hypre-2.15.1/src/test/hypre_ij_fortran_test.h
+hypre-2.15.1/src/test/hypre_parcsr_fortran_test.h
+hypre-2.15.1/src/test/hypre_set_precond.c
+hypre-2.15.1/src/test/hypre_sstruct_fortran_test.h
+hypre-2.15.1/src/test/hypre_struct_fortran_test.h
+hypre-2.15.1/src/test/hypre_test.h
+hypre-2.15.1/src/test/ij.c
+hypre-2.15.1/src/test/ij_mv.c
+hypre-2.15.1/src/test/maxwell_unscaled.c
+hypre-2.15.1/src/test/new_ij.c
+hypre-2.15.1/src/test/runcheck.sh
+hypre-2.15.1/src/test/runtest.sh
+hypre-2.15.1/src/test/runtest.valgrind
+hypre-2.15.1/src/test/sstruct.c
+hypre-2.15.1/src/test/sstruct.in.README
+hypre-2.15.1/src/test/sstruct_fac.c
+hypre-2.15.1/src/test/struct.c
+hypre-2.15.1/src/test/struct_migrate.c
+hypre-2.15.1/src/test/struct_newboxloop.c
+hypre-2.15.1/src/test/test_ij.c
+hypre-2.15.1/src/test/zboxloop.c
+hypre-2.15.1/src/utilities/
+hypre-2.15.1/src/utilities/F90_HYPRE_error.c
+hypre-2.15.1/src/utilities/HYPRE_error_f.h
+hypre-2.15.1/src/utilities/HYPRE_utilities.h
+hypre-2.15.1/src/utilities/HYPRE_version.c
+hypre-2.15.1/src/utilities/Makefile
+hypre-2.15.1/src/utilities/_hypre_utilities.h
+hypre-2.15.1/src/utilities/amg_linklist.c
+hypre-2.15.1/src/utilities/amg_linklist.h
+hypre-2.15.1/src/utilities/binsearch.c
+hypre-2.15.1/src/utilities/caliper_instrumentation.h
+hypre-2.15.1/src/utilities/exchange_data.README
+hypre-2.15.1/src/utilities/exchange_data.c
+hypre-2.15.1/src/utilities/exchange_data.h
+hypre-2.15.1/src/utilities/fortran.h
+hypre-2.15.1/src/utilities/fortran_matrix.c
+hypre-2.15.1/src/utilities/fortran_matrix.h
+hypre-2.15.1/src/utilities/general.h
+hypre-2.15.1/src/utilities/gpuErrorCheck.c
+hypre-2.15.1/src/utilities/gpuErrorCheck.h
+hypre-2.15.1/src/utilities/gpuMem.c
+hypre-2.15.1/src/utilities/gpuMem.h
+hypre-2.15.1/src/utilities/headers
+hypre-2.15.1/src/utilities/hypre_ap.c
+hypre-2.15.1/src/utilities/hypre_complex.c
+hypre-2.15.1/src/utilities/hypre_error.c
+hypre-2.15.1/src/utilities/hypre_error.h
+hypre-2.15.1/src/utilities/hypre_general.c
+hypre-2.15.1/src/utilities/hypre_hopscotch_hash.c
+hypre-2.15.1/src/utilities/hypre_hopscotch_hash.h
+hypre-2.15.1/src/utilities/hypre_memory.c
+hypre-2.15.1/src/utilities/hypre_memory.h
+hypre-2.15.1/src/utilities/hypre_merge_sort.c
+hypre-2.15.1/src/utilities/hypre_mpi_comm_f2c.c
+hypre-2.15.1/src/utilities/hypre_nvtx.h
+hypre-2.15.1/src/utilities/hypre_prefix_sum.c
+hypre-2.15.1/src/utilities/hypre_printf.c
+hypre-2.15.1/src/utilities/hypre_qsort.c
+hypre-2.15.1/src/utilities/hypre_reducesum.c
+hypre-2.15.1/src/utilities/hypre_reducesum.h
+hypre-2.15.1/src/utilities/hypre_smp.h
+hypre-2.15.1/src/utilities/memory_dmalloc.c
+hypre-2.15.1/src/utilities/mpistubs.c
+hypre-2.15.1/src/utilities/mpistubs.h
+hypre-2.15.1/src/utilities/protos
+hypre-2.15.1/src/utilities/protos.h
+hypre-2.15.1/src/utilities/qsplit.c
+hypre-2.15.1/src/utilities/random.c
+hypre-2.15.1/src/utilities/thread_protos.awk
+hypre-2.15.1/src/utilities/thread_wrappers.awk
+hypre-2.15.1/src/utilities/threading.c
+hypre-2.15.1/src/utilities/threading.h
+hypre-2.15.1/src/utilities/timer.c
+hypre-2.15.1/src/utilities/timing.c
+hypre-2.15.1/src/utilities/timing.h
+hypre-2.15.1/src/utilities/version
+++ pwd
+++ which /usr/bin/gcc
+++ alias
+++ eval declare -f
++++ declare -f
+++ /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot /usr/bin/gcc
++ cmake -DHYPRE_BIGINT=OFF -DHYPRE_INSTALL_PREFIX=/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/../.. -DBUILD_SHARED_LIBS=OFF -DHYPRE_SEQUENTIAL=ON -DMPI_C_COMPILER=/usr/bin/gcc -DHYPRE_USING_FEI=OFF ../src
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 2.8.12 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- The C compiler identification is GNU 8.5.0
+-- The CXX compiler identification is GNU 8.5.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    MPI_C_COMPILER
+
+
+-- Build files have been written to: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build
++ set +x
+make[1]: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+make[2]: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+make[3]: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+make[3]: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+make[3]: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+[  0%] Building C object CMakeFiles/HYPRE.dir/blas/dasum.c.o
+[  0%] Building C object CMakeFiles/HYPRE.dir/blas/dcopy.c.o
+[  0%] Building C object CMakeFiles/HYPRE.dir/blas/daxpy.c.o
+[  0%] Building C object CMakeFiles/HYPRE.dir/blas/ddot.c.o
+[  0%] Building C object CMakeFiles/HYPRE.dir/blas/dgemm.c.o
+[  1%] Building C object CMakeFiles/HYPRE.dir/blas/dgemv.c.o
+[  1%] Building C object CMakeFiles/HYPRE.dir/blas/dger.c.o
+[  1%] Building C object CMakeFiles/HYPRE.dir/blas/dnrm2.c.o
+[  1%] Building C object CMakeFiles/HYPRE.dir/blas/drot.c.o
+[  1%] Building C object CMakeFiles/HYPRE.dir/blas/dscal.c.o
+[  2%] Building C object CMakeFiles/HYPRE.dir/blas/dswap.c.o
+[  2%] Building C object CMakeFiles/HYPRE.dir/blas/dsymm.c.o
+[  2%] Building C object CMakeFiles/HYPRE.dir/blas/dsymv.c.o
+[  2%] Building C object CMakeFiles/HYPRE.dir/blas/dsyr2.c.o
+[  2%] Building C object CMakeFiles/HYPRE.dir/blas/dsyr2k.c.o
+[  3%] Building C object CMakeFiles/HYPRE.dir/blas/dsyrk.c.o
+[  3%] Building C object CMakeFiles/HYPRE.dir/blas/dtrmm.c.o
+[  3%] Building C object CMakeFiles/HYPRE.dir/blas/dtrmv.c.o
+[  3%] Building C object CMakeFiles/HYPRE.dir/blas/dtrsm.c.o
+[  3%] Building C object CMakeFiles/HYPRE.dir/blas/dtrsv.c.o
+[  4%] Building C object CMakeFiles/HYPRE.dir/blas/f2c.c.o
+[  4%] Building C object CMakeFiles/HYPRE.dir/blas/idamax.c.o
+[  4%] Building C object CMakeFiles/HYPRE.dir/blas/lsame.c.o
+[  4%] Building C object CMakeFiles/HYPRE.dir/blas/xerbla.c.o
+[  4%] Building C object CMakeFiles/HYPRE.dir/lapack/dbdsqr.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgebd2.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgebrd.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgelq2.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgelqf.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgels.c.o
+[  5%] Building C object CMakeFiles/HYPRE.dir/lapack/dgeqr2.c.o
+[  6%] Building C object CMakeFiles/HYPRE.dir/lapack/dgeqrf.c.o
+[  6%] Building C object CMakeFiles/HYPRE.dir/lapack/dgesvd.c.o
+[  6%] Building C object CMakeFiles/HYPRE.dir/lapack/dgetrf.c.o
+[  6%] Building C object CMakeFiles/HYPRE.dir/lapack/dgetri.c.o
+[  6%] Building C object CMakeFiles/HYPRE.dir/lapack/dgetrs.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dgetf2.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dlabad.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dlabrd.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dlacpy.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dlae2.c.o
+[  7%] Building C object CMakeFiles/HYPRE.dir/lapack/dlamch.c.o
+[  8%] Building C object CMakeFiles/HYPRE.dir/lapack/dlaev2.c.o
+[  8%] Building C object CMakeFiles/HYPRE.dir/lapack/dlange.c.o
+[  8%] Building C object CMakeFiles/HYPRE.dir/lapack/dlanst.c.o
+[  8%] Building C object CMakeFiles/HYPRE.dir/lapack/dlansy.c.o
+[  9%] Building C object CMakeFiles/HYPRE.dir/lapack/dlapy2.c.o
+[  9%] Building C object CMakeFiles/HYPRE.dir/lapack/dlarfb.c.o
+[  9%] Building C object CMakeFiles/HYPRE.dir/lapack/dlarf.c.o
+[  9%] Building C object CMakeFiles/HYPRE.dir/lapack/dlarfg.c.o
+[  9%] Building C object CMakeFiles/HYPRE.dir/lapack/dlarft.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlartg.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlas2.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlascl.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlaset.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq1.c.o
+[ 10%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq2.c.o
+[ 11%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq3.c.o
+[ 11%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq4.c.o
+[ 11%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq5.c.o
+[ 11%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasq6.c.o
+[ 11%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasr.c.o
+[ 12%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasrt.c.o
+[ 12%] Building C object CMakeFiles/HYPRE.dir/lapack/dlassq.c.o
+[ 12%] Building C object CMakeFiles/HYPRE.dir/lapack/dlaswp.c.o
+[ 12%] Building C object CMakeFiles/HYPRE.dir/lapack/dlasv2.c.o
+[ 12%] Building C object CMakeFiles/HYPRE.dir/lapack/dlatrd.c.o
+[ 13%] Building C object CMakeFiles/HYPRE.dir/lapack/dorg2l.c.o
+[ 13%] Building C object CMakeFiles/HYPRE.dir/lapack/dorg2r.c.o
+[ 13%] Building C object CMakeFiles/HYPRE.dir/lapack/dorgbr.c.o
+[ 13%] Building C object CMakeFiles/HYPRE.dir/lapack/dorgl2.c.o
+[ 13%] Building C object CMakeFiles/HYPRE.dir/lapack/dorglq.c.o
+[ 14%] Building C object CMakeFiles/HYPRE.dir/lapack/dorgql.c.o
+[ 14%] Building C object CMakeFiles/HYPRE.dir/lapack/dorgqr.c.o
+[ 14%] Building C object CMakeFiles/HYPRE.dir/lapack/dorgtr.c.o
+[ 14%] Building C object CMakeFiles/HYPRE.dir/lapack/dorm2r.c.o
+[ 14%] Building C object CMakeFiles/HYPRE.dir/lapack/dormbr.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dorml2.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dormlq.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dormqr.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dpotf2.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dpotrf.c.o
+[ 15%] Building C object CMakeFiles/HYPRE.dir/lapack/dpotrs.c.o
+[ 16%] Building C object CMakeFiles/HYPRE.dir/lapack/dsteqr.c.o
+[ 16%] Building C object CMakeFiles/HYPRE.dir/lapack/dsterf.c.o
+[ 16%] Building C object CMakeFiles/HYPRE.dir/lapack/dsyev.c.o
+[ 16%] Building C object CMakeFiles/HYPRE.dir/lapack/dsygs2.c.o
+[ 16%] Building C object CMakeFiles/HYPRE.dir/lapack/dsygst.c.o
+[ 17%] Building C object CMakeFiles/HYPRE.dir/lapack/dsygv.c.o
+[ 17%] Building C object CMakeFiles/HYPRE.dir/lapack/dsytd2.c.o
+[ 17%] Building C object CMakeFiles/HYPRE.dir/lapack/dsytrd.c.o
+[ 17%] Building C object CMakeFiles/HYPRE.dir/lapack/dtrti2.c.o
+[ 17%] Building C object CMakeFiles/HYPRE.dir/lapack/dtrtri.c.o
+[ 18%] Building C object CMakeFiles/HYPRE.dir/lapack/ieeeck.c.o
+[ 18%] Building C object CMakeFiles/HYPRE.dir/lapack/ilaenv.c.o
+[ 18%] Building C object CMakeFiles/HYPRE.dir/lapack/lsame.c.o
+[ 18%] Building C object CMakeFiles/HYPRE.dir/lapack/xerbla.c.o
+[ 18%] Building C object CMakeFiles/HYPRE.dir/utilities/HYPRE_version.c.o
+[ 19%] Building C object CMakeFiles/HYPRE.dir/utilities/amg_linklist.c.o
+[ 19%] Building C object CMakeFiles/HYPRE.dir/utilities/binsearch.c.o
+[ 19%] Building C object CMakeFiles/HYPRE.dir/utilities/exchange_data.c.o
+[ 19%] Building C object CMakeFiles/HYPRE.dir/utilities/F90_HYPRE_error.c.o
+[ 19%] Building C object CMakeFiles/HYPRE.dir/utilities/fortran_matrix.c.o
+[ 20%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_ap.c.o
+[ 20%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_complex.c.o
+[ 20%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_error.c.o
+[ 20%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_general.c.o
+[ 20%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_hopscotch_hash.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_memory.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_merge_sort.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_mpi_comm_f2c.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_prefix_sum.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_printf.c.o
+[ 21%] Building C object CMakeFiles/HYPRE.dir/utilities/hypre_qsort.c.o
+[ 22%] Building C object CMakeFiles/HYPRE.dir/utilities/mpistubs.c.o
+[ 22%] Building C object CMakeFiles/HYPRE.dir/utilities/qsplit.c.o
+[ 22%] Building C object CMakeFiles/HYPRE.dir/utilities/random.c.o
+[ 22%] Building C object CMakeFiles/HYPRE.dir/utilities/threading.c.o
+[ 22%] Building C object CMakeFiles/HYPRE.dir/utilities/timer.c.o
+[ 23%] Building C object CMakeFiles/HYPRE.dir/utilities/timing.c.o
+[ 23%] Building C object CMakeFiles/HYPRE.dir/multivector/multivector.c.o
+[ 23%] Building C object CMakeFiles/HYPRE.dir/multivector/temp_multivector.c.o
+[ 23%] Building C object CMakeFiles/HYPRE.dir/krylov/bicgstab.c.o
+[ 23%] Building C object CMakeFiles/HYPRE.dir/krylov/cgnr.c.o
+[ 24%] Building C object CMakeFiles/HYPRE.dir/krylov/cogmres.c.o
+[ 24%] Building C object CMakeFiles/HYPRE.dir/krylov/gmres.c.o
+[ 24%] Building C object CMakeFiles/HYPRE.dir/krylov/flexgmres.c.o
+[ 24%] Building C object CMakeFiles/HYPRE.dir/krylov/lgmres.c.o
+[ 24%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_bicgstab.c.o
+[ 25%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_cgnr.c.o
+[ 25%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_gmres.c.o
+[ 25%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_cogmres.c.o
+[ 25%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_lgmres.c.o
+[ 25%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_flexgmres.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_pcg.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/krylov/pcg.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/krylov/HYPRE_lobpcg.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/krylov/lobpcg.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/seq_mv/csr_matop.c.o
+[ 26%] Building C object CMakeFiles/HYPRE.dir/seq_mv/csr_matrix.c.o
+[ 27%] Building C object CMakeFiles/HYPRE.dir/seq_mv/csr_matvec.c.o
+[ 27%] Building C object CMakeFiles/HYPRE.dir/seq_mv/genpart.c.o
+[ 27%] Building C object CMakeFiles/HYPRE.dir/seq_mv/HYPRE_csr_matrix.c.o
+[ 27%] Building C object CMakeFiles/HYPRE.dir/seq_mv/HYPRE_mapped_matrix.c.o
+[ 27%] Building C object CMakeFiles/HYPRE.dir/seq_mv/HYPRE_multiblock_matrix.c.o
+[ 28%] Building C object CMakeFiles/HYPRE.dir/seq_mv/HYPRE_vector.c.o
+[ 28%] Building C object CMakeFiles/HYPRE.dir/seq_mv/mapped_matrix.c.o
+[ 28%] Building C object CMakeFiles/HYPRE.dir/seq_mv/multiblock_matrix.c.o
+[ 28%] Building C object CMakeFiles/HYPRE.dir/seq_mv/vector.c.o
+[ 28%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/communicationT.c.o
+[ 29%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/F90_HYPRE_parcsr_matrix.c.o
+[ 29%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/F90_HYPRE_parcsr_vector.c.o
+[ 29%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/F90_parcsr_matrix.c.o
+[ 29%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/F90_par_vector.c.o
+[ 29%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/HYPRE_parcsr_matrix.c.o
+[ 30%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/HYPRE_parcsr_vector.c.o
+[ 30%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/new_commpkg.c.o
+[ 30%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/numbers.c.o
+[ 30%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_aat.c.o
+[ 30%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_assumed_part.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_bool_matop.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_bool_matrix.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_communication.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_matop.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_matrix.c.o
+[ 31%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_matop_marked.c.o
+[ 32%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_csr_matvec.c.o
+[ 32%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_vector.c.o
+[ 32%] Building C object CMakeFiles/HYPRE.dir/parcsr_mv/par_make_system.c.o
+[ 32%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/csr_block_matrix.c.o
+[ 32%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/csr_block_matvec.c.o
+[ 33%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_matrix.c.o
+[ 33%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_matvec.c.o
+[ 33%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_comm.c.o
+[ 33%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_rap.c.o
+[ 33%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_rap_communication.c.o
+[ 34%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_interp.c.o
+[ 34%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_csr_block_relax.c.o
+[ 34%] Building C object CMakeFiles/HYPRE.dir/parcsr_block_mv/par_block_nodal_systems.c.o
+[ 34%] Building C object CMakeFiles/HYPRE.dir/distributed_matrix/distributed_matrix.c.o
+[ 34%] Building C object CMakeFiles/HYPRE.dir/distributed_matrix/HYPRE_distributed_matrix.c.o
+[ 35%] Building C object CMakeFiles/HYPRE.dir/distributed_matrix/distributed_matrix_ISIS.c.o
+[ 35%] Building C object CMakeFiles/HYPRE.dir/distributed_matrix/distributed_matrix_PETSc.c.o
+[ 35%] Building C object CMakeFiles/HYPRE.dir/distributed_matrix/distributed_matrix_parcsr.c.o
+[ 35%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/aux_parcsr_matrix.c.o
+[ 35%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/aux_par_vector.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/F90_HYPRE_IJMatrix.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/F90_HYPRE_IJVector.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/F90_IJMatrix.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/HYPRE_IJMatrix.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/HYPRE_IJVector.c.o
+[ 36%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/IJ_assumed_part.c.o
+[ 37%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/IJMatrix.c.o
+[ 37%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/IJMatrix_parcsr.c.o
+[ 37%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/IJVector.c.o
+[ 37%] Building C object CMakeFiles/HYPRE.dir/IJ_mv/IJVector_parcsr.c.o
+[ 37%] Building C object CMakeFiles/HYPRE.dir/matrix_matrix/HYPRE_ConvertParCSRMatrixToDistributedMatrix.c.o
+[ 38%] Building C object CMakeFiles/HYPRE.dir/matrix_matrix/HYPRE_ConvertPETScMatrixToDistributedMatrix.c.o
+[ 38%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/comm.c.o
+[ 38%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/debug.c.o
+[ 38%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/distributed_qsort.c.o
+[ 38%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/distributed_qsort_si.c.o
+[ 39%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/HYPRE_DistributedMatrixPilutSolver.c.o
+[ 39%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/ilut.c.o
+[ 39%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/parilut.c.o
+[ 39%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/parutil.c.o
+[ 39%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/pblas1.c.o
+[ 40%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/serilut.c.o
+[ 40%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/trifactor.c.o
+[ 40%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/pilut/util.c.o
+[ 40%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/ConjGrad.c.o
+[ 40%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/DiagScale.c.o
+[ 41%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/FGmres.c.o
+[ 41%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/Hash.c.o
+[ 41%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/hypre_ParaSails.c.o
+[ 41%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/LoadBal.c.o
+[ 41%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/Matrix.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/Mem.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/Numbering.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/OrderStat.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/ParaSails.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/PrunedRows.c.o
+[ 42%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/RowPatt.c.o
+[ 43%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/ParaSails/StoredRows.c.o
+[ 43%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/blas_dh.c.o
+[ 43%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Euclid_apply.c.o
+[ 43%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Euclid_dh.c.o
+[ 43%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/ExternalRows_dh.c.o
+[ 44%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Factor_dh.c.o
+[ 44%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/getRow_dh.c.o
+[ 44%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/globalObjects.c.o
+[ 44%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Hash_dh.c.o
+[ 44%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Hash_i_dh.c.o
+[ 45%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/ilu_mpi_bj.c.o
+[ 45%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/ilu_mpi_pilu.c.o
+[ 45%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/ilu_seq.c.o
+[ 45%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/io_dh.c.o
+[ 45%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/krylov_dh.c.o
+[ 46%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Mat_dh.c.o
+[ 46%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/mat_dh_private.c.o
+[ 46%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/MatGenFD.c.o
+[ 46%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Mem_dh.c.o
+[ 46%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Numbering_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Parser_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/shellSort_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/sig_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/SortedList_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/SortedSet_dh.c.o
+[ 47%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/SubdomainGraph_dh.c.o
+[ 48%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/TimeLog_dh.c.o
+[ 48%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Timer_dh.c.o
+[ 48%] Building C object CMakeFiles/HYPRE.dir/distributed_ls/Euclid/Vec_dh.c.o
+[ 48%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/amg_hybrid.c.o
+[ 48%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/aux_interp.c.o
+[ 49%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_hypre_laplace.c.o
+[ 49%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_amg.c.o
+[ 49%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_bicgstab.c.o
+[ 49%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_block.c.o
+[ 49%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_cgnr.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_Euclid.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_gmres.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_flexgmres.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_cogmres.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_lgmres.c.o
+[ 50%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_int.c.o
+[ 51%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_hybrid.c.o
+[ 51%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_ParaSails.c.o
+[ 51%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_pcg.c.o
+[ 51%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_pilut.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_parcsr_schwarz.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/F90_HYPRE_ams.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/gen_redcs_mat.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_amg.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_bicgstab.c.o
+[ 52%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_block.c.o
+[ 53%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_cgnr.c.o
+[ 53%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_Euclid.c.o
+[ 53%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_gmres.c.o
+[ 53%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_cogmres.c.o
+[ 53%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_flexgmres.c.o
+[ 54%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_lgmres.c.o
+[ 54%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_hybrid.c.o
+[ 54%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_int.c.o
+[ 54%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_mgr.c.o
+[ 54%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_ParaSails.c.o
+[ 55%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_pilut.c.o
+[ 55%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_pcg.c.o
+[ 55%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_ams.c.o
+[ 55%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_parcsr_schwarz.c.o
+[ 55%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_ads.c.o
+[ 56%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/HYPRE_ame.c.o
+[ 56%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_amg.c.o
+[ 56%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_amg_setup.c.o
+[ 56%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_amg_solve.c.o
+[ 56%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_amg_solveT.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_cg_relax_wt.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_coarsen.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_cgc_coarsen.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_cheby.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_coarse_parms.c.o
+[ 57%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_coordinates.c.o
+[ 58%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_cr.c.o
+[ 58%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_add_cycle.c.o
+[ 58%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_cycle.c.o
+[ 58%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_difconv.c.o
+[ 58%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_gsmg.c.o
+[ 59%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_indepset.c.o
+[ 59%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_interp.c.o
+[ 59%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_jacobi_interp.c.o
+[ 59%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_multi_interp.c.o
+[ 59%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_laplace_27pt.c.o
+[ 60%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_laplace_9pt.c.o
+[ 60%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_laplace.c.o
+[ 60%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_lr_interp.c.o
+[ 60%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_mgr.c.o
+[ 60%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_mgr_setup.c.o
+[ 61%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_mgr_solve.c.o
+[ 61%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_nongalerkin.c.o
+[ 61%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_nodal_systems.c.o
+[ 61%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_rap.c.o
+[ 61%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_rap_communication.c.o
+[ 62%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_rotate_7pt.c.o
+[ 62%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_vardifconv.c.o
+[ 62%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_vardifconv_rs.c.o
+[ 62%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_relax.c.o
+[ 62%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_relax_more.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_relax_interface.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_scaled_matnorm.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_schwarz.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_stats.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_strength.c.o
+[ 63%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_sv_interp.c.o
+[ 64%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_sv_interp_ln.c.o
+[ 64%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/partial.c.o
+[ 64%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/pcg_par.c.o
+[ 64%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/schwarz.c.o
+[ 64%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/block_tridiag.c.o
+[ 65%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/ams.c.o
+[ 65%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/ads.c.o
+[ 65%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/ame.c.o
+[ 65%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_restr.c.o
+[ 65%] Building C object CMakeFiles/HYPRE.dir/parcsr_ls/par_lr_restr.c.o
+[ 66%] Building C object CMakeFiles/HYPRE.dir/struct_mv/assumed_part.c.o
+[ 66%] Building C object CMakeFiles/HYPRE.dir/struct_mv/box_algebra.c.o
+[ 66%] Building C object CMakeFiles/HYPRE.dir/struct_mv/box_boundary.c.o
+[ 66%] Building C object CMakeFiles/HYPRE.dir/struct_mv/box.c.o
+[ 66%] Building C object CMakeFiles/HYPRE.dir/struct_mv/box_manager.c.o
+[ 67%] Building C object CMakeFiles/HYPRE.dir/struct_mv/communication_info.c.o
+[ 67%] Building C object CMakeFiles/HYPRE.dir/struct_mv/computation.c.o
+[ 67%] Building C object CMakeFiles/HYPRE.dir/struct_mv/F90_HYPRE_struct_grid.c.o
+[ 67%] Building C object CMakeFiles/HYPRE.dir/struct_mv/F90_HYPRE_struct_matrix.c.o
+[ 67%] Building C object CMakeFiles/HYPRE.dir/struct_mv/F90_HYPRE_struct_stencil.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/F90_HYPRE_struct_vector.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/HYPRE_struct_grid.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/HYPRE_struct_matrix.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/HYPRE_struct_stencil.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/HYPRE_struct_vector.c.o
+[ 68%] Building C object CMakeFiles/HYPRE.dir/struct_mv/project.c.o
+[ 69%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_axpy.c.o
+[ 69%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_communication.c.o
+[ 69%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_copy.c.o
+[ 69%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_grid.c.o
+[ 69%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_innerprod.c.o
+[ 70%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_io.c.o
+[ 70%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_matrix.c.o
+[ 70%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_matrix_mask.c.o
+[ 70%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_matvec.c.o
+[ 70%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_scale.c.o
+[ 71%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_stencil.c.o
+[ 71%] Building C object CMakeFiles/HYPRE.dir/struct_mv/struct_vector.c.o
+[ 71%] Building C object CMakeFiles/HYPRE.dir/struct_ls/coarsen.c.o
+[ 71%] Building C object CMakeFiles/HYPRE.dir/struct_ls/cyclic_reduction.c.o
+[ 71%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_bicgstab.c.o
+[ 72%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_cycred.c.o
+[ 72%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_gmres.c.o
+[ 72%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_hybrid.c.o
+[ 72%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_int.c.o
+[ 72%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_jacobi.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_pcg.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_pfmg.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_smg.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/F90_HYPRE_struct_sparse_msg.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/general.c.o
+[ 73%] Building C object CMakeFiles/HYPRE.dir/struct_ls/hybrid.c.o
+[ 74%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_bicgstab.c.o
+[ 74%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_cycred.c.o
+[ 74%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_hybrid.c.o
+[ 74%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_int.c.o
+[ 74%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_jacobi.c.o
+[ 75%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_pfmg.c.o
+[ 75%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_smg.c.o
+[ 75%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_sparse_msg.c.o
+[ 75%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_pcg.c.o
+[ 75%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_gmres.c.o
+[ 76%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_flexgmres.c.o
+[ 76%] Building C object CMakeFiles/HYPRE.dir/struct_ls/HYPRE_struct_lgmres.c.o
+[ 76%] Building C object CMakeFiles/HYPRE.dir/struct_ls/jacobi.c.o
+[ 76%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pcg_struct.c.o
+[ 76%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg2_setup_rap.c.o
+[ 77%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg.c.o
+[ 77%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg3_setup_rap.c.o
+[ 77%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_relax.c.o
+[ 77%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_setup.c.o
+[ 77%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_setup_interp.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_setup_rap5.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_setup_rap7.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_setup_rap.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/pfmg_solve.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/point_relax.c.o
+[ 78%] Building C object CMakeFiles/HYPRE.dir/struct_ls/red_black_constantcoef_gs.c.o
+[ 79%] Building C object CMakeFiles/HYPRE.dir/struct_ls/red_black_gs.c.o
+[ 79%] Building C object CMakeFiles/HYPRE.dir/struct_ls/semi.c.o
+[ 79%] Building C object CMakeFiles/HYPRE.dir/struct_ls/semi_interp.c.o
+[ 79%] Building C object CMakeFiles/HYPRE.dir/struct_ls/semi_restrict.c.o
+[ 79%] Building C object CMakeFiles/HYPRE.dir/struct_ls/semi_setup_rap.c.o
+[ 80%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg2_setup_rap.c.o
+[ 80%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg3_setup_rap.c.o
+[ 80%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_axpy.c.o
+[ 80%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg.c.o
+[ 80%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_relax.c.o
+[ 81%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_residual.c.o
+[ 81%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_setup.c.o
+[ 81%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_setup_interp.c.o
+[ 81%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_setup_rap.c.o
+[ 81%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_setup_restrict.c.o
+[ 82%] Building C object CMakeFiles/HYPRE.dir/struct_ls/smg_solve.c.o
+[ 82%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg2_setup_rap.c.o
+[ 82%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg3_setup_rap.c.o
+[ 82%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg.c.o
+[ 82%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_filter.c.o
+[ 83%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_interp.c.o
+[ 83%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_restrict.c.o
+[ 83%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_setup.c.o
+[ 83%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_setup_rap.c.o
+[ 83%] Building C object CMakeFiles/HYPRE.dir/struct_ls/sparse_msg_solve.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/F90_HYPRE_sstruct_graph.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/F90_HYPRE_sstruct_grid.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/F90_HYPRE_sstruct_matrix.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/F90_HYPRE_sstruct_stencil.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/F90_HYPRE_sstruct_vector.c.o
+[ 84%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/HYPRE_sstruct_graph.c.o
+[ 85%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/HYPRE_sstruct_grid.c.o
+[ 85%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/HYPRE_sstruct_matrix.c.o
+[ 85%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/HYPRE_sstruct_stencil.c.o
+[ 85%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/HYPRE_sstruct_vector.c.o
+[ 85%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_axpy.c.o
+[ 86%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_copy.c.o
+[ 86%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_graph.c.o
+[ 86%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_grid.c.o
+[ 86%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_innerprod.c.o
+[ 86%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_matrix.c.o
+[ 87%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_matvec.c.o
+[ 87%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_scale.c.o
+[ 87%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_stencil.c.o
+[ 87%] Building C object CMakeFiles/HYPRE.dir/sstruct_mv/sstruct_vector.c.o
+[ 87%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_bicgstab.c.o
+[ 88%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_gmres.c.o
+[ 88%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_flexgmres.c.o
+[ 88%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_lgmres.c.o
+[ 88%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_InterFAC.c.o
+[ 88%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_int.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_maxwell.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_pcg.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_split.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/F90_HYPRE_sstruct_sys_pfmg.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_bicgstab.c.o
+[ 89%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_gmres.c.o
+[ 90%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_flexgmres.c.o
+[ 90%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_lgmres.c.o
+[ 90%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_InterFAC.c.o
+[ 90%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_int.c.o
+[ 90%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_maxwell.c.o
+[ 91%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_pcg.c.o
+[ 91%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_split.c.o
+[ 91%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/HYPRE_sstruct_sys_pfmg.c.o
+[ 91%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac.c.o
+[ 91%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_amr_rap.c.o
+[ 92%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_amr_fcoarsen.c.o
+[ 92%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_amr_zero_data.c.o
+[ 92%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_cf_coarsen.c.o
+[ 92%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_cfstencil_box.c.o
+[ 92%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_CFInterfaceExtents.c.o
+[ 93%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_interp2.c.o
+[ 93%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_relax.c.o
+[ 93%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_restrict2.c.o
+[ 93%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_setup2.c.o
+[ 93%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_solve3.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_zero_cdata.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/fac_zero_stencilcoef.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/hypre_bsearch.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/krylov.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/krylov_sstruct.c.o
+[ 94%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/eliminate_rowscols.c.o
+[ 95%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_grad.c.o
+[ 95%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_physbdy.c.o
+[ 95%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_PNedelec.c.o
+[ 95%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_PNedelec_bdy.c.o
+[ 95%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_semi_interp.c.o
+[ 96%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_TV.c.o
+[ 96%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_TV_setup.c.o
+[ 96%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/maxwell_zeroBC.c.o
+[ 96%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/hypre_MaxwellSolve.c.o
+[ 96%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/hypre_MaxwellSolve2.c.o
+[ 97%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/nd1_amge_interpolation.c.o
+[ 97%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/node_relax.c.o
+[ 97%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sstruct_amr_intercommunication.c.o
+[ 97%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sstruct_owninfo.c.o
+[ 97%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sstruct_recvinfo.c.o
+[ 98%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sstruct_sendinfo.c.o
+[ 98%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sstruct_sharedDOFComm.c.o
+[ 98%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg.c.o
+[ 98%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg_relax.c.o
+[ 98%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg_setup.c.o
+[ 99%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg_setup_interp.c.o
+[ 99%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg_setup_rap.c.o
+[ 99%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_pfmg_solve.c.o
+[ 99%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_semi_interp.c.o
+[ 99%] Building C object CMakeFiles/HYPRE.dir/sstruct_ls/sys_semi_restrict.c.o
+[100%] Linking C static library libHYPRE.a
+make[3]: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+[100%] Built target HYPRE
+make[2]: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/lib/libHYPRE.a
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_config.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPREf.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_utilities.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_utilities.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/hypre_hopscotch_hash.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_error_f.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/fortran.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/fortran_matrix.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/csr_matmultivec.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/interpreter.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/multivector.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/par_csr_matmultivec.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/par_csr_pmvcomm.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/par_multivector.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/seq_multivector.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/temp_multivector.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_krylov.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_lobpcg.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_MatvecFunctions.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/krylov.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/lobpcg.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_seq_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/seq_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_parcsr_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_parcsr_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/par_csr_block_matrix.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/csr_block_matrix.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/distributed_matrix.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_IJ_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_IJ_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_matrix_matrix_protos.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_DistributedMatrixPilutSolver_protos.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_DistributedMatrixPilutSolver_types.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_parcsr_ls.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_parcsr_ls.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_struct_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_struct_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_struct_ls.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_struct_ls.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_sstruct_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_sstruct_mv.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/HYPRE_sstruct_ls.h
+-- Installing: /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/include/_hypre_sstruct_ls.h
+make[1]: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build'
+/usr/bin/gcc -DHAVE_CONFIG_H -DHYPRE_SEQUENTIAL -DHYPRE_TIMING  -DUNDERSCORE -mcmodel=medium -I./hypre/include -c amg_setup.c
+In file included from ./hypre/include/HYPRE_utilities.h:22,
+                 from ./hypre/include/_hypre_utilities.h:8,
+                 from amg_setup.c:7:
+./hypre/include/HYPRE_config.h:35: warning: "HYPRE_SEQUENTIAL" redefined
+ #define HYPRE_SEQUENTIAL
+ 
+<command-line>: note: this is the location of the previous definition
+/usr/bin/gcc -o /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/nekamg_setup amg_setup.o ./hypre/lib/libHYPRE.a  -lm
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup'

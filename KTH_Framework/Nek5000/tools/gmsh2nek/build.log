@@ -1,0 +1,3 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/gmsh2nek'
+/usr/bin/gfortran -O2 -DMAXNEL=550000 -std=legacy -cpp -mcmodel=medium -fdefault-real-8 -fdefault-double-8 -o /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/gmsh2nek mod_SIZE.o gmsh2nek.o byte.o speclib.o mxm.o 
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/gmsh2nek'

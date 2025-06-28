@@ -1,0 +1,65 @@
+#
+# nek parameter file
+#
+[GENERAL] 
+#startFrom = restart.fld 
+#stopAt = numSteps #endTime
+#endTime = 0.00000
+#numSteps = 100000.0
+
+#dt = 1.000000E-02
+#timeStepper = bdf3
+#variableDt = no
+#targetCFL = 1.00000
+
+#writeControl = timeStep #runTime
+#writeInterval = 20.0
+
+#dealiasing = yes
+#filtering = explicit
+#filterWeight = 0.100000E-01
+#filterCutoffRatio = 0.84
+
+userParam01 = 1     # Start collecting error estimators (Number of time iterations)
+userParam02 = 2     # initial averaging time for err. ind. (Code time units)
+userParam03 = 2     # max averaging time for err. ind.     (Code time units)
+userParam04 = 1.1   # ratio for averaging time for err. ind.
+
+
+[PROBLEMTYPE]
+#stressFormulation = yes
+#lowMachNumber = yes 
+#dp0dt = yes
+#variableProperties = yes
+
+[MESH]
+#writeToFieldFile = yes
+
+[PRESSURE]
+#preconditioner = semg_xxt
+#residualTol = 0.100000E-08
+#residualProj = no
+#writeToFieldFile = yes
+
+[VELOCITY]
+#residualTol = 0.100000E-08
+#residualProj = no
+#density = 1.0
+#viscosity = -100
+#advection = yes
+#writeToFieldFile = yes
+
+#
+[_RPRM]               # Runtime parameter section for rprm module
+#PARFWRITE            = no                     # Do we write runtime parameter file
+#PARFNAME             = outparfile             # Runtime parameter file name for output (without .par)
+#
+[_MNTR]              # Runtime parameter section for monitor module
+#LOGLEVEL             = 4                      # Logging threshold for toolboxes
+WALLTIME             = 02:05                  # Simulation wall time
+#
+[_CHKPT]             # Runtime paramere section for checkpoint module
+#READCHKPT            = no                     # Restat from checkpoint
+#CHKPFNUMBER          = 2                      # Restart file number
+#CHKPINTERVAL         = 25                     # Checkpiont saving frequency (number of time steps)
+

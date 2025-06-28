@@ -1,0 +1,3 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup'
+/usr/bin/gcc -o /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/nekamg_setup amg_setup.o ./hypre/lib/libHYPRE.a  -lm
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup'

@@ -1,0 +1,7 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/exo2nek'
+
+gzip: stdin: unexpected end of file
+tar: Child returned status 1
+tar: Error is not recoverable: exiting now
+make: *** [makefile:19: lib] Error 2
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/exo2nek'

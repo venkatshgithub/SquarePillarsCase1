@@ -1,0 +1,7 @@
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/HYPRE.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/edit_cache.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/rebuild_cache.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/list_install_components.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/install.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/install/local.dir
+/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekamg_setup/hypre/hypre/build/CMakeFiles/install/strip.dir

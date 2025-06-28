@@ -1,0 +1,28 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekmerge'
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium  nekmerge.f 
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium  reader.f 
+/usr/bin/gcc -c  -DUNDERSCORE -mcmodel=medium ../../core/byte.c
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium  strings.f
+strings.f:18:26:
+
+          if (indx1(string,input,len).ne.0) return
+                          1
+Warning: Rank mismatch in argument ‘s2’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+strings.f:45:26:
+
+          if (indx1(string,input,len).ne.0) return
+                          1
+Warning: Rank mismatch in argument ‘s2’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+strings.f:227:72:
+
+       call  int_write(s(1),2)
+                                                                        1
+Warning: Type mismatch in argument ‘s’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+strings.f:229:72:
+
+       call strg_write(s(8),1)
+                                                                        1
+Warning: Type mismatch in argument ‘s’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium  tsort.f 
+/usr/bin/gfortran -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium -o  /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/nekmerge nekmerge.o reader.o byte.o strings.o tsort.o 
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/nekmerge'

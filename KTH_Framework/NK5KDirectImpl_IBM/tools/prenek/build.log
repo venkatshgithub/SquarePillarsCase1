@@ -1,0 +1,570 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/prenek'
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium prenek.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium curve.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium edit.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium build.f
+build.f:1207:20:
+
+       call readscan('DIMENSION',9,47)
+                    1
+Warning: Character length of actual argument shorter than of dummy argument ‘key’ (9/80) at (1) [-Wargument-mismatch]
+build.f:1219:20:
+
+       call readscan('MESH DATA',9,47)
+                    1
+Warning: Character length of actual argument shorter than of dummy argument ‘key’ (9/80) at (1) [-Wargument-mismatch]
+build.f:3069:72:
+
+       call unique_vertex2(cell,dx,ndim,nel,q,i_n,j_n,j_o,wk)
+                                                                        1
+Warning: Type mismatch in argument ‘ifseg’ at (1); passed INTEGER(4) to LOGICAL(4) [-Wargument-mismatch]
+build.f:3168:18:
+
+       do k=2,n
+                                                                        2
+          next = a(k)
+                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+build.f:3170:11:
+
+build.f:3167:72:
+
+       do k=2,n
+                                                                        2
+build.f:3170:11:
+
+          a(k) = rank
+           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium build1.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium build2.f
+build2.f:1082:30:
+
+ c                          / \
+                               
+Warning: backslash and newline separated by space
+build2.f:1092:30:
+
+ c                          / \
+                               
+Warning: backslash and newline separated by space
+build2.f:1130:30:
+
+ c                          / \
+                               
+Warning: backslash and newline separated by space
+build2.f:77:19:
+
+       call add3s2 (p,x0,v,lp,3)       ! p = x0 + lp*v
+                   1
+Warning: Rank mismatch in argument ‘x’ at (1) (rank-1 and scalar) [-Wargument-mismatch]
+build2.f:323:10:
+
+       xcs(3,1) = 0.
+          1
+Warning: Array reference at (1) is out of bounds (3 > 2) in dimension 1
+build2.f:324:10:
+
+       ycs(3,1) = radius
+          1
+Warning: Array reference at (1) is out of bounds (3 > 2) in dimension 1
+build2.f:325:10:
+
+       zcs(3,1) = 0.
+          1
+Warning: Array reference at (1) is out of bounds (3 > 2) in dimension 1
+build2.f:175:26:
+
+             call crtbox2d(xcs,ycs,zcs,RADIUS)
+                          1
+Warning: Actual argument contains too few elements for dummy argument ‘xcs’ (3/8) at (1) [-Wargument-mismatch]
+build2.f:926:13:
+
+       DO 10 I=1,30
+                                                                        2
+          ANG(I,1)=PI2*FLOAT(IANG(I,1))
+             1
+Warning: Array reference at (1) out of bounds (30 > 2) in loop beginning at (2)
+build2.f:926:33:
+
+       DO 10 I=1,30
+                                                                        2
+          ANG(I,1)=PI2*FLOAT(IANG(I,1))
+                                 1
+Warning: Array reference at (1) out of bounds (30 > 2) in loop beginning at (2)
+build2.f:2004:72:
+
+       call build_dia_saddle (v(1,1,nt),q,d,rad,if_sph_ctr)
+                                                                        1
+Warning: Type mismatch in argument ‘if_sph_ctr’ at (1); passed INTEGER(4) to LOGICAL(4) [-Wargument-mismatch]
+build2.f:332:20:
+
+       common /ctmp0/ sphctr(3),xcs(4,24),ycs(4,24),zcs(4,24)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (1164 vs 48 bytes)
+build2.f:2015:0:
+
+          x(i) = c * ( y(i) + z(i) )
+ 
+Warning: iteration 1 invokes undefined behavior [-Waggressive-loop-optimizations]
+build2.f:2014:0:
+
+       do i=1,n
+ 
+note: within this loop
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium bound.f
+bound.f:605:31:
+
+       call letbc(jside,je,ifld,bclab)
+                               1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+bound.f:606:31:
+
+       call letbc(iside,ie,ifld,bclab)
+                               1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+bound.f:2182:72:
+
+                call letbc(js,je,if,bclab)
+                                                                        1
+Warning: Type mismatch in argument ‘bclab’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+bound.f:2183:72:
+
+                call letbc(is,ie,if,bclab)
+                                                                        1
+Warning: Type mismatch in argument ‘bclab’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+bound.f:1923:46:
+
+                     call letbc(jside,jel,ifld,bclab)
+                                              1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+bound.f:1924:40:
+
+                     call letbc(f,e,ifld,bclab)
+                                        1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+bound.f:2001:37:
+
+                call letbc(fp,ep,ifld,bclab)
+                                     1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+bound.f:1454:26:
+
+       call letbc(f,e,ifld,bclab) ! Label Boundary Side
+                          1
+Warning: Rank mismatch in argument ‘bclab’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium plot.f
+plot.f:202:21:
+
+plot.f:200:72:
+
+       DO 34 IF=1,10
+                                                                        2
+plot.f:202:21:
+
+            MATYPE(IG,IF)=0
+                     1
+Warning: Array reference at (1) out of bounds (10 > 5) in loop beginning at (2)
+plot.f:365:19:
+
+       COMMON/SCALE/XFAC,YFAC,XZERO,YZERO
+                   1
+Warning: Named COMMON block ‘scale’ at (1) shall be of the same size as elsewhere (16 vs 32 bytes)
+plot.f:378:19:
+
+       COMMON/SCALE/XFAC,YFAC,XZERO,YZERO
+                   1
+Warning: Named COMMON block ‘scale’ at (1) shall be of the same size as elsewhere (16 vs 32 bytes)
+plot.f:1727:19:
+
+       COMMON/SCALE/XFAC,YFAC,XZERO,YZERO
+                   1
+Warning: Named COMMON block ‘scale’ at (1) shall be of the same size as elsewhere (16 vs 32 bytes)
+plot.f:202:0:
+
+            MATYPE(IG,IF)=0
+ 
+Warning: iteration 5 invokes undefined behavior [-Waggressive-loop-optimizations]
+plot.f:200:0:
+
+       DO 34 IF=1,10
+ 
+note: within this loop
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium xinterface.f
+xinterface.f:318:19:
+
+       COMMON /CLIP/ XMOVEC,YMOVEC,WT,WB,WL,WR
+                   1
+Warning: Named COMMON block ‘clip’ at (1) shall be of the same size as elsewhere (24 vs 28 bytes)
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium glomod.f
+glomod.f:1628:72:
+
+        call qqtavg(eln,nvv,ncell,dxl,nodcl,nnpts)
+                                                                        1
+Warning: Type mismatch in argument ‘nodcl’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:1633:72:
+
+        call qqtavg(eln,nvv,ncell,dyl,nodcl,nnpts)
+                                                                        1
+Warning: Type mismatch in argument ‘nodcl’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:1664:72:
+
+         call gradf2d(f2,dfdx,x4,y4,siz,opt,hval,ncell,nvv,eln)
+                                                                        1
+Warning: Type mismatch in argument ‘siz’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:1682:72:
+
+         call col2(dfdx(1,1,1),d,n2)
+                                                                        1
+Warning: Type mismatch in argument ‘b’ at (1); passed INTEGER(4) to REAL(4) [-Wargument-mismatch]
+glomod.f:1683:72:
+
+         call col2(dfdx(1,1,2),d,n2)
+                                                                        1
+Warning: Type mismatch in argument ‘b’ at (1); passed INTEGER(4) to REAL(4) [-Wargument-mismatch]
+glomod.f:1582:72:
+
+        call runoptsm2d(x4,y4,eln,Q,nvv,bndrl,nodcl,d,ncell,1,nopt)
+                                                                        1
+Warning: Type mismatch in argument ‘d’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:1933:72:
+
+       call get_gxyz(nv,cell,nvc,ncell,ww(n1),ww,ierr)
+                                                                        1
+Warning: Type mismatch in argument ‘ww’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:2120:9:
+
+       ja(2) = w(2,1)
+         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+glomod.f:1957:72:
+
+       call build_adj  (ja,ia,n,cell,nvc,ncell,edge,ne,ww,ww(n1),ww(n2))
+                                                                        1
+Warning: Type mismatch in argument ‘w’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+glomod.f:2820:20:
+
+glomod.f:2818:72:
+
+          do i=1,n
+                                                                        2
+glomod.f:2820:20:
+
+             j1 = ia(i+1)-1
+                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+glomod.f:2349:20:
+
+glomod.f:2347:72:
+
+          do i=1,n
+                                                                        2
+glomod.f:2349:20:
+
+             j1 = ia(i+1)-1
+                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+glomod.f:2523:17:
+
+glomod.f:2521:72:
+
+       do i=1,n
+                                                                        2
+glomod.f:2523:17:
+
+          j1 = ia(i+1)
+                 1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+glomod.f:1440:20:
+
+       common /ctmp0/ idel(nelm),edel(nelm)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (40000000 vs 660 bytes)
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium legend.f
+legend.f:21:17:
+
+       call zwgll(zpts,wght,n)
+                 1
+Warning: Rank mismatch in argument ‘z’ at (1) (rank-1 and scalar) [-Wargument-mismatch]
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium vprops.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium iolib.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium subs.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium zipper2.f
+zipper2.f:3651:20:
+
+       ie = ie_click('Click on element to refine:$')
+                    1
+Warning: Character length of actual argument shorter than of dummy argument ‘prompt’ (28/80) at (1) [-Wargument-mismatch]
+zipper2.f:891:15:
+
+zipper2.f:888:72:
+
+       DO 10 I=1,4
+                                                                        2
+zipper2.f:891:15:
+
+          XCV(1,I,1)=XC(K)-XCTR
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:892:15:
+
+zipper2.f:888:72:
+
+       DO 10 I=1,4
+                                                                        2
+zipper2.f:892:15:
+
+          XCV(2,I,1)=YC(K)-YCTR
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:893:15:
+
+zipper2.f:888:72:
+
+       DO 10 I=1,4
+                                                                        2
+zipper2.f:893:15:
+
+          XCV(3,I,1)=ZC(K)-ZCTR
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:905:23:
+
+          DO 40 I=1,4
+                                                                        2
+             RADT=XCV(1,I,1)**2+XCV(2,I,1)**2+XCV(3,I,1)**2
+                       1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:905:37:
+
+          DO 40 I=1,4
+                                                                        2
+             RADT=XCV(1,I,1)**2+XCV(2,I,1)**2+XCV(3,I,1)**2
+                                     1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:905:51:
+
+          DO 40 I=1,4
+                                                                        2
+             RADT=XCV(1,I,1)**2+XCV(2,I,1)**2+XCV(3,I,1)**2
+                                                   1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:939:15:
+
+zipper2.f:936:72:
+
+       do I=1,4
+                                                                        2
+zipper2.f:939:15:
+
+          xcv(1,i,1)=xc(k)-xctr
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:940:15:
+
+zipper2.f:936:72:
+
+       do I=1,4
+                                                                        2
+zipper2.f:940:15:
+
+          xcv(2,i,1)=yc(k)-yctr
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:941:15:
+
+zipper2.f:936:72:
+
+       do I=1,4
+                                                                        2
+zipper2.f:941:15:
+
+          xcv(3,i,1)=zc(k)-zctr
+               1
+Warning: Array reference at (1) out of bounds (4 > 2) in loop beginning at (2)
+zipper2.f:3711:38:
+
+             rrz(k) = get_ratio(k,nzsp,razi)
+                                      1
+Warning: Rank mismatch in argument ‘ratio’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+zipper2.f:78:30:
+
+             call octsplitn(ie,liste)  ! New oct/quad split
+                              1
+Warning: Rank mismatch in argument ‘liste’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+zipper2.f:1213:16:
+
+       DO 105 I=1,24*NELM
+                                                                        2
+          XYZQ(5,I,1,1)=0.0
+                1
+Warning: Array reference at (1) out of bounds (120000000 > 4) in loop beginning at (2)
+zipper2.f:1187:20:
+
+       COMMON /CTMP2/ XP(NXM3),YP(NXM3),ZP(NXM3)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (4116 vs 4128 bytes)
+zipper2.f:2849:20:
+
+       COMMON /CTMP2/ XP(NXM3),YP(NXM3),ZP(NXM3),RRL(3)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (4452 vs 4128 bytes)
+zipper2.f:3436:20:
+
+       common /ctmp2/ xp(nxm3),yp(nxm3),zp(nxm3),rrl(3)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (4128 vs 4452 bytes)
+zipper2.f:3551:20:
+
+       common /ctmp2/ xp(nxm3),yp(nxm3),zp(nxm3),rrl(3)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (4128 vs 4452 bytes)
+zipper2.f:4464:20:
+
+       common /ctmp2/ xp(nxm3),yp(nxm3),zp(nxm3),wk(ldw)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (6860 vs 4452 bytes)
+zipper2.f:699:20:
+
+       common /ctmp0/ xcv(3,2,2),vn1(3),vn2(3)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (1164 vs 1824 bytes)
+zipper2.f:4612:20:
+
+       common /ctmp0/ xcb(2,2,2),ycb(2,2,2),zcb(2,2,2),w(ldw)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (2840 vs 1824 bytes)
+zipper2.f:4669:20:
+
+       common /ctmp0/ w(ldw,2),zg(3)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (2756 vs 2840 bytes)
+zipper2.f:2241:20:
+
+       common /ctmp0/ xcv(3,2,2),vn1(3),vn2(3)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (1164 vs 2840 bytes)
+zipper2.f:4943:20:
+
+       COMMON /CTMP2/ XP(NXM3),YP(NXM3),ZP(NXM3),RRL(3)
+                    1
+Warning: Named COMMON block ‘ctmp2’ at (1) shall be of the same size as elsewhere (4452 vs 6860 bytes)
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium postnek6.f
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium screen.f
+screen.f:1276:11:
+
+       do i=1,12
+                                                                        2
+          x(i) = x(i-1)+dx4
+           1
+Warning: Array reference at (1) out of bounds (12 > 1) in loop beginning at (2)
+screen.f:1276:18:
+
+       do i=1,12
+                                                                        2
+          x(i) = x(i-1)+dx4
+                  1
+Warning: Array reference at (1) out of bounds (11 > 1) in loop beginning at (2)
+screen.f:1277:11:
+
+screen.f:1275:72:
+
+       do i=1,12
+                                                                        2
+screen.f:1277:11:
+
+          y(i) = b*sqrt(1.0-a2i*x(i)**2)
+           1
+Warning: Array reference at (1) out of bounds (12 > 1) in loop beginning at (2)
+screen.f:1277:33:
+
+screen.f:1275:72:
+
+       do i=1,12
+                                                                        2
+screen.f:1277:33:
+
+          y(i) = b*sqrt(1.0-a2i*x(i)**2)
+                                 1
+Warning: Array reference at (1) out of bounds (12 > 1) in loop beginning at (2)
+screen.f:1281:11:
+
+       do i=11,1000
+                                                                        2
+          x(i) = x(i-1)+dx
+           1
+Warning: Array reference at (1) out of bounds (11 > 1) in loop beginning at (2)
+screen.f:1281:11:
+
+       do i=11,1000
+                                                                        2
+          x(i) = x(i-1)+dx
+           1
+Warning: Array reference at (1) out of bounds (1000 > 1) in loop beginning at (2)
+screen.f:1281:18:
+
+       do i=11,1000
+                                                                        2
+          x(i) = x(i-1)+dx
+                  1
+Warning: Array reference at (1) out of bounds (10 > 1) in loop beginning at (2)
+screen.f:1281:18:
+
+       do i=11,1000
+                                                                        2
+          x(i) = x(i-1)+dx
+                  1
+Warning: Array reference at (1) out of bounds (999 > 1) in loop beginning at (2)
+screen.f:440:19:
+
+       COMMON /CLIP/ XMOVEC,YMOVEC,WT,WB,WL,WR
+                   1
+Warning: Named COMMON block ‘clip’ at (1) shall be of the same size as elsewhere (24 vs 28 bytes)
+screen.f:1456:20:
+
+       common /ctmp0/ xbz(0:mm),ybz(0:mm)
+                    1
+Warning: Named COMMON block ‘ctmp0’ at (1) shall be of the same size as elsewhere (808 vs 408 bytes)
+/usr/bin/gcc -c  -DUNDERSCORE -mcmodel=medium -Dr8 revert.c
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium crs.f
+crs.f:16:17:
+
+crs.f:13:72:
+
+       do i=1,n
+                                                                        2
+crs.f:16:17:
+
+          n2 = ia(i+1)-1
+                 1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+crs.f:264:17:
+
+crs.f:261:72:
+
+       do i=1,n
+                                                                        2
+crs.f:264:17:
+
+          n2 = ia(i+1)-1
+                 1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+crs.f:369:15:
+
+crs.f:367:72:
+
+       do i=1,n
+                                                                        2
+crs.f:369:15:
+
+          j1=ia(i+1)-1
+               1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+/usr/bin/gfortran -c -O2 -DMAXNEL=5000000 -std=legacy -cpp -mcmodel=medium mxm.f
+/usr/bin/gcc -c  -DUNDERSCORE -mcmodel=medium -Dr8 xdriver.c
+xdriver.c:4:10: fatal error: X11/Xlib.h: No such file or directory
+ #include <X11/Xlib.h>
+          ^~~~~~~~~~~~
+compilation terminated.
+make: *** [makefile:63: xdriver.o] Error 1
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/prenek'

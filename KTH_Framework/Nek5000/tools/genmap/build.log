@@ -1,0 +1,3 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/genmap'
+/usr/bin/gfortran -O2 -DMAXNEL=550000 -std=legacy -cpp -mcmodel=medium -fdefault-real-8 -fdefault-double-8 -o /home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/bin/genmap genmap.o byte.o  
+make: Leaving directory '/home/hpc/iwst/iwst087h/KTH_Framework/Nek5000/tools/genmap'
