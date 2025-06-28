@@ -45,4 +45,4 @@ Running Nek in postprocessing mode to collect the statistics
 		STS_NSTEP            = 10000                  # Number of steps between averaging (in sts files)
 
 
-
+-----> Added IBM also, if you want KTH FRAMEWORK, you can just use Nek5000, if you want IBM you could use NkIBM.....,
