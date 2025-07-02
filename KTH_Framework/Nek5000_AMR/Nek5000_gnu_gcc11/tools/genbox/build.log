@@ -1,0 +1,290 @@
+make: Entering directory '/home/hpc/iwst/iwst087h/Nek5000_AMR/Nek5000_gnu_gcc11/tools/genbox'
+/usr/bin/gfortran -c -O2 -DMAXNEL=150000 -std=legacy -cpp -mcmodel=medium -fdefault-real-8 -fdefault-double-8 genbox.f
+genbox.f:1617:28:
+
+          if   (indx1(string,comment,1).ne.1) then
+                            1
+Warning: Character length of actual argument shorter than of dummy argument ‘s2’ (1/132) at (1) [-Wargument-mismatch]
+genbox.f:1627:32:
+
+               i1 = indx1(string,comment,1)
+                                1
+Warning: Character length of actual argument shorter than of dummy argument ‘s2’ (1/132) at (1) [-Wargument-mismatch]
+genbox.f:1492:26:
+
+          if (indx1(string,input,len).ne.0) return
+                          1
+Warning: Rank mismatch in argument ‘s2’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+genbox.f:2903:25:
+
+          if (indx1(temps,'IFFLOW',6).ne.0) then
+                         1
+Warning: Character length of actual argument shorter than of dummy argument ‘s2’ (6/132) at (1) [-Wargument-mismatch]
+genbox.f:2910:29:
+
+          elseif (indx1(temps,'IFHEAT',6).ne.0) then
+                             1
+Warning: Character length of actual argument shorter than of dummy argument ‘s2’ (6/132) at (1) [-Wargument-mismatch]
+genbox.f:2940:25:
+
+          if (indx1(temps,'MESH DATA',9).ne.0) return
+                         1
+Warning: Character length of actual argument shorter than of dummy argument ‘s2’ (9/132) at (1) [-Wargument-mismatch]
+genbox.f:1512:26:
+
+          if (indx1(string,input,len).ne.0) return
+                          1
+Warning: Rank mismatch in argument ‘s2’ at (1) (scalar and rank-1) [-Wargument-mismatch]
+genbox.f:908:72:
+
+                   call icopy(buf(1),ie,1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:909:72:
+
+                   call icopy(buf(2),iedge,1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:915:72:
+
+                   call chcopy(buf(8),'C',1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:933:72:
+
+                   call chcopy(buf2(8),'C',1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1142:72:
+
+                    call blank(buf(1),30*4)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1145:72:
+
+                      call icopy(buf(1),ie,1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1147:72:
+
+                        call icopy(buf(2),eface(3),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1149:72:
+
+                        call chcopy(buf(8),cbc3,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1150:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(3),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1155:72:
+
+                        call icopy(buf(2),eface(2),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1157:72:
+
+                        call chcopy(buf(8),cbc2,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1158:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(2),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1163:72:
+
+                        call icopy(buf(2),eface(4),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1165:72:
+
+                        call chcopy(buf(8),cbc4,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1166:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(4),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1171:72:
+
+                        call icopy(buf(2),eface(1),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1173:72:
+
+                        call chcopy(buf(8),cbc1,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1174:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(1),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1179:72:
+
+                       call icopy(buf(2),eface(5),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1181:72:
+
+                       call chcopy(buf(8),cbc5,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1182:72:
+
+                       if(nel.ge.1000000) call icopy(buf(3),ibc(5),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1187:72:
+
+                       call icopy(buf(2),eface(6),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1189:72:
+
+                       call chcopy(buf(8),cbc6,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1190:72:
+
+                       if(nel.ge.1000000) call icopy(buf(3),ibc(6),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1199:72:
+
+                        call chcopy(buf2(8),cbc3,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1207:72:
+
+                         call chcopy(buf2(8),cbc2,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1215:72:
+
+                        call chcopy(buf2(8),cbc4,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1223:72:
+
+                        call chcopy(buf2(8),cbc1,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1231:72:
+
+                       call chcopy(buf2(8),cbc5,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1239:72:
+
+                       call chcopy(buf2(8),cbc6,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1371:72:
+
+                    call blank(buf(1),30*4)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1373:72:
+
+                      call icopy(buf(1),ie,1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1376:72:
+
+                        call icopy(buf(2),eface(3),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1378:72:
+
+                        call chcopy(buf(8),cbc3,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1379:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(3),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1384:72:
+
+                        call icopy(buf(2),eface(2),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1386:72:
+
+                        call chcopy(buf(8),cbc2,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1387:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(2),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1392:72:
+
+                        call icopy(buf(2),eface(4),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1394:72:
+
+                        call chcopy(buf(8),cbc4,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1395:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(4),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1400:72:
+
+                        call icopy(buf(2),eface(1),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1402:72:
+
+                        call chcopy(buf(8),cbc1,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1403:72:
+
+                        if(nel.ge.1000000) call icopy(buf(3),ibc(1),1)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(4) to INTEGER(4) [-Wargument-mismatch]
+genbox.f:1412:72:
+
+                        call chcopy(buf2(8),cbc3,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1420:72:
+
+                        call chcopy(buf2(8),cbc2,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1428:72:
+
+                        call chcopy(buf2(8),cbc4,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:1436:72:
+
+                        call chcopy(buf2(8),cbc1,3)
+                                                                        1
+Warning: Type mismatch in argument ‘a’ at (1); passed REAL(8) to CHARACTER(1) [-Wargument-mismatch]
+genbox.f:102:20:
+
+       common /genbc/ cbc
+                    1
+Warning: Named COMMON block ‘genbc’ at (1) shall be of the same size as elsewhere (3600 vs 540 bytes)
+genbox.f:101:20:
+
+       common /genbr/ x,y,z,xc,yc,zc,curve
+                    1
+Warning: Named COMMON block ‘genbr’ at (1) shall be of the same size as elsewhere (9840480 vs 112080320 bytes)
+/usr/bin/gcc  -c  -DUNDERSCORE -mcmodel=medium byte.c
+/usr/bin/gfortran -O2 -DMAXNEL=150000 -std=legacy -cpp -mcmodel=medium -fdefault-real-8 -fdefault-double-8 -o /home/hpc/iwst/iwst087h/Nek5000_AMR/Nek5000_gnu_gcc11/bin/genbox genbox.o byte.o   
+make: Leaving directory '/home/hpc/iwst/iwst087h/Nek5000_AMR/Nek5000_gnu_gcc11/tools/genbox'

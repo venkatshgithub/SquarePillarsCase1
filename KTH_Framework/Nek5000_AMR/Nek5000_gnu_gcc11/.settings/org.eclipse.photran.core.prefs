@@ -1,0 +1,4 @@
+EnableVPG=false
+FortranIncludePaths=/Nek5000\n
+FortranModulePaths=/Nek5000\n
+eclipse.preferences.version=1

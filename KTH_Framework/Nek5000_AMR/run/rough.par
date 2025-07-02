@@ -1,0 +1,67 @@
+#
+# nek parameter file
+#
+[GENERAL] 
+stopAt = numSteps #endTime
+#endTime = 10.0
+numSteps = 200
+
+dt = 1.0e-03
+timeStepper = bdf3
+variableDt = yes
+targetCFL = 0.5
+
+writeControl = runTime #timeStep #runTime
+writeInterval = 2 
+
+dealiasing = yes
+filtering = hpfrt
+filterWeight = 10.0
+filterCutoffRatio = 0.9
+
+userParam01 = 100       # Start collecting error estimators
+userParam02 = 200    # initial averaging time for err. ind.
+userParam03 = 200     # max averaging time for err. ind.
+userParam04 = 1.1     # ratio for averaging time for err. ind.
+userParam05 = 1.0e-05 # Refinement threshold
+userParam06 = 1.0e-08 # Derefinement threshold
+userParam07 = 0.1     # Ratio for max added element
+userParam08 = 0.02    # Ratio for max added element tolerance
+userParam09 = 1       # Min. level of refinement at a wall
+
+
+[PROBLEMTYPE]
+equation = incompNS
+stressFormulation = no
+variableProperties = no
+
+[PRESSURE]
+residualTol = 1e-6
+residualProj = yes
+
+[VELOCITY]
+residualTol = 1e-6
+residualProj = yes
+density = 1.0
+viscosity = -10
+advection = yes
+
+[AMR]
+reflmax = 4
+restart = 0
+writerefinerestart = yes
+
+#
+[_RPRM]               # Runtime parameter section for rprm module
+PARFWRITE            = no                     # Do we write runtime parameter file
+PARFNAME             = outparfile             # Runtime parameter file name for output (without .par)
+#
+[_MNTR]              # Runtime parameter section for monitor module
+LOGLEVEL             = 4                      # Logging threshold for toolboxes
+WALLTIME             = 23:45                  # Simulation wall time
+#
+[_STAT]             # Runtime paramere section for statistics module
+AVSTEP               = 20
+SKSTEP               = 1000
+IOSTEP               = 1000
+
